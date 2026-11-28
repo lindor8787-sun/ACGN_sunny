@@ -1,15 +1,647 @@
 {
  "meta": {
-  "last_updated": "2026-11-28T16:57+08:00",
+  "last_updated": "2026-11-29T03:58+08:00",
   "seed": false,
   "counts": {
    "anime": 18,
-   "comic": 33,
-   "games": 25,
-   "novel": 23
+   "comic": 37,
+   "games": 33,
+   "novel": 26
   }
  },
  "items": [
+  {
+   "cat": "comic",
+   "origin": "日漫",
+   "title_orig": "その悪役貴族、ママヒロインが好きすぎる ～真摯な努力で最強となり不遇な推しキャラ助けまくる～",
+   "author": "望公太",
+   "status": "連載中",
+   "latest": "",
+   "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx186330-Vb3aGnMcWWB4.png",
+   "imageSrc": "AniList",
+   "watch": [
+    {
+     "name": "Kadocomi",
+     "url": "https://comic-walker.com/detail/KC_006213_S?episodeType=first"
+    },
+    {
+     "name": "Nico Nico Seiga",
+     "url": "https://manga.nicovideo.jp/comic/71300"
+    }
+   ],
+   "mod": "acgn",
+   "id": "comic_74f7e0fa5213",
+   "title": "那位反派貴族太喜歡人妻女角了 (その悪役貴族、ママヒロインが好きすぎる)",
+   "synopsis": "主角熱愛遊戲裡的媽媽角色，卻痛恨她們總是難逃一死的命運。轉生成遊戲中的反派貴族後，他決心利用前世經驗與無雙才華，徹底扭轉她們必死的悲慘宿命。",
+   "hook": "轉生成反派貴族只為拯救便當人妻！為愛逆天改命的奇幻戀愛喜劇。",
+   "tags": [
+    "奇幻",
+    "戀愛",
+    "轉生",
+    "Ecchi"
+   ],
+   "_ai": true,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "cat": "comic",
+   "origin": "日漫",
+   "title_orig": "カグラバチ",
+   "author": "外薗健",
+   "status": "連載中",
+   "latest": "",
+   "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx169355-5pqzh1Wb4NOQ.png",
+   "imageSrc": "AniList",
+   "watch": [
+    {
+     "name": "VIZ",
+     "url": "https://www.viz.com/shonenjump/chapters/kagurabachi"
+    },
+    {
+     "name": "MANGA Plus",
+     "url": "https://mangaplus.shueisha.co.jp/titles/100274"
+    },
+    {
+     "name": "Shonen Jump",
+     "url": "https://www.shonenjump.com/j/rensai/kagurabachi.html"
+    }
+   ],
+   "mod": "acgn",
+   "id": "comic_6358f2bf4301",
+   "title": "神樂鉢 (カグラバチ)",
+   "synopsis": "千尋自幼跟隨知名刀匠父親學藝，原本平靜的生活卻被突如其來的血色慘劇粉碎。背負喪親之痛的少年，如今手握利刃，將生命全數奉獻給殘酷的復仇之路。",
+   "hook": "榮獲「下一部人氣漫畫大賞 2024」紙本第一的暗黑復仇動作大作！",
+   "tags": [
+    "動作",
+    "奇幻",
+    "劇情",
+    "復仇"
+   ],
+   "_ai": true,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "cat": "comic",
+   "origin": "日漫",
+   "title_orig": "戦いしかしらない女騎士を甘やかし続けた",
+   "author": "夜愧",
+   "status": "連載中",
+   "latest": "",
+   "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b209708-AeSuLOgFvsu1.png",
+   "imageSrc": "AniList",
+   "watch": [
+    {
+     "name": "Ganma!",
+     "url": "https://ganma.jp/web/magazine/amakishi"
+    }
+   ],
+   "mod": "acgn",
+   "id": "comic_84c68363a516",
+   "title": "一直溺愛著只懂得戰鬥的女騎士 (戦いしかしらない女騎士を甘やかし続けた)",
+   "synopsis": "原本只懂得在戰場上揮劍殺敵、帥氣冷酷的女騎士，在持續被溺愛與溫柔對待之後，展現出無比可愛又極度撒嬌的極致反差萌日常。",
+   "hook": "帥氣英勇的女騎士撒嬌起來最致命！甜度爆表的戀愛喜劇。",
+   "tags": [
+    "戀愛",
+    "喜劇",
+    "反差萌"
+   ],
+   "_ai": true,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "cat": "comic",
+   "origin": "日漫",
+   "title_orig": "英雄機関",
+   "author": "蔡河ケイ",
+   "status": "連載中",
+   "latest": "",
+   "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx180739-QfIZlV6WhX8W.jpg",
+   "imageSrc": "AniList",
+   "watch": [
+    {
+     "name": "MANGA Plus",
+     "url": "https://mangaplus.shueisha.co.jp/titles/100352"
+    },
+    {
+     "name": "Shonen Jump Plus",
+     "url": "https://shonenjumpplus.com/episode/17106567255068949457"
+    },
+    {
+     "name": "MANGA Plus",
+     "url": "https://mangaplus.shueisha.co.jp/titles/300031"
+    }
+   ],
+   "mod": "acgn",
+   "id": "comic_e321e4e7513e",
+   "title": "英雄機關 (英雄機関)",
+   "synopsis": "近未來的人類面臨滅絕危機，不得不將目光投向群星，深空卻出現名為「星獸」的全新威脅。身穿機械裝甲的戰士挺身而出，展開關乎種族存亡的宇宙生死決戰。",
+   "hook": "人類生死存亡之戰！裝甲戰士對抗深空星獸的震撼機甲動作科幻長篇。",
+   "tags": [
+    "科幻",
+    "機甲",
+    "動作"
+   ],
+   "_ai": true,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "cat": "games",
+   "title": "Cat Fight",
+   "developer": "Digital DiLeo",
+   "platform": "Indie",
+   "platforms": [
+    "PC/Steam"
+   ],
+   "release": "2026 年 11 月 28 日",
+   "genre": "動作、獨立製作",
+   "price": "NT$ 208",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5534530/2c59ddb2cc8ec413585e16b11e8ccf7bcd763db3/header.jpg?t=1795892512",
+   "imageSrc": "Steam",
+   "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5534530/5a859dacb54b240d01fb36ac046c0be346937541/ss_5a859dacb54b240d01fb36ac046c0be346937541.600x338.jpg?t=1795892512",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5534530/eadcb683938d1683c6e4487914e479ce3029965e/ss_eadcb683938d1683c6e4487914e479ce3029965e.600x338.jpg?t=1795892512",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5534530/cfa3568735245674d4ea35689eb5535b9a0930fc/ss_cfa3568735245674d4ea35689eb5535b9a0930fc.600x338.jpg?t=1795892512"
+   ],
+   "watch": [
+    {
+     "name": "Steam 商店頁",
+     "url": "https://store.steampowered.com/app/5534530/"
+    }
+   ],
+   "mod": "acgn",
+   "id": "games_8da799636c66",
+   "synopsis": "節奏明快且混亂的貓咪多人擂台大亂鬥。玩家能揮爪、撲擊並運用各式道具，在五種競技模式中與其他貓咪一較高下，支援本機、區域與線上連線。",
+   "highlights": [
+    "揮爪撲擊與道具亂鬥",
+    "五種競技對戰模式",
+    "支援本機區域與線上遊玩"
+   ],
+   "hook": "化身貓咪展開混亂快節奏互毆，支援單機多人與線上開扁！",
+   "tags": [
+    "多人對戰",
+    "動作派對",
+    "貓咪"
+   ],
+   "_ai": true,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "cat": "games",
+   "title": "Yarn-Ball!",
+   "developer": "Izzy-Designs",
+   "platform": "Indie",
+   "platforms": [
+    "PC/Steam"
+   ],
+   "release": "2026 年 11 月 28 日",
+   "genre": "動作、冒險、休閒",
+   "price": "免費",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4417600/00a946c57e39f30249425c0f29a857dadf4c0c82/header.jpg?t=1795890395",
+   "imageSrc": "Steam",
+   "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4417600/78045fb84dbcfa68a47e1d3e1439fc4b4a8d05d9/ss_78045fb84dbcfa68a47e1d3e1439fc4b4a8d05d9.600x338.jpg?t=1795890395",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4417600/a6c5dea0d1d056dfe3cd5fb067cc5d01dfce797a/ss_a6c5dea0d1d056dfe3cd5fb067cc5d01dfce797a.600x338.jpg?t=1795890395",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4417600/f06064b093d959c7df64cf79b9774982c54fd34d/ss_f06064b093d959c7df64cf79b9774982c54fd34d.600x338.jpg?t=1795890395"
+   ],
+   "watch": [
+    {
+     "name": "Steam 商店頁",
+     "url": "https://store.steampowered.com/app/4417600/"
+    }
+   ],
+   "mod": "acgn",
+   "id": "games_f5198fde57d5",
+   "synopsis": "在這款多人沙盒遊戲中，玩家將化身為一隻可愛的小貓咪，自由探索各種由玩家社群自訂建立的特色世界，享受悠閒的貓生冒險。",
+   "highlights": [
+    "扮演貓咪自由行動",
+    "多人連線沙盒玩法",
+    "探索豐富的自訂世界"
+   ],
+   "hook": "變成貓咪在各種自訂世界裡串門子，超適合揪朋友一起放空！",
+   "tags": [
+    "沙盒",
+    "多人連線",
+    "休閒探索"
+   ],
+   "_ai": true,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "cat": "games",
+   "title": "Card Sweeper",
+   "developer": "Rabbit Hole Creations ",
+   "platform": "Indie",
+   "platforms": [
+    "PC/Steam"
+   ],
+   "release": "2026 年 11 月 28 日",
+   "genre": "休閒、獨立製作",
+   "price": "NT$ 56",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5389830/d68ff2aa0e99ea3479be032afc3781e5025ada81/header.jpg?t=1795892614",
+   "imageSrc": "Steam",
+   "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5389830/698fc8679e427f2b969ac6c6484ceee90cb6014c/ss_698fc8679e427f2b969ac6c6484ceee90cb6014c.600x338.jpg?t=1795892614",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5389830/c707d5fdc363b3aa993d7bfbb16c4a9c1d9e7f69/ss_c707d5fdc363b3aa993d7bfbb16c4a9c1d9e7f69.600x338.jpg?t=1795892614",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5389830/a0bf9f6a78bb0b358509e8fb45f8bd05ba1b8b7d/ss_a0bf9f6a78bb0b358509e8fb45f8bd05ba1b8b7d.600x338.jpg?t=1795892614"
+   ],
+   "watch": [
+    {
+     "name": "Steam 商店頁",
+     "url": "https://store.steampowered.com/app/5389830/"
+    }
+   ],
+   "mod": "acgn",
+   "id": "games_d5d31a8ed7d4",
+   "synopsis": "以撲克牌為核心的純邏輯解謎遊戲。翻開卡牌顯示鄰近點數差距，玩家必須透過嚴密推理找出所有隱藏牌，同時把來搗亂的貓咪趕下桌面。",
+   "highlights": [
+    "零猜測純邏輯推理",
+    "翻牌點數鄰近提示",
+    "驅趕盤面搗亂貓咪"
+   ],
+   "hook": "毫無運氣成分的硬派邏輯推演，考驗你的算牌與護貓功力！",
+   "tags": [
+    "益智解謎",
+    "卡牌",
+    "邏輯推理"
+   ],
+   "_ai": true,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "cat": "games",
+   "title": "Culinary Conquest",
+   "developer": "Gambito",
+   "platform": "Indie",
+   "platforms": [
+    "PC/Steam"
+   ],
+   "release": "2026 年 11 月 28 日",
+   "genre": "動作、休閒、獨立製作",
+   "price": "NT$ 28",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4552390/4836844c9be92c0bddb8d431d2cfebd9ecae133a/header.jpg?t=1795888493",
+   "imageSrc": "Steam",
+   "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4552390/8e5b8dcb970dca4945dbac2606964de581d9d453/ss_8e5b8dcb970dca4945dbac2606964de581d9d453.600x338.jpg?t=1795888493",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4552390/a477e3a2a19d299b0aefbad67e551eea6bf3ce22/ss_a477e3a2a19d299b0aefbad67e551eea6bf3ce22.600x338.jpg?t=1795888493",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4552390/1ef83ac1748b383c5d92cb56d6fcee5932c67284/ss_1ef83ac1748b383c5d92cb56d6fcee5932c67284.600x338.jpg?t=1795888493"
+   ],
+   "watch": [
+    {
+     "name": "Steam 商店頁",
+     "url": "https://store.steampowered.com/app/4552390/"
+    }
+   ],
+   "mod": "acgn",
+   "id": "games_57c2caa4fac7",
+   "synopsis": "選擇30種波蘭球之一，用美食征戰全球！挑選強力食材組建鬥士、烹調招牌料理擊敗Boss奪取裝備，還能釋放各國專屬大招，參與天梯排位賽。",
+   "highlights": [
+    "30種波蘭球專屬大招",
+    "食材烹飪組建鬥士",
+    "天梯PvP與巡迴賽"
+   ],
+   "hook": "波蘭球化身美食拳霸，用特色名菜在全球擂台打出天下！",
+   "tags": [
+    "格鬥",
+    "派對競技",
+    "休閒"
+   ],
+   "_ai": true,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "cat": "games",
+   "title": "Arcane Abyss（奧術深淵）",
+   "developer": "SSF Works",
+   "platform": "Indie",
+   "platforms": [
+    "PC/Steam"
+   ],
+   "release": "即將推出：2026 年 11 月 29 日",
+   "genre": "獨立製作、角色扮演、策略",
+   "price": "未定價",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4966990/0a4297b6810742ef70016a8c1515be07e3107bb7/header.jpg?t=1795529408",
+   "imageSrc": "Steam",
+   "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4966990/33e0ea726a5a855f842ce06fcc5a134ee452f596/ss_33e0ea726a5a855f842ce06fcc5a134ee452f596.600x338.jpg?t=1795529408",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4966990/efc49d849084e7cbefbd7e719eac9ad75eea2ba5/ss_efc49d849084e7cbefbd7e719eac9ad75eea2ba5.600x338.jpg?t=1795529408",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4966990/0d59ac423bef313d7ca0790fc4eeb97a40aa2b91/ss_0d59ac423bef313d7ca0790fc4eeb97a40aa2b91.600x338.jpg?t=1795529408"
+   ],
+   "watch": [
+    {
+     "name": "Steam 商店頁",
+     "url": "https://store.steampowered.com/app/4966990/"
+    }
+   ],
+   "mod": "acgn",
+   "id": "games_76552ebd0ce8",
+   "synopsis": "像素風回合制牌組構築Roguelite遊戲。你的卡牌就是實體武器，將劍、斧或長槍投擲到盤面上，再用其他武器擊中以觸發共鳴連鎖，亦能合成轉移能力。",
+   "highlights": [
+    "卡牌化為實體武器投擲",
+    "擊中場上武器引發共鳴",
+    "合成系統轉移武器能力"
+   ],
+   "hook": "把手牌當暗器擲出！在盤面上連鎖共鳴打出爽快爆發。",
+   "tags": [
+    "Roguelite",
+    "牌組構築",
+    "回合制策略"
+   ],
+   "_ai": true,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "cat": "games",
+   "title": "死霊の棲む廃屋敷からの脱出",
+   "developer": "nanonan",
+   "platform": "PC/Steam",
+   "platforms": [
+    "PC/Steam"
+   ],
+   "release": "即將推出：2026 年 11 月 29 日",
+   "genre": "休閒",
+   "price": "未定價",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5579450/a77dc4123347001c685c180076aab59328e65908/header.jpg?t=1794517776",
+   "imageSrc": "Steam",
+   "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5579450/4d4d14aa41822bb81187edc1399abf37287a7bc1/ss_4d4d14aa41822bb81187edc1399abf37287a7bc1.600x338.jpg?t=1794517776",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5579450/9be34340793a7d6b2fb0c2d106484b6ef15f256b/ss_9be34340793a7d6b2fb0c2d106484b6ef15f256b.600x338.jpg?t=1794517776",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5579450/aa781c2ada4e362ce18f858c2e56e772b3c04249/ss_aa781c2ada4e362ce18f858c2e56e772b3c04249.600x338.jpg?t=1794517776"
+   ],
+   "watch": [
+    {
+     "name": "Steam 商店頁",
+     "url": "https://store.steampowered.com/app/5579450/"
+    }
+   ],
+   "mod": "acgn",
+   "id": "games_44f25c59e333",
+   "synopsis": "神秘學雜誌記者山田香苗造訪荒廢逾20年的知名鬧鬼日式宅邸，卻意外受困其中。她必須解開各處詭異謎團，探尋未知存在的意圖並設法逃出生天。",
+   "highlights": [
+    "廢棄日式宅邸探險",
+    "調查解謎逃離凶宅",
+    "探尋未知存在的意圖"
+   ],
+   "hook": "身陷荒廢20年的恐怖凶宅，你能否解開謎團活著逃出？",
+   "tags": [
+    "解謎逃脫",
+    "恐怖",
+    "冒險"
+   ],
+   "_ai": true,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "cat": "games",
+   "title": "散櫻亂武 ~絢爛競演~ ",
+   "developer": "BakaFire Party, The Sakura Scholar",
+   "platform": "PC/Steam",
+   "platforms": [
+    "PC/Steam",
+    "Mac"
+   ],
+   "release": "即將推出：2026 年 11 月 29 日",
+   "genre": "策略、搶先體驗",
+   "price": "未定價",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3446770/f42005deb880b11b92698df6fb36ea74d25db9c5/header_tchinese.jpg?t=1795420926",
+   "imageSrc": "Steam",
+   "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3446770/50f5004a3b01d24fd2a4944db91c758ba5a9f11f/ss_50f5004a3b01d24fd2a4944db91c758ba5a9f11f.600x338.jpg?t=1795420926",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3446770/cdcfbfa3fac3037228c0e1771f26ee12735b5ce3/ss_cdcfbfa3fac3037228c0e1771f26ee12735b5ce3.600x338.jpg?t=1795420926",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3446770/3b8b8d9ba68dc61ecc587c8ee36dad5d3e2ccc5e/ss_3b8b8d9ba68dc61ecc587c8ee36dad5d3e2ccc5e.600x338.jpg?t=1795420926"
+   ],
+   "watch": [
+    {
+     "name": "Steam 商店頁",
+     "url": "https://store.steampowered.com/app/3446770/"
+    }
+   ],
+   "mod": "acgn",
+   "id": "games_51d92a69230f",
+   "synopsis": "主打「眼前構築型」的決鬥卡牌遊戲。牌組僅由10張卡牌構成，玩家須先挑選兩位女神獲取力量，在確認對手所選的女神後，即時構築戰術並展開頂尖對決。",
+   "highlights": [
+    "雙女神力量組合機制",
+    "僅需10張卡的精簡牌組",
+    "見招拆招的眼前構築"
+   ],
+   "hook": "確認對手陣容才組牌！10張牌的極限心戰與策略博弈。",
+   "tags": [
+    "卡牌對戰",
+    "策略",
+    "日系"
+   ],
+   "_ai": true,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "cat": "games",
+   "title": "Discord - 聊天、玩遊戲、消磨時間",
+   "developer": "Discord Inc.",
+   "platform": "手機",
+   "platforms": [
+    "iOS",
+    "Android（多數同步）"
+   ],
+   "release": "上架 2015-05-21",
+   "genre": "社交",
+   "price": "免費",
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/51/1a/5c/511a5c6c-5bce-fa96-9bcd-5a7ebdda0b71/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+   "imageSrc": "App Store",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/6b/df/176bdf6b-a84a-97e9-2234-8e1a1294870b/1242x2208_-_1_GroupChat.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/f8/b0/aaf8b04d-aeaf-0c0a-400c-ccfb4814bd8e/1242x2208_-_2_Stream.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/ff/6b/7eff6b74-cd45-783d-6916-c5e5d78b9344/1242x2208_-_3_SeeWhos.png/392x696bb.png"
+   ],
+   "watch": [
+    {
+     "name": "App Store",
+     "url": "https://apps.apple.com/tw/app/discord-%E8%81%8A%E5%A4%A9-%E7%8E%A9%E9%81%8A%E6%88%B2-%E6%B6%88%E7%A3%A8%E6%99%82%E9%96%93/id985746746?uo=4"
+    },
+    {
+     "name": "Google Play 搜尋",
+     "url": "https://play.google.com/store/search?c=apps&q=Discord%20-%20%E8%81%8A%E5%A4%A9%E3%80%81%E7%8E%A9%E9%81%8A%E6%88%B2%E3%80%81%E6%B6%88%E7%A3%A8%E6%99%82%E9%96%93"
+    }
+   ],
+   "mod": "acgn",
+   "id": "games_0776ddc5ea22",
+   "synopsis": "專為遊戲與社群打造的通訊軟體。具備低延遲直播、無縫語音與文字聊天功能，支援自訂表情貼圖，讓玩家在跨平台遊玩時能輕鬆與朋友哈啦打屁。",
+   "highlights": [
+    "低延遲高畫質螢幕直播",
+    "自由進出的無通話語音",
+    "自訂貼圖音效個人空間"
+   ],
+   "hook": "打game必備的語音神器，隨時揪團連線、直播分享零時差！",
+   "tags": [
+    "社群軟體",
+    "語音通訊",
+    "跨平台"
+   ],
+   "_ai": true,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "cat": "novel",
+   "origin": "韓國網路小說",
+   "title_orig": "매일10시무료 시리즈 에디션",
+   "author": "조도모",
+   "image": "https://comicthumb-phinf.pstatic.net/20260908_242/pocket_1788859310884fljdO_JPEG/%C8%E6%B5%B5%C8%B8%B1%CD.jpg?type=m79",
+   "imageSrc": "Naver Series",
+   "watch": [
+    {
+     "name": "Naver Series",
+     "url": "https://series.naver.com/novel/detail.series?productNo=14703478"
+    }
+   ],
+   "mod": "acgn",
+   "id": "novel_4937b37df179",
+   "title": "每日10點免費 系列版（매일10시무료 시리즈 에디션）",
+   "_ai": true,
+   "synopsis": "",
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "cat": "novel",
+   "origin": "韓國網路小說",
+   "title_orig": "타임딜",
+   "author": "건태양",
+   "image": "https://comicthumb-phinf.pstatic.net/20261119_269/pocket_1795076239568eOyr1_JPEG/%C7%E0%BF%EE-%BF%F8%B5%F4-%C7%A5%C1%F6-850x1250.jpg?type=m79",
+   "imageSrc": "Naver Series",
+   "watch": [
+    {
+     "name": "Naver Series",
+     "url": "https://series.naver.com/novel/detail.series?productNo=15042121"
+    }
+   ],
+   "mod": "acgn",
+   "id": "novel_8dc4613dbf56",
+   "title": "限時特惠（타임딜）",
+   "_ai": true,
+   "synopsis": "",
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "cat": "novel",
+   "origin": "韓國網路小說",
+   "title_orig": "타임딜",
+   "author": "농구광",
+   "image": "https://comicthumb-phinf.pstatic.net/20261120_110/pocket_1795156708701dlcDu_JPEG/%B9%F6%B8%B2%B9%DE%C0%BA_%C1%FC%B2%DB%C0%CC_EX%B1%DE_%B0%A2%BC%BA%C7%D4_%C5%B8%C0%CC%C6%B2_%BD%C3%BE%C8.jpg?type=m79",
+   "imageSrc": "Naver Series",
+   "watch": [
+    {
+     "name": "Naver Series",
+     "url": "https://series.naver.com/novel/detail.series?productNo=15048057"
+    }
+   ],
+   "mod": "acgn",
+   "id": "novel_30254d3de244",
+   "title": "限時特惠（타임딜）",
+   "_ai": true,
+   "synopsis": "",
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "cat": "games",
+   "title": "ANU: Tablets of Thoth",
+   "developer": "PangeaSuperCorp©",
+   "platform": "PC/Steam",
+   "platforms": [
+    "PC/Steam",
+    "Mac"
+   ],
+   "release": "2026 年 11 月 28 日",
+   "genre": "動作、冒險",
+   "price": "NT$ 226",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4259950/78909e8081965b66b0cf1df22b42a16efcb0b67f/header.jpg?t=1795892413",
+   "imageSrc": "Steam",
+   "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4259950/fc234b9781f84c8af4ceb6b13d5c41b05b144a3a/ss_fc234b9781f84c8af4ceb6b13d5c41b05b144a3a.600x338.jpg?t=1795892413",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4259950/aacf4d70f7a3de9a2225f516aefa34879ddd4b7f/ss_aacf4d70f7a3de9a2225f516aefa34879ddd4b7f.600x338.jpg?t=1795892413",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4259950/1b020ee570c7af5d354650db180b615b393bc7e6/ss_1b020ee570c7af5d354650db180b615b393bc7e6.600x338.jpg?t=1795892413"
+   ],
+   "watch": [
+    {
+     "name": "Steam 商店頁",
+     "url": "https://store.steampowered.com/app/4259950/"
+    }
+   ],
+   "mod": "acgn",
+   "id": "games_9e5b64df0702",
+   "synopsis": "這是一款3D平台冒險遊戲，玩家扮演轉世的胡狼神阿努，在古埃及奔跑、攀爬、游泳與航行，運用「靈魂虹吸」擊敗亡靈，阻止黑暗術士巫毒禿鷹。",
+   "highlights": [
+    "豐富的3D動作平台移動",
+    "使用靈魂虹吸擊敗亡靈",
+    "探索古埃及並收集文物"
+   ],
+   "hook": "化身胡狼神暢遊古埃及，運用獨特能力打倒黑暗勢力！",
+   "tags": [
+    "3D平台",
+    "冒險",
+    "動作",
+    "奇幻"
+   ],
+   "_ai": true,
+   "added": "2026-11-28",
+   "updated": "2026-11-29"
+  },
+  {
+   "cat": "anime",
+   "season_type": "current",
+   "season": "2026 秋",
+   "title_orig": "ブラッククローバー 第2期",
+   "studio": "Studio Pierrot",
+   "latest": "第9話",
+   "broadcast": "每週六 23:00（日本）",
+   "episodes": "未公布",
+   "original": "漫畫改編",
+   "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195604-tSZcfKbVqSEG.jpg",
+   "imageSrc": "AniList",
+   "watch": [
+    {
+     "name": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover"
+    },
+    {
+     "name": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2432940"
+    },
+    {
+     "name": "iQ",
+     "url": "https://www.iq.com/album/qchxviq611"
+    },
+    {
+     "name": "在動畫瘋搜尋",
+     "url": "https://www.google.com/search?q=site%3Aani.gamer.com.tw%20%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%90%E3%83%BC%20%E7%AC%AC2%E6%9C%9F"
+    }
+   ],
+   "mod": "acgn",
+   "id": "anime_f83dab52b93c",
+   "title": "黑色五葉草 第二季",
+   "synopsis": "三極惡佔領黑桃王國，亞斯塔與魔法騎士團發動突襲營救隊長，卻陷入超乎想像的殘酷苦戰。亞斯塔必須超越極限，守護同伴並兌現與尤諾的承諾。",
+   "hook": "迎戰最強敵手，亞斯塔突破極限的熱血死鬥！",
+   "tags": [
+    "動作",
+    "奇幻",
+    "冒險",
+    "搞笑"
+   ],
+   "_ai": true,
+   "added": "2026-11-22",
+   "updated": "2026-11-29"
+  },
   {
    "cat": "comic",
    "origin": "日漫",
@@ -628,50 +1260,6 @@
     "戀愛模擬",
     "休閒",
     "幽默"
-   ],
-   "_ai": true,
-   "added": "2026-11-28",
-   "updated": "2026-11-28"
-  },
-  {
-   "cat": "games",
-   "title": "ANU: Tablets of Thoth",
-   "developer": "PangeaSuperCorp©",
-   "platform": "PC/Steam",
-   "platforms": [
-    "PC/Steam",
-    "Mac"
-   ],
-   "release": "即將推出：2026 年 11 月 28 日",
-   "genre": "動作、冒險",
-   "price": "未定價",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4259950/78909e8081965b66b0cf1df22b42a16efcb0b67f/header.jpg?t=1795600363",
-   "imageSrc": "Steam",
-   "screenshots": [
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4259950/fc234b9781f84c8af4ceb6b13d5c41b05b144a3a/ss_fc234b9781f84c8af4ceb6b13d5c41b05b144a3a.600x338.jpg?t=1795600363",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4259950/aacf4d70f7a3de9a2225f516aefa34879ddd4b7f/ss_aacf4d70f7a3de9a2225f516aefa34879ddd4b7f.600x338.jpg?t=1795600363",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4259950/1b020ee570c7af5d354650db180b615b393bc7e6/ss_1b020ee570c7af5d354650db180b615b393bc7e6.600x338.jpg?t=1795600363"
-   ],
-   "watch": [
-    {
-     "name": "Steam 商店頁",
-     "url": "https://store.steampowered.com/app/4259950/"
-    }
-   ],
-   "mod": "acgn",
-   "id": "games_9e5b64df0702",
-   "synopsis": "這是一款3D平台冒險遊戲，玩家扮演轉世的胡狼神阿努，在古埃及奔跑、攀爬、游泳與航行，運用「靈魂虹吸」擊敗亡靈，阻止黑暗術士巫毒禿鷹。",
-   "highlights": [
-    "豐富的3D動作平台移動",
-    "使用靈魂虹吸擊敗亡靈",
-    "探索古埃及並收集文物"
-   ],
-   "hook": "化身胡狼神暢遊古埃及，運用獨特能力打倒黑暗勢力！",
-   "tags": [
-    "3D平台",
-    "冒險",
-    "動作",
-    "奇幻"
    ],
    "_ai": true,
    "added": "2026-11-28",
@@ -1857,51 +2445,6 @@
     "科幻",
     "動作",
     "劇情"
-   ],
-   "_ai": true,
-   "added": "2026-11-22",
-   "updated": "2026-11-22"
-  },
-  {
-   "cat": "anime",
-   "season_type": "current",
-   "season": "2026 秋",
-   "title_orig": "ブラッククローバー 第2期",
-   "studio": "Studio Pierrot",
-   "latest": "第8話",
-   "broadcast": "每週六 23:00（日本）",
-   "episodes": "未公布",
-   "original": "漫畫改編",
-   "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195604-tSZcfKbVqSEG.jpg",
-   "imageSrc": "AniList",
-   "watch": [
-    {
-     "name": "Crunchyroll",
-     "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover"
-    },
-    {
-     "name": "Bilibili TV",
-     "url": "https://www.bilibili.tv/en/media/2432940"
-    },
-    {
-     "name": "iQ",
-     "url": "https://www.iq.com/album/qchxviq611"
-    },
-    {
-     "name": "在動畫瘋搜尋",
-     "url": "https://www.google.com/search?q=site%3Aani.gamer.com.tw%20%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%90%E3%83%BC%20%E7%AC%AC2%E6%9C%9F"
-    }
-   ],
-   "mod": "acgn",
-   "id": "anime_f83dab52b93c",
-   "title": "黑色五葉草 第二季",
-   "synopsis": "三極惡佔領黑桃王國，亞斯塔與魔法騎士團發動突襲營救隊長，卻陷入超乎想像的殘酷苦戰。亞斯塔必須超越極限，守護同伴並兌現與尤諾的承諾。",
-   "hook": "迎戰最強敵手，亞斯塔突破極限的熱血死鬥！",
-   "tags": [
-    "動作",
-    "奇幻",
-    "冒險",
-    "搞笑"
    ],
    "_ai": true,
    "added": "2026-11-22",

@@ -1,9 +1,229 @@
 {
  "meta": {
-  "last_updated": "2026-11-28T16:59+08:00",
+  "last_updated": "2026-11-29T03:59+08:00",
   "seed": false
  },
  "items": [
+  {
+   "id": "news_eba51d77659f",
+   "mod": "news",
+   "cat": "news",
+   "title": "【電玩瘋】手機週報《魔物獵人 崛起 NETFLIX》、《hololive 麻將》與《Inugrams》等遊戲",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=315778",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "巴哈姆特電玩瘋本週共介紹了 11 款精選手機遊戲作品",
+    "內容包含卡普空與 Netflix 合作的多人動作遊戲魔物獵人",
+    "報導還提及了射擊新作以及我推的孩子官方益智遊戲"
+   ],
+   "summary": "巴哈姆特電玩瘋本週共介紹了 11 款精選手機遊戲作品",
+   "pick": true,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "news_b7142dad30f1",
+   "mod": "news",
+   "cat": "news",
+   "title": "歌手 LiSA 與聲優鈴木達央宣佈離婚 結束近 7 年夫妻關係",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=315777",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "業界",
+   "points": [
+    "知名動漫歌手 LiSA 與聲優鈴木達央於官網宣布離婚",
+    "兩人於 2020 年登記結婚並於 2023 年迎來第一子",
+    "雙方正式結束了長達近 7 年的夫妻婚姻關係"
+   ],
+   "summary": "知名動漫歌手 LiSA 與聲優鈴木達央於官網宣布離婚",
+   "pick": true,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "news_733572757728",
+   "mod": "news",
+   "cat": "news",
+   "title": "雪宮冬推出新作漫畫《Girl Meets Cakeboy》",
+   "url": "https://www.animenewsnetwork.com/news/2026-11-28/fuyu-yukimiya-launches-girl-meets-cakeboy-manga/.243920",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "漫畫",
+   "points": [
+    "漫畫家雪宮冬宣布將推出全新漫畫連載作品",
+    "該作者過去曾創作過《櫻的獻身》等漫畫作品",
+    "全新漫畫系列預計將於 12 月 24 日正式展開連載"
+   ],
+   "summary": "漫畫家雪宮冬宣布將推出全新漫畫連載作品",
+   "pick": false,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "news_c51b5bab24ad",
+   "mod": "news",
+   "cat": "news",
+   "title": "《武士芭蕾伶娜 -巴黎之花-》動畫電影影評發布",
+   "url": "https://www.animenewsnetwork.com/review/samurai-ballerina-letoile-de-paris-en-fleur/anime-movie/.243707",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "影評介紹了動畫電影《武士芭蕾伶娜 -巴黎之花-》",
+    "該作品被形容為本質上展現跨文化融合的動畫",
+    "評論指出作品雖然概念聽來平凡但整體非常具有娛樂性"
+   ],
+   "summary": "影評介紹了動畫電影《武士芭蕾伶娜 -巴黎之花-》",
+   "pick": false,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "news_60fa0e7941ac",
+   "mod": "news",
+   "cat": "news",
+   "title": "小說《魔導帝的助手打破第二次大災難》宣佈改編漫畫",
+   "url": "https://www.animenewsnetwork.com/news/2026-11-28/sty-the-sorcery-emperor-aide-breaks-the-second-catastrophe-novels-get-manga-adaptation/.244083",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "漫畫",
+   "points": [
+    "由 Sty 所創作的輕小說作品正式確定改編為漫畫版",
+    "漫畫改編版本由漫畫家奧田枠負責繪製",
+    "改編漫畫已於本週四正式展開連載與讀者見面"
+   ],
+   "summary": "由 Sty 所創作的輕小說作品正式確定改編為漫畫版",
+   "pick": false,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "news_8c872f99cdbd",
+   "mod": "news",
+   "cat": "news",
+   "title": "乾夏寧加入動畫《#我正在尋找殭屍》配音陣容",
+   "url": "https://www.animenewsnetwork.com/news/2026-11-28/natsune-inui-joins-cast-of-im-looking-for-a-zombie-anime/.244269",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "聲優乾夏寧確定加入動畫《#我正在尋找殭屍》演出",
+    "乾夏寧將在本作中為名為 Zomko 的殭屍角色獻聲",
+    "該角色在設定上是一名不具攻擊性的特殊殭屍"
+   ],
+   "summary": "聲優乾夏寧確定加入動畫《#我正在尋找殭屍》演出",
+   "pick": false,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "news_09011f51efad",
+   "mod": "news",
+   "cat": "news",
+   "title": "美國德州 Anime Frontier 將舉行《Maiden Blood》動畫世界首映",
+   "url": "https://www.animenewsnetwork.com/news/2026-11-28/texas-anime-frontier-to-screen-world-premiere-of-maiden-blood-anime/.244258",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "動畫活動 Anime Frontier 將在德州沃斯堡舉行世界首映",
+    "該展會預計放映動畫作品《Maiden Blood》",
+    "監督岸誠二與製作人北林達也將於 12 月 5 日到場"
+   ],
+   "summary": "動畫活動 Anime Frontier 將在德州沃斯堡舉行世界首映",
+   "pick": false,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "news_dc011cc0ae82",
+   "mod": "news",
+   "cat": "news",
+   "title": "《藥師少女的獨語》第三季第 57 集各項問題逐漸浮現",
+   "url": "https://www.animenewsnetwork.com/review/the-apothecary-diaries-season-3/episode-57/.244278",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "本週迎來動畫《藥師少女的獨語》第三季第 57 集",
+    "影評指出本週的單集標題完全如實反映了劇情走向",
+    "故事中的各項複雜問題在最新一集中確實不斷積累"
+   ],
+   "summary": "本週迎來動畫《藥師少女的獨語》第三季第 57 集",
+   "pick": false,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "news_227a3bff7db1",
+   "mod": "news",
+   "cat": "news",
+   "title": "Naver Webtoon 短影音 App「Cuts Make」榮獲韓國 Google Play 2026 年度最佳應用程式",
+   "url": "https://www.animenewsnetwork.com/news/2026-11-28/naver-webtoon-cuts-make-app-wins-google-play-best-app-of-the-year-award-for-2026-in-s-korea/.244076",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "業界",
+   "points": [
+    "Naver Webtoon 旗下應用 Cuts Make 榮獲年度最佳 App",
+    "該獎項為南韓 Google Play 所評選的年度榮譽",
+    "該程式允許用戶使用官方授權的網漫 IP 製作短影音"
+   ],
+   "summary": "Naver Webtoon 旗下應用 Cuts Make 榮獲年度最佳 App",
+   "pick": false,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "news_9d51a4b31bc6",
+   "mod": "news",
+   "cat": "news",
+   "title": "歌手 LiSA 與聲優鈴木達央宣佈離婚",
+   "url": "https://www.animenewsnetwork.com/interest/2026-11-28/singer-lisa-voice-actor-tatsuhisa-suzuki-announce-divorce/.244275",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "業界",
+   "points": [
+    "日本知名歌手 LiSA 與聲優鈴木達央對外宣布離婚",
+    "兩位演藝界名人分別透過各自的管道獨立發表聲明",
+    "此消息公開後引起了動漫與音樂業界的高度關注"
+   ],
+   "summary": "日本知名歌手 LiSA 與聲優鈴木達央對外宣布離婚",
+   "pick": false,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "news_c18af84a2ee1",
+   "mod": "news",
+   "cat": "news",
+   "title": "《裝備製作大師》PC 與手機遊戲於臺港澳及韓國正式上線",
+   "url": "https://www.animenewsnetwork.com/news/2026-11-28/temppal-overgeared-pc-mobile-game-debuts-in-korea-taiwan-hong-kong-macau/.244240",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "改編遊戲《Temppal: Overgeared》於台港澳與韓國推出",
+    "遊戲支援 PC 與智慧型手機跨平台遊玩體驗",
+    "原作網漫與小說在南韓 Kakao Page 累積超過 13 億次點擊"
+   ],
+   "summary": "改編遊戲《Temppal: Overgeared》於台港澳與韓國推出",
+   "pick": true,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
   {
    "id": "news_180eeea889f8",
    "mod": "news",
