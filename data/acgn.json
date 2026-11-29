@@ -1,11 +1,11 @@
 {
  "meta": {
-  "last_updated": "2026-11-29T03:58+08:00",
+  "last_updated": "2026-11-29T16:48+08:00",
   "seed": false,
   "counts": {
    "anime": 18,
-   "comic": 37,
-   "games": 33,
+   "comic": 38,
+   "games": 38,
    "novel": 26
   }
  },
@@ -550,6 +550,256 @@
    "title": "限時特惠（타임딜）",
    "_ai": true,
    "synopsis": "",
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "cat": "comic",
+   "origin": "韓漫",
+   "title_orig": "마왕인데 용사가 너무 많음",
+   "author": "윤선웅",
+   "status": "連載中",
+   "latest": "",
+   "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx202986-0wn84aV9jlHq.jpg",
+   "imageSrc": "AniList",
+   "watch": [
+    {
+     "name": "Naver Webtoon",
+     "url": "https://comic.naver.com/webtoon/list?titleId=845002"
+    },
+    {
+     "name": "Naver Series",
+     "url": "https://series.naver.com/comic/detail.series?productNo=13430584"
+    },
+    {
+     "name": "WEBTOON",
+     "url": "https://www.webtoons.com/zh-hant/fantasy/too-many-heroes-for-the-demon-lord/list?title_no=9626"
+    }
+   ],
+   "mod": "acgn",
+   "id": "comic_2339b69e757c",
+   "title": "天才魔王的逆襲",
+   "synopsis": "按部就班的前魔王貝爾傑重生後，決心打破所有規矩！但綁架公主的計畫突生變數，他得用瘋狂的全新手段迎擊全大陸的勇者們。",
+   "hook": "看打破規矩的重生魔王，如何用不按牌理出牌的奇招大戰全大陸勇者！",
+   "tags": [
+    "奇幻",
+    "動作",
+    "重生",
+    "魔王"
+   ],
+   "_ai": true,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "cat": "games",
+   "title": "Infinite Night 2",
+   "developer": "SUHO LEE",
+   "platform": "Indie",
+   "platforms": [
+    "PC/Steam"
+   ],
+   "release": "2026 年 11 月 29 日",
+   "genre": "動作、獨立製作、角色扮演",
+   "price": "NT$ 76",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5389000/adb2f7b44a169f9417245300a3d67c7d0b8e1873/header.jpg?t=1795940172",
+   "imageSrc": "Steam",
+   "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5389000/3f2c657da893ce9bab515616b54689f3769c3481/ss_3f2c657da893ce9bab515616b54689f3769c3481.600x338.jpg?t=1795940172",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5389000/38e9342b24bd5ca644f0ae57034e065c1b53b00e/ss_38e9342b24bd5ca644f0ae57034e065c1b53b00e.600x338.jpg?t=1795940172",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5389000/68b03ce27e2e4814c05eda58c4524a475e53a733/ss_68b03ce27e2e4814c05eda58c4524a475e53a733.600x338.jpg?t=1795940172"
+   ],
+   "watch": [
+    {
+     "name": "Steam 商店頁",
+     "url": "https://store.steampowered.com/app/5389000/"
+    }
+   ],
+   "mod": "acgn",
+   "id": "games_ae1a14b99a9a",
+   "synopsis": "在這款單人暗黑奇幻動作RPG中，玩家將扮演凱爾迎戰敵群。靈活走位避開包圍，搭配裝備與寶珠自訂流派，點選專精節點一路殺向首領。",
+   "highlights": [
+    "避開敵群展開暗黑奇幻戰鬥",
+    "搭配裝備與寶珠自訂流派",
+    "點選專精節點挑戰各大首領"
+   ],
+   "hook": "喜歡單人暗黑奇幻動作RPG的玩家，快來搭配流派突破重圍挑戰首領吧！",
+   "tags": [
+    "動作角色扮演",
+    "暗黑奇幻",
+    "單人"
+   ],
+   "_ai": true,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "cat": "games",
+   "title": "末日危城-希望",
+   "developer": "冬禾游戏",
+   "platform": "Indie",
+   "platforms": [
+    "PC/Steam"
+   ],
+   "release": "2026 年 11 月 29 日",
+   "genre": "動作、冒險、獨立製作",
+   "price": "NT$ 192",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4249700/4195797ebc63f10d536379724072658104c0d674/header.jpg?t=1795940122",
+   "imageSrc": "Steam",
+   "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4249700/6ec9a9169e4f9f5af97d61aff7807dc24b9fe513/ss_6ec9a9169e4f9f5af97d61aff7807dc24b9fe513.600x338.jpg?t=1795940122",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4249700/59f596dc5fa296d5d908f193b3a6e065e78215bd/ss_59f596dc5fa296d5d908f193b3a6e065e78215bd.600x338.jpg?t=1795940122",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4249700/a087ad4843708951031632cc701df6dfb5cf4965/ss_a087ad4843708951031632cc701df6dfb5cf4965.600x338.jpg?t=1795940122"
+   ],
+   "watch": [
+    {
+     "name": "Steam 商店頁",
+     "url": "https://store.steampowered.com/app/4249700/"
+    }
+   ],
+   "mod": "acgn",
+   "id": "games_3e1078cb4b7d",
+   "synopsis": "《末日危城-希望》是一款末日生存角色扮演遊戲。玩家將在開放的喪屍世界中搜集物資、製造裝備與解任務，努力活下去並尋求復興文明的希望。",
+   "highlights": [
+    "開放式喪屍末日世界探索",
+    "搜集物資並自由製造裝備",
+    "執行各項任務尋找文明希望"
+   ],
+   "hook": "踏入危機四伏的喪屍末日世界，搜集物資打造裝備，努力為文明帶來希望！",
+   "tags": [
+    "末日生存",
+    "角色扮演",
+    "開放世界",
+    "喪屍"
+   ],
+   "_ai": true,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "cat": "games",
+   "title": "PeeVPee",
+   "developer": "DarkNest Games",
+   "platform": "Indie",
+   "platforms": [
+    "PC/Steam"
+   ],
+   "release": "2026 年 11 月 28 日",
+   "genre": "動作、休閒、獨立製作",
+   "price": "NT$ 127",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5086460/5cf13f8ef535f54851fa4ebfd4d5c9ac905e3ec6/header.jpg?t=1795931656",
+   "imageSrc": "Steam",
+   "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5086460/7e9806097a8c9a3a6e2d15160d472a4618111e77/ss_7e9806097a8c9a3a6e2d15160d472a4618111e77.600x338.jpg?t=1795931656",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5086460/e7ae2f7ec05ea44d7b37692efb6fb3319a83e91f/ss_e7ae2f7ec05ea44d7b37692efb6fb3319a83e91f.600x338.jpg?t=1795931656",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5086460/cd04f0be0cd35383fb4dcd69625061bddb0c9ddc/ss_cd04f0be0cd35383fb4dcd69625061bddb0c9ddc.600x338.jpg?t=1795931656"
+   ],
+   "watch": [
+    {
+     "name": "Steam 商店頁",
+     "url": "https://store.steampowered.com/app/5086460/"
+    }
+   ],
+   "mod": "acgn",
+   "id": "games_de28db6f9d1d",
+   "synopsis": "這是一款玩法荒謬混亂的多人派對遊戲！玩家必須狂喝飲料灌滿膀胱，並瞄準各個角落與朋友互相比拚，努力尿在最多地方來佔領地盤贏得最終勝利。",
+   "highlights": [
+    "狂喝飲料灌滿膀胱展開對決",
+    "瞄準各處尿尿爭奪地盤",
+    "混亂歡樂的多人派對玩法"
+   ],
+   "hook": "揪朋友一起來亂！看誰能喝最多、尿得最準，搶下最多地盤贏得派對之冠！",
+   "tags": [
+    "多人派對",
+    "派對遊戲",
+    "休閒對戰"
+   ],
+   "_ai": true,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "cat": "games",
+   "title": "Vampire Must Die: Chain Divine",
+   "developer": "ヒノガタリ",
+   "platform": "Indie",
+   "platforms": [
+    "PC/Steam"
+   ],
+   "release": "2026 年 11 月 28 日",
+   "genre": "動作、獨立製作、策略",
+   "price": "NT$ 89",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5521340/46cfce1093db84dbb55be925ee8e31aa5b480c5a/header.jpg?t=1795929505",
+   "imageSrc": "Steam",
+   "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5521340/ceebc15eb9ecdc85a37f6a17ece4130ae7995b67/ss_ceebc15eb9ecdc85a37f6a17ece4130ae7995b67.600x338.jpg?t=1795929505",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5521340/a97ce4d964bf0072c12009148ddd6494cc671ef5/ss_a97ce4d964bf0072c12009148ddd6494cc671ef5.600x338.jpg?t=1795929505",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5521340/47df75ab57fd20979d6982bbbbdfc3bd340d4cfa/ss_47df75ab57fd20979d6982bbbbdfc3bd340d4cfa.600x338.jpg?t=1795929505"
+   ],
+   "watch": [
+    {
+     "name": "Steam 商店頁",
+     "url": "https://store.steampowered.com/app/5521340/"
+    }
+   ],
+   "mod": "acgn",
+   "id": "games_a49ceeef12e9",
+   "synopsis": "這是一款像素風塔防Roguelite遊戲。玩家將刻劃符印守護水晶免受吸血鬼侵襲，利用聖火桶轟炸、擊飛敵人製造連鎖碰撞，或親持武器迎戰。",
+   "highlights": [
+    "刻印符印守護水晶抵禦吸血鬼",
+    "聖火桶轟炸與敵人連鎖碰撞",
+    "隨機升級選項或用自身武器迎戰"
+   ],
+   "hook": "爽快把敵人打上天！結合符印防守與連鎖物理反應的像素塔防肉鴿等你挑戰。",
+   "tags": [
+    "塔防",
+    "Roguelite",
+    "像素風格"
+   ],
+   "_ai": true,
+   "added": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "cat": "games",
+   "title": "扑克江湖",
+   "developer": "Zhanjidao",
+   "platform": "Indie",
+   "platforms": [
+    "PC/Steam"
+   ],
+   "release": "2026 年 11 月 28 日",
+   "genre": "獨立製作、策略",
+   "price": "NT$ 86",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5440590/00b56bde3be4a0ad661203f949d367de062b6b5c/header.jpg?t=1795923231",
+   "imageSrc": "Steam",
+   "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5440590/a890a546c12f0c2079530103b1562d38234871e4/ss_a890a546c12f0c2079530103b1562d38234871e4.600x338.jpg?t=1795923231",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5440590/f62d65cff72d543aa79f4772d1b591cf5f46b2af/ss_f62d65cff72d543aa79f4772d1b591cf5f46b2af.600x338.jpg?t=1795923231",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5440590/db52e90d834775412878aa2125fb67c22c6b9c94/ss_db52e90d834775412878aa2125fb67c22c6b9c94.600x338.jpg?t=1795923231"
+   ],
+   "watch": [
+    {
+     "name": "Steam 商店頁",
+     "url": "https://store.steampowered.com/app/5440590/"
+    }
+   ],
+   "mod": "acgn",
+   "id": "games_22e1cc3c0e47",
+   "synopsis": "本作是一款以撲克牌為核心的單人回合制武俠冒險遊戲。玩家可配對點數與花色施展武學，利用共享牌池換牌，率領五位俠士遊歷三大區域並打造流派。",
+   "highlights": [
+    "撲克點數與花色搭配施展武功",
+    "共享牌池自由換牌構築戰術",
+    "五位俠士遊歷三大區域"
+   ],
+   "hook": "撲克結合武俠！配對點數花色出招，享受極具創意的單人回合制江湖冒險。",
+   "tags": [
+    "回合制",
+    "武俠",
+    "卡牌",
+    "冒險"
+   ],
+   "_ai": true,
    "added": "2026-11-29",
    "updated": "2026-11-29"
   },
