@@ -1,9 +1,115 @@
 {
  "meta": {
-  "last_updated": "2026-11-28T02:57+08:00",
+  "last_updated": "2026-12-01T06:22+08:00",
   "seed": false
  },
  "items": [
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "The Cost of Avoiding Difficult Conversations",
+   "url": "https://hbr.org/2026/11/what-goes-unsaid-could-undermine-your-leadership",
+   "source": "Harvard Business Review",
+   "original": "An HBR Executive Masterclass with HBS senior lecturer Christina Wing.",
+   "id": "en_c7e9dc7ade0b",
+   "translation": "由哈佛商學院資深講師克莉絲汀娜·溫恩主持的HBR高階主管大師班。",
+   "points": [
+    "Executive Masterclass = 高階主管大師班",
+    "senior lecturer = 資深講師",
+    "with = 由...主持 / 與...合作"
+   ],
+   "category": "人脈拓展",
+   "difficulty": "初級",
+   "dictWord": "Executive Masterclass",
+   "added": "2026-12-01",
+   "updated": "2026-12-01"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "An AI Supplier Wants Your Data. Here’s How to Negotiate.",
+   "url": "https://hbr.org/2026/11/an-ai-supplier-wants-your-data-heres-how-to-negotiate",
+   "source": "Harvard Business Review",
+   "original": "Lessons from an analysis of 28 companies’ agreements.",
+   "id": "en_6723c54cdb43",
+   "translation": "從28家公司的協議分析中學到的經驗教訓。",
+   "points": [
+    "Lessons from = 從...中學到的教訓",
+    "analysis of = 對...的分析",
+    "agreements = 協議／合約"
+   ],
+   "category": "談判協商",
+   "difficulty": "中級",
+   "dictWord": "agreements",
+   "added": "2026-12-01",
+   "updated": "2026-12-01"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "Most CEOs Join the Board When They Step Down. That’s a Mistake.",
+   "url": "https://hbr.org/2026/11/most-ceos-join-the-board-when-they-step-down-thats-a-mistake",
+   "source": "Harvard Business Review",
+   "original": "Tim Cook’s decision to stay on at Apple could make it harder for John Ternus to take charge.",
+   "id": "en_2bfe2452f5cf",
+   "translation": "提姆·庫克繼續留在蘋果公司的決定，可能會讓約翰·特努斯接掌大局變得更加困難。",
+   "points": [
+    "stay on = 續任／留任",
+    "make it harder for = 使得...變得更困難",
+    "take charge = 接管／接掌大局"
+   ],
+   "category": "報告撰寫",
+   "difficulty": "高級",
+   "dictWord": "take charge",
+   "added": "2026-12-01",
+   "updated": "2026-12-01"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜におきまして",
+   "level": "N2",
+   "category": "敬語",
+   "original": "本会議は、来月東京の本社におきまして開催される予定でございます。",
+   "translation": "本次會議預定於下個月在東京總公司舉辦。",
+   "points": [
+    "【N2文法】表示時間、場所、領域等，為「〜で」的升級版禮貌說法，常用於正式文書或口頭報告。",
+    "【商用場景】適用於大型活動、會議、儀式等官方通知，或是向客戶及上司報告重要場所與時間。",
+    "【例句對照】弊社におきましては、新商品の開発に全力で取り組んでおります。（本公司正全力投入於新產品的開發。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "おいて",
+   "id": "ja_dfa431aeb249",
+   "added": "2026-12-01",
+   "updated": "2026-12-01"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "お〜願います",
+   "level": "N3",
+   "category": "敬語",
+   "original": "詳細につきましては、添付の資料をご確認願います。",
+   "translation": "關於詳細內容，再請確認附件資料。",
+   "points": [
+    "【N3文法】「お＋動詞連用形＋願います」為客氣的請求表達方式，比直接命令更有禮貌。",
+    "【商用場景】適用於對平輩、客戶或一般商業往來郵件中，請求對方做某事時使用。",
+    "【例句對照】ご不明な点がございましたら、担当者までご連絡願います。（若有任何疑問，請與負責人聯繫。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "願う",
+   "id": "ja_18184223e3fd",
+   "added": "2026-12-01",
+   "updated": "2026-12-01"
+  },
   {
    "mod": "lang",
    "cat": "en",
@@ -215,238 +321,6 @@
    "id": "ja_52728996a909",
    "added": "2026-11-24",
    "updated": "2026-11-24"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "Our Favorite Management Tips on Managing Change Fatigue",
-   "url": "https://hbr.org/2026/11/our-favorite-management-tips-on-managing-change-fatigue",
-   "source": "Harvard Business Review",
-   "original": "A curated list from one of HBR’s most popular newsletters.",
-   "id": "en_6fb8c59ff0eb",
-   "translation": "精選自 HBR 最受歡迎的電子報之一。",
-   "points": [
-    "curated list = 精選清單",
-    "popular newsletter = 熱門電子報",
-    "one of + 名詞複數 = ……之一"
-   ],
-   "category": "商業詞彙",
-   "difficulty": "初級",
-   "dictWord": "curated",
-   "added": "2026-11-23",
-   "updated": "2026-11-23"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "Why Tariffs Aren’t Bringing Factories Back to the U.S.",
-   "url": "https://hbr.org/2026/11/why-tariffs-arent-bringing-factories-back-to-the-u-s",
-   "source": "Harvard Business Review",
-   "original": "As the auto industry shows, the economics of reshoring still don’t add up for many manufacturers.",
-   "id": "en_b1ae203cc364",
-   "translation": "正如汽車產業所顯示的，對許多製造商而言，回流的經濟效益仍然不合乎邏輯。",
-   "points": [
-    "auto industry = 汽車產業",
-    "reshoring = 製造業回流",
-    "add up = 合乎邏輯、說得通"
-   ],
-   "category": "談判協商",
-   "difficulty": "中級",
-   "dictWord": "reshoring",
-   "added": "2026-11-23",
-   "updated": "2026-11-23"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "Innovation Summit 2026: Block’s Jack Dorsey on Building a Company Around Intelligence",
-   "url": "https://hbr.org/podcast/2026/11/innovation-summit-2026-blocks-jack-dorsey-on-building-a-company-around-intelligence",
-   "source": "Harvard Business Review",
-   "original": "A conversation with the technology leader about how he’s adapting his organization for the future.",
-   "id": "en_42826a706dea",
-   "translation": "與這位科技領導者進行的對話，探討他如何為未來調整其組織。",
-   "points": [
-    "technology leader = 科技領導者",
-    "adapt... for... = 使……適應……",
-    "organization = 組織、機構"
-   ],
-   "category": "會議英文",
-   "difficulty": "中級",
-   "dictWord": "adapting",
-   "added": "2026-11-23",
-   "updated": "2026-11-23"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜を皮切りに（して）／〜を皮切りとして",
-   "level": "N1",
-   "category": "文法",
-   "original": "東京本社での新製品発表会を皮切りに、全国主要都市でのプロモーションツアーが開始されます。",
-   "translation": "以東京總公司的新產品發表會為開端，將開始在全國主要城市舉辦宣傳巡迴活動。",
-   "points": [
-    "【N1文法】表示以某個事件為起點，接著陸續展開一連串相同的動作或發展，後續通常接規模擴大的事情。",
-    "【商用場景】適用於企業發表會、新事業展開、全國性活動等大型商業企劃的公關文宣或正式報告中。",
-    "【例句對照】このプロジェクトは社内テストを皮切りに、段階的に一般ユーザーへも公開していく予定です。（這個專案將以內部測試為起點，預計階段性地向一般用戶公開。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "皮切り",
-   "id": "ja_88adde093bd8",
-   "added": "2026-11-23",
-   "updated": "2026-11-23"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "お納めいただく",
-   "level": "N2",
-   "category": "敬語",
-   "original": "大変心ばかりの品ではございますが、記念品としてお納めいただけますと幸いに存じます。",
-   "translation": "雖然是一點微薄的心意，若您能作為紀念品收下，將感到非常榮幸。",
-   "points": [
-    "【N2敬語】為「受け取る」的謙讓語「受け取る・もらう」的尊敬表現（納める）的使役／自謙組合，表示請對方收下禮物或資料。",
-    "【商用場景】在贈送客戶禮品、試用樣品或正式文件時，用來展現高度禮貌與謙遜的說法。",
-    "【例句對照】詳細な見積書を同封いたしましたので、ご査収の上、ご検討いただけますようお願い申し上げます。（已隨信附上詳細報價單，請您查收並協助評估。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "納める",
-   "id": "ja_7a312320d66b",
-   "added": "2026-11-23",
-   "updated": "2026-11-23"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "We’re Seeing the Costs of Moving Fast",
-   "url": "https://hbr.org/2026/11/were-seeing-the-costs-of-moving-fast",
-   "source": "Harvard Business Review",
-   "original": "Recent technology breakdowns suggest organizations aren’t spending adequate time and resources stress testing their operations.",
-   "id": "en_f949a04b5892",
-   "translation": "近期的技術故障顯示，各組織並未花費足夠的時間和資源來對其營運進行壓力測試。",
-   "points": [
-    "spend time and resources = 花費時間與資源",
-    "stress test = 壓力測試",
-    "technology breakdown = 技術故障"
-   ],
-   "category": "商業詞彙",
-   "difficulty": "中級",
-   "dictWord": "stress testing",
-   "added": "2026-11-22",
-   "updated": "2026-11-22"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "A Better Way to Foster Rigorous Debate in the Boardroom",
-   "url": "https://hbr.org/2026/11/a-better-way-to-foster-rigorous-debate-in-the-boardroom",
-   "source": "Harvard Business Review",
-   "original": "Use “the Cartesian voice” to encourage disciplined inquiry, skepticism, and discussion.",
-   "id": "en_453d8c26d2ae",
-   "translation": "運用「笛卡兒之聲」來鼓勵有紀律的探究、懷疑與討論。",
-   "points": [
-    "encourage discussion = 鼓勵討論",
-    "disciplined inquiry = 有紀律的探究",
-    "Cartesian voice = 笛卡兒之聲"
-   ],
-   "category": "會議英文",
-   "difficulty": "高級",
-   "dictWord": "skepticism",
-   "added": "2026-11-22",
-   "updated": "2026-11-22"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "The Case for “Small AI”",
-   "url": "https://hbr.org/2026/11/the-case-for-small-ai",
-   "source": "Harvard Business Review",
-   "original": "Stop overspending on technology your organization doesn’t need.",
-   "id": "en_d88e9e9a6d5b",
-   "translation": "停止在組織不需要的技術上過度支出。",
-   "points": [
-    "overspend on = 過度花費於",
-    "stop doing something = 停止做某事",
-    "organization = 組織"
-   ],
-   "category": "商務Email",
-   "difficulty": "初級",
-   "dictWord": "overspending",
-   "added": "2026-11-22",
-   "updated": "2026-11-22"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "How 3 Brands Bought in on the “Grand Theft Auto VI” Hype",
-   "url": "https://hbr.org/2026/11/how-3-brands-bought-in-on-the-grand-theft-auto-vi-hype",
-   "source": "Harvard Business Review",
-   "original": "Strategies for hitching your organization to the zeitgeist.",
-   "id": "en_2852f106c8af",
-   "translation": "將你的組織與時代精神相結合的策略。",
-   "points": [
-    "strategy for = ……的策略",
-    "hitch to = 附著於、與……結合",
-    "organization = 組織"
-   ],
-   "category": "商業詞彙",
-   "difficulty": "高級",
-   "dictWord": "zeitgeist",
-   "added": "2026-11-22",
-   "updated": "2026-11-22"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜を踏まえて",
-   "level": "N1",
-   "category": "文法",
-   "original": "前回の会議でのご意見を踏まえて、新規プロジェクトの企画書を修正いたしました。",
-   "translation": "考量到上次會議大家的意見，我們已經修改了新專案的企劃書。",
-   "points": [
-    "【N1文法】接在名詞後面，表示「根據」、「考量到」某個情況或事實來做決定、採取行動。",
-    "【商用場景】常用於企劃提案、會議總結或向客戶說明決策依據時，展現周全的思考過程。",
-    "【例句對照】市場の動向を踏まえて、来期の販売戦略を立案する必要があります。"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "踏まえる",
-   "id": "ja_31f338cc9481",
-   "added": "2026-11-22",
-   "updated": "2026-11-22"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜かねない",
-   "level": "N1",
-   "category": "ビジネス",
-   "original": "このまま納期が遅れれば、クライアントからの信用を失いかねない。",
-   "translation": "照這樣下去交期若再延誤，恐怕會失去客戶的信任。",
-   "points": [
-    "【N1文法】接在動詞連用形（ます形）後面，表示「有可能導致某種不好的結果」，帶有強烈的擔憂語氣。",
-    "【商用場景】常用於內部風險評估、向上司匯報危機或向團隊提出警告時使用。",
-    "【例句對照】不十分な説明では、お客様に誤解を与えかねませんのでご注意ください。"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "かねる",
-   "id": "ja_6d4c3c1361fb",
-   "added": "2026-11-22",
-   "updated": "2026-11-22"
   }
  ]
 }
