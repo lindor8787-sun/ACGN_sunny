@@ -260,7 +260,27 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "title"
+    "def": "title (of a book, film, etc.); heading"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "title (of rank or office)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "championship title"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "screen titles (in film or television); credits"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "title (published or released work)"
    }
   ]
  },
@@ -1344,16 +1364,6 @@
    }
   ]
  },
- "み": {
-  "ph": "うみ",
-  "senses": [
-   {
-    "pos": "名詞",
-    "zh": "",
-    "def": "sea; ocean; waters"
-   }
-  ]
- },
  "みな": {
   "ph": "みな",
   "senses": [
@@ -1676,6 +1686,11 @@
     "pos": "一段動詞",
     "zh": "",
     "def": "to come"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to become apparent; to be discernible; to see traces"
    }
   ]
  },
@@ -2671,6 +2686,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to use (language); to speak"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to perform (a trick); to resort to (a ruse)"
    }
   ]
  },
@@ -2966,6 +2986,31 @@
     "pos": "名詞",
     "zh": "",
     "def": "humidity"
+   }
+  ]
+ },
+ "み": {
+  "ph": "み",
+  "senses": [
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "fruit; nut"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "seed"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "(in broth) pieces of meat, vegetable, etc."
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "content; substance"
    }
   ]
  },
@@ -4566,6 +4611,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "adjustment; regulation; coordination; reconciliation"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "correction (of stock prices); levelling-off or decline in stock prices after a rise"
    }
   ]
  },
@@ -8501,6 +8551,11 @@
     "pos": "接尾語",
     "zh": "",
     "def": "-like; sort of; similar to; resembling"
+   },
+   {
+    "pos": "助動詞",
+    "zh": "",
+    "def": "it seems that ...; it looks like ...; apparently"
    }
   ]
  },

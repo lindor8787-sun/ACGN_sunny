@@ -3271,6 +3271,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "female (animal, plant)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "female (connector, part, etc.)"
    }
   ]
  },
@@ -4736,6 +4741,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "opponent (sports, etc.)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "target (of an action); object (of one's attention)"
    }
   ]
  },
@@ -7715,7 +7725,17 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "editing; compilation"
+    "def": "editing (a book, article, etc.); compilation; cutting (e.g. a video)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "editing (e.g. a file); changing (data)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "editor"
    }
   ]
  },
@@ -8461,6 +8481,16 @@
     "pos": "慣用表現",
     "zh": "",
     "def": "it would be appreciated (if); I would be grateful (if); it would be helpful (if)"
+   }
+  ]
+ },
+ "へっ": {
+  "ph": "へっ",
+  "senses": [
+   {
+    "pos": "感嘆詞",
+    "zh": "",
+    "def": "huh!; hah!; humph!; hmph!"
    }
   ]
  }

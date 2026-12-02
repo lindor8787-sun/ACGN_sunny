@@ -446,6 +446,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "mystery"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "mystery novel; detective story; mystery (genre)"
    }
   ]
  },
@@ -456,6 +461,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "mystery"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "mystery novel; detective story; mystery (genre)"
    }
   ]
  },
@@ -466,6 +476,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "mystery"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "mystery novel; detective story; mystery (genre)"
    }
   ]
  },
@@ -3310,7 +3325,12 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to have a result less severe than expected"
+    "def": "to suffice; to be enough; to get by with"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to escape (with only); to get away (with)"
    },
    {
     "pos": "五段動詞",
@@ -3926,6 +3946,21 @@
     "pos": "名詞",
     "zh": "",
     "def": "borrowing; debt; loan"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "favour owed; obligation"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "score to settle; grudge"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "debtor; debit"
    }
   ]
  },
@@ -5805,7 +5840,12 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to be safe (in baseball, go, etc.)"
+    "def": "to devote one's life (to); to live (for)"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to lead (a life; e.g. of lies); to live through (e.g. a time)"
    }
   ]
  },
@@ -5936,6 +5976,11 @@
     "pos": "一段動詞",
     "zh": "",
     "def": "to be born"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to arise; to come into being; to be created; to originate"
    }
   ]
  },
@@ -5946,6 +5991,11 @@
     "pos": "一段動詞",
     "zh": "",
     "def": "to be born"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to arise; to come into being; to be created; to originate"
    }
   ]
  },
@@ -7981,6 +8031,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to depend on; to need"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to hold on; to stop for a moment"
    }
   ]
  },
@@ -8921,6 +8976,16 @@
     "pos": "サ變動詞",
     "zh": "",
     "def": "to reach; to get to; to arrive at"
+   },
+   {
+    "pos": "サ變動詞",
+    "zh": "",
+    "def": "to accomplish; to achieve; to attain (an objective)"
+   },
+   {
+    "pos": "サ變動詞",
+    "zh": "",
+    "def": "to notify; to issue (an order)"
    }
   ]
  },
@@ -9330,7 +9395,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "being in charge (of an area of responsibility); being responsible (for a work role, etc.)"
+    "def": "being in charge (of an area of responsibility); being responsible (e.g. for a work role)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "person in charge; person responsible"
    }
   ]
  },
@@ -9340,7 +9410,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "person in charge (of an area of work, etc.); person responsible; contact (person)"
+    "def": "person in charge (e.g. of an area of work); person responsible; contact (person)"
    }
   ]
  },
@@ -11281,6 +11351,11 @@
     "pos": "副詞",
     "zh": "",
     "def": "for example; for instance; e.g."
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "supposing; suppose; if (for example)"
    }
   ]
  },
@@ -14586,6 +14661,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "talented person; person known for real ability rather than looks"
+   }
+  ]
+ },
+ "ミルキー": {
+  "ph": "ミルキー",
+  "senses": [
+   {
+    "pos": "な形容詞",
+    "zh": "",
+    "def": "milky (in taste or appearance)"
    }
   ]
  }

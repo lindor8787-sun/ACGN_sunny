@@ -1096,6 +1096,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "bench"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "team manager and coaches; coaching staff"
    }
   ]
  },
@@ -1355,7 +1360,7 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to have expired; to have ended; to be over"
+    "def": "to expire; to end; to be over"
    },
    {
     "pos": "一段動詞",
@@ -1370,7 +1375,7 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to be excessive; to be too much; to be too ..."
+    "def": "to be too good for; to be more than one deserves"
    }
   ]
  },
@@ -1910,7 +1915,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "founder of a religious sect"
+    "def": "founder (of a religion or sect)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "pioneer; founder (e.g. of a movement); guru"
    }
   ]
  },
@@ -2780,7 +2790,12 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to have a result less severe than expected"
+    "def": "to suffice; to be enough; to get by with"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to escape (with only); to get away (with)"
    },
    {
     "pos": "五段動詞",
@@ -2991,6 +3006,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to be photographed; to be projected"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to show through (paper, fabric, etc.); to be visible through"
    }
   ]
  },
@@ -3830,7 +3850,17 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "horizon (related to bodies of water)"
+    "def": "horizon (over water)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "horizontal line"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "horizon line (in perspective drawing)"
    }
   ]
  },
@@ -5496,6 +5526,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to be silent; to say nothing"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to refrain from intervening; to leave things as they are"
    }
   ]
  },
@@ -5586,6 +5621,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to remain; to be left over; to be in excess; to be too many"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to exceed (a limit, one's capacity, etc.); to be beyond"
    }
   ]
  },
@@ -5756,6 +5796,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "composure; placidity; complacency; calm"
+   },
+   {
+    "pos": "な形容詞",
+    "zh": "",
+    "def": "easy; no problem; well within one's capacity"
    }
   ]
  },
@@ -5771,6 +5816,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "composure; placidity; complacency; calm"
+   },
+   {
+    "pos": "な形容詞",
+    "zh": "",
+    "def": "easy; no problem; well within one's capacity"
    }
   ]
  },

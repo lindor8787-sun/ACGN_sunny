@@ -986,6 +986,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "handout; flyer"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "printed fabric; print"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "photographic print"
    }
   ]
  },
@@ -1571,6 +1581,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "production"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "production company (film, television, publishing, etc.)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "talent agency"
    }
   ]
  },
@@ -1735,7 +1755,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "profile"
+    "def": "profile (of a person); biographical sketch"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "profile (of a face)"
    }
   ]
  },
@@ -1745,7 +1770,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "profile"
+    "def": "profile (of a person); biographical sketch"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "profile (of a face)"
    }
   ]
  },
@@ -3485,7 +3515,17 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "feeling; mood"
+    "def": "feeling; mood; frame of mind"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "(physical) condition; (bodily) feeling"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "atmosphere; air; feeling (associated with a place or occasion)"
    }
   ]
  },
@@ -4161,6 +4201,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "finish; end; completion; result"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "fitness for competition; pre-match form"
    }
   ]
  },
@@ -5661,6 +5706,16 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to cease; to stop"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to die (of stones that are captured or cannot avoid capture)"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to be put out; to be out"
    }
   ]
  },
@@ -7216,6 +7271,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "play; drama"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "acting; performance"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "pretense; sham; play-acting"
    }
   ]
  },
@@ -8286,6 +8351,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "leading part; leading actor; leading actress"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "central figure; key player; principal role (in an event, activity, etc.)"
    }
   ]
  },
@@ -14130,7 +14200,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "plant; vegetation"
+    "def": "plant; vegetation; flora"
    }
   ]
  },
@@ -15891,6 +15961,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to be intimate with; to befriend"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to become familiar with; to enjoy (books, nature, etc.)"
    }
   ]
  },
@@ -16236,6 +16311,16 @@
     "pos": "一段動詞",
     "zh": "",
     "def": "to count; to enumerate"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to number; to total; to amount to"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to count as; to include among; to regard as"
    }
   ]
  },
@@ -18270,7 +18355,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "being defeated; being eliminated (from competition)"
+    "def": "retreating in defeat; being eliminated (from competition)"
    }
   ]
  },
@@ -19171,6 +19256,11 @@
     "pos": "副詞",
     "zh": "",
     "def": "roughly; approximately; about; around"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "hardly; scarcely"
    }
   ]
  },
@@ -20586,6 +20676,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "slightly; a bit; a little"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "small token of appreciation"
    }
   ]
  },
@@ -20611,6 +20706,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "slightly; a bit; a little"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "small token of appreciation"
    }
   ]
  },

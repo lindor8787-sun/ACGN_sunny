@@ -1851,6 +1851,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to depend on; to need"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to hold on; to stop for a moment"
    }
   ]
  },
@@ -2035,7 +2040,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "being in charge (of an area of responsibility); being responsible (for a work role, etc.)"
+    "def": "being in charge (of an area of responsibility); being responsible (e.g. for a work role)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "person in charge; person responsible"
    }
   ]
  },
@@ -2045,7 +2055,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "person in charge (of an area of work, etc.); person responsible; contact (person)"
+    "def": "person in charge (e.g. of an area of work); person responsible; contact (person)"
    }
   ]
  },
@@ -2801,6 +2811,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "infield; diamond"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "infielder; baseman"
    }
   ]
  },

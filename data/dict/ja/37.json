@@ -3531,6 +3531,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "hospitalization; hospitalisation"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "admission to an institution (esp. reformatory)"
    }
   ]
  },
@@ -3895,6 +3900,11 @@
    {
     "pos": "名詞",
     "zh": "",
+    "def": "power input; signal input"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
     "def": "input; (data) entry; typing"
    }
   ]
@@ -4221,6 +4231,11 @@
     "pos": "副詞",
     "zh": "",
     "def": "separately; apart; additionally; extra"
+   },
+   {
+    "pos": "感嘆詞",
+    "zh": "",
+    "def": "not really; nothing in particular; nothing"
    }
   ]
  },
@@ -4396,6 +4411,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to walk"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to go around; to travel around; to visit various places"
    }
   ]
  },
@@ -4676,21 +4696,11 @@
     "pos": "副詞",
     "zh": "",
     "def": "roughly; approximately; about; around"
-   }
-  ]
- },
- "略〻": {
-  "ph": "ほぼ",
-  "senses": [
-   {
-    "pos": "副詞",
-    "zh": "",
-    "def": "almost; nearly; for the most part"
    },
    {
     "pos": "副詞",
     "zh": "",
-    "def": "roughly; approximately; about; around"
+    "def": "hardly; scarcely"
    }
   ]
  },
@@ -5296,6 +5306,16 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to fertilize; to fertilise; to manure; to enrich"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to fatten (an animal)"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to cultivate (one's taste, judgement, etc.); to refine"
    }
   ]
  },
@@ -5306,6 +5326,16 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to fertilize; to fertilise; to manure; to enrich"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to fatten (an animal)"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to cultivate (one's taste, judgement, etc.); to refine"
    }
   ]
  },
@@ -6050,7 +6080,7 @@
    {
     "pos": "の形容詞",
     "zh": "",
-    "def": "worst (case); unexpected (occurence); unforeseen"
+    "def": "worst (case); unexpected (occurrence); unforeseen"
    }
   ]
  },

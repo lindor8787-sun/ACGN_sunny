@@ -1091,6 +1091,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "(Saint) Valentine"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "Valentine's Day"
    }
   ]
  },
@@ -1870,7 +1875,12 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to get used to doing"
+    "def": "to break in (e.g. footwear); to fit comfortably after use"
+   },
+   {
+    "pos": "助動詞",
+    "zh": "",
+    "def": "to get used to doing ..."
    }
   ]
  },
@@ -2296,6 +2306,11 @@
     "pos": "副詞",
     "zh": "",
     "def": "furthermore; again; after all; more and more"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "(not) at all; (not) in the least"
    }
   ]
  },
@@ -3135,7 +3150,17 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "horizon (related to bodies of water)"
+    "def": "horizon (over water)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "horizontal line"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "horizon line (in perspective drawing)"
    }
   ]
  },
@@ -3771,6 +3796,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "fatal wound"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "fatal blow (to a business, career, etc.); cause of ruin"
    }
   ]
  },
@@ -5745,7 +5775,12 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to pour on"
+    "def": "to pour on; to douse"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to shower (with criticism, abuse, questions, etc.); to bombard (with attacks, etc.)"
    }
   ]
  },
@@ -7585,6 +7620,16 @@
   ]
  },
  "ゴーヤー": {
+  "ph": "ゴーヤ",
+  "senses": [
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "bitter melon (Momordica charantia); bitter gourd; goya"
+   }
+  ]
+ },
+ "ゴヤ": {
   "ph": "ゴーヤ",
   "senses": [
    {

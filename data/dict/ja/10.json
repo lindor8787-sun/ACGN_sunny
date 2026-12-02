@@ -2901,6 +2901,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "number plate; license plate"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "issue number (of a periodical)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "number; song; piece"
    }
   ]
  },
@@ -3925,7 +3935,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "check"
+    "def": "check (move)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "final step (to victory, success, etc.)"
    }
   ]
  },
@@ -4656,6 +4671,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "memory; sense; experience"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "confidence in one's skill or ability"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "favour; trust; confidence (of a superior)"
    }
   ]
  },
@@ -6011,6 +6036,11 @@
     "pos": "副詞",
     "zh": "",
     "def": "now (esp. in contrast to the past); now at last; at present; right now"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "any moment now; on the point of"
    }
   ]
  },
@@ -10060,7 +10090,7 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to have two strikes"
+    "def": "to get two strikes on (a batter)"
    }
   ]
  },
@@ -11495,7 +11525,7 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to mess about (with alcohol, gambling, philandery, etc.)"
+    "def": "to mess about (with alcohol, gambling, philandering, etc.)"
    },
    {
     "pos": "五段動詞",
@@ -15801,6 +15831,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "importance; significance"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "weight (coefficient)"
    }
   ]
  },
@@ -15946,6 +15981,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "end of (one's) life; death"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "time just after ...; after finishing ..."
    }
   ]
  },

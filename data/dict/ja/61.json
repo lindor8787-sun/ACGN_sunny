@@ -801,6 +801,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "sukha (happiness)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "final day (of a tournament); final performance (of a run)"
    }
   ]
  },
@@ -2451,6 +2456,11 @@
     "pos": "一段動詞",
     "zh": "",
     "def": "to be used up; to be run out; to be exhausted; to be consumed"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to come down to; to boil down to; to be nothing other than"
    }
   ]
  },
@@ -3045,7 +3055,7 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to have two strikes"
+    "def": "to get two strikes on (a batter)"
    }
   ]
  },
@@ -3075,7 +3085,7 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to have two strikes"
+    "def": "to get two strikes on (a batter)"
    }
   ]
  },
@@ -7130,7 +7140,12 @@
    {
     "pos": "接尾語",
     "zh": "",
-    "def": "-ish; -like"
+    "def": "-ish; -like; prone to ..."
+   },
+   {
+    "pos": "助動詞",
+    "zh": "",
+    "def": "apparently ...; seems like ..."
    }
   ]
  },

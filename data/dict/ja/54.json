@@ -6069,6 +6069,21 @@
    }
   ]
  },
+ "父ちゃん": {
+  "ph": "とうちゃん",
+  "senses": [
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "dad; daddy; papa; pa"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "husband"
+   }
+  ]
+ },
  "其の辺": {
   "ph": "そのへん",
   "senses": [
@@ -6166,6 +6181,21 @@
     "pos": "名詞",
     "zh": "",
     "def": "style of a house; appearance of a house"
+   }
+  ]
+ },
+ "其れなりに": {
+  "ph": "それなりに",
+  "senses": [
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "in itself; as it is; in its own way; as suits the occasion"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "reasonably; adequately; within its limitations; within its capacity"
    }
   ]
  }

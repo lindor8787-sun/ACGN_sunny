@@ -2955,7 +2955,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "moon viewing (esp. during the eight month of the lunar calendar)"
+    "def": "moon viewing (esp. on the 15th night of the eighth lunar month)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "dish topped with an egg"
    }
   ]
  },
@@ -4476,6 +4481,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to use (language); to speak"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to perform (a trick); to resort to (a ruse)"
    }
   ]
  },
@@ -4735,7 +4745,7 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to become tear-choked"
+    "def": "to become tear-choked (of one's voice)"
    }
   ]
  },
@@ -4936,6 +4946,16 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to be dumbfounded; to be flabbergasted"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to buckle; to go weak (of the knees)"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to come apart (at a seam)"
    }
   ]
  },
@@ -5026,6 +5046,11 @@
     "pos": "一段動詞",
     "zh": "",
     "def": "to be used up; to be run out; to be exhausted; to be consumed"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to come down to; to boil down to; to be nothing other than"
    }
   ]
  },
@@ -7481,6 +7506,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "association; socializing; socialising; fellowship"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "social obligation; obligation to accompany someone"
    }
   ]
  },
@@ -7491,6 +7521,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "association; socializing; socialising; fellowship"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "social obligation; obligation to accompany someone"
    }
   ]
  },
@@ -8750,12 +8785,17 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to associate with; to keep company with; to go out with; to go steady with"
+    "def": "to associate with; to keep company with; to get on with"
    },
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to go along with; to follow someone's lead; to accompany someone; to compromise"
+    "def": "to date; to go out with; to see each other"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to go along with; to follow someone's lead; to accompany someone to; to do with"
    }
   ]
  },
@@ -8765,12 +8805,17 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to associate with; to keep company with; to go out with; to go steady with"
+    "def": "to associate with; to keep company with; to get on with"
    },
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to go along with; to follow someone's lead; to accompany someone; to compromise"
+    "def": "to date; to go out with; to see each other"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to go along with; to follow someone's lead; to accompany someone to; to do with"
    }
   ]
  },

@@ -770,7 +770,12 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to get used to doing"
+    "def": "to break in (e.g. footwear); to fit comfortably after use"
+   },
+   {
+    "pos": "助動詞",
+    "zh": "",
+    "def": "to get used to doing ..."
    }
   ]
  },
@@ -1371,6 +1376,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "lipstick"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "red rim on a vessel"
    }
   ]
  },
@@ -2291,6 +2301,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to use (language); to speak"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to perform (a trick); to resort to (a ruse)"
    }
   ]
  },
@@ -2891,6 +2906,11 @@
     "pos": "一段動詞",
     "zh": "",
     "def": "to be born"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to arise; to come into being; to be created; to originate"
    }
   ]
  },
@@ -2901,6 +2921,11 @@
     "pos": "一段動詞",
     "zh": "",
     "def": "to be born"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to arise; to come into being; to be created; to originate"
    }
   ]
  },
@@ -3185,7 +3210,22 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "acting as agent; acting on (someone's) behalf; executing business for"
+    "def": "acting as agent for; acting on (someone's) behalf; executing business for"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "deputy; acting officeholder; proxy"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "substitute driving service (esp. for drunk people); drive-home service"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "substitute driver; designated driver"
    }
   ]
  },
@@ -5021,6 +5061,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "slightly; a bit; a little"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "small token of appreciation"
    }
   ]
  },
@@ -5791,6 +5836,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to do too much"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to let pass without getting involved; to ride out; to weather"
    }
   ]
  },
@@ -5806,6 +5856,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to do too much"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to let pass without getting involved; to ride out; to weather"
    }
   ]
  },
@@ -5860,7 +5915,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "head of an army"
+    "def": "forefront (in battle); vanguard"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "forefront (of an activity or undertaking)"
    }
   ]
  },
@@ -6185,7 +6245,12 @@
    {
     "pos": "接尾語",
     "zh": "",
-    "def": "-ish; -like"
+    "def": "-ish; -like; prone to ..."
+   },
+   {
+    "pos": "助動詞",
+    "zh": "",
+    "def": "apparently ...; seems like ..."
    }
   ]
  },
@@ -6316,6 +6381,16 @@
     "pos": "慣用表現",
     "zh": "",
     "def": "that is to say; so that means"
+   }
+  ]
+ },
+ "っと": {
+  "ph": "っと",
+  "senses": [
+   {
+    "pos": "助詞",
+    "zh": "",
+    "def": "... right; ... there; ... I will"
    }
   ]
  }

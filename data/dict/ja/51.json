@@ -2189,6 +2189,26 @@
    }
   ]
  },
+ "コンテンツ": {
+  "ph": "コンテンツ",
+  "senses": [
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "contents (e.g. of a book); content"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "media content (video, audio, text, etc.); digital content"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "table of contents"
+   }
+  ]
+ },
  "コンテンポラリー": {
   "ph": "コンテンポラリー",
   "senses": [
@@ -2311,6 +2331,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "control"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "control (of a pitch); pitching accuracy"
    }
   ]
  },
@@ -2546,6 +2571,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "combination"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "coordinated play; teamwork"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "one-piece underwear; union suit"
    }
   ]
  },
@@ -2556,6 +2591,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "combination"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "coordinated play; teamwork"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "one-piece underwear; union suit"
    }
   ]
  },
@@ -3956,6 +4001,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "body (of hair, noodles, paper, etc.); resilience; spring"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "waist (of a garment)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "lower part (of a wall, screen, etc.)"
    }
   ]
  },
@@ -8501,6 +8556,31 @@
     "pos": "一段動詞",
     "zh": "",
     "def": "to jump down; to leap down; to jump off; to leap off"
+   }
+  ]
+ },
+ "跳び込む": {
+  "ph": "とびこむ",
+  "senses": [
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to jump in; to leap in; to plunge into; to dive"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to burst in; to barge in"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to throw oneself into (an activity, movement, etc.); to become involved in"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to come in unexpectedly (of news, work, etc.); to arrive suddenly"
    }
   ]
  },

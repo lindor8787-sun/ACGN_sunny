@@ -435,7 +435,17 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "table"
+    "def": "table; stand"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "table (of figures, data, etc.); chart"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "negotiating table"
    }
   ]
  },
@@ -2346,6 +2356,21 @@
     "pos": "名詞",
     "zh": "",
     "def": "sea; ocean; waters"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "large lake"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "wide expanse (e.g. of flames, blood); sea (of)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "inkstone water reservoir"
    }
   ]
  },
@@ -3506,6 +3531,11 @@
     "pos": "副詞",
     "zh": "",
     "def": "abruptly; suddenly; all of a sudden; without warning"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "straight away; directly (without going through the usual steps)"
    }
   ]
  },
@@ -3626,6 +3656,11 @@
     "pos": "一段動詞",
     "zh": "",
     "def": "to rust; to become rusty"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to become deep and mellow (of a voice); to become soothing"
    }
   ]
  },
@@ -4580,7 +4615,7 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to become tear-choked"
+    "def": "to become tear-choked (of one's voice)"
    }
   ]
  },
@@ -5256,6 +5291,11 @@
     "pos": "一段動詞",
     "zh": "",
     "def": "to be born"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to arise; to come into being; to be created; to originate"
    }
   ]
  },
@@ -5666,6 +5706,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to absorb (one's attention); to fascinate; to captivate; to charm"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to score (points); to win (a title)"
    }
   ]
  },
@@ -6431,6 +6476,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "alcohol with liquor added (esp. wine-based shōchū highball, also beer with whiskey)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "deep-fried fishcake containing a boiled egg (used in oden)"
    }
   ]
  },
@@ -6685,21 +6735,6 @@
   ]
  },
  "ゆり": {
-  "ph": "ゆり",
-  "senses": [
-   {
-    "pos": "名詞",
-    "zh": "",
-    "def": "lily (Lilium spp.)"
-   },
-   {
-    "pos": "名詞",
-    "zh": "",
-    "def": "yuri; genre of comics and novels about female homosexuality"
-   }
-  ]
- },
- "ゆる": {
   "ph": "ゆり",
   "senses": [
    {
@@ -10454,6 +10489,16 @@
    }
   ]
  },
+ "ゆる": {
+  "ph": "ゆる",
+  "senses": [
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to shake; to jolt; to rock (cradle); to swing"
+   }
+  ]
+ },
  "ゆする": {
   "ph": "ゆする",
   "senses": [
@@ -11971,6 +12016,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "one's first campaign; one's first battle"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "one's debut (e.g. in a sport); one's first match"
    }
   ]
  },
@@ -12366,6 +12416,11 @@
     "pos": "感嘆詞",
     "zh": "",
     "def": "oof"
+   },
+   {
+    "pos": "感嘆詞",
+    "zh": "",
+    "def": "hmm!; wow!"
    }
   ]
  },
@@ -12386,6 +12441,11 @@
     "pos": "感嘆詞",
     "zh": "",
     "def": "oof"
+   },
+   {
+    "pos": "感嘆詞",
+    "zh": "",
+    "def": "hmm!; wow!"
    }
   ]
  },

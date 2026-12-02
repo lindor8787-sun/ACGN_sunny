@@ -536,6 +536,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "karaoke"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "karaoke backing track; recorded accompaniment (without vocals)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "karaoke machine"
    }
   ]
  },
@@ -1780,7 +1790,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "check"
+    "def": "check (move)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "final step (to victory, success, etc.)"
    }
   ]
  },
@@ -9410,7 +9425,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "honor (honour); face; dignity"
+    "def": "honor; honour; face; dignity"
    },
    {
     "pos": "名詞",
@@ -10806,6 +10821,11 @@
     "pos": "一段動詞",
     "zh": "",
     "def": "to come"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to become apparent; to be discernible; to see traces"
    }
   ]
  },
@@ -12925,7 +12945,12 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to remain; to be left"
+    "def": "to remain; to be left; to stay"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to hold one's ground (under an opponent's attack); to stay in the ring"
    }
   ]
  },
@@ -13580,7 +13605,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "occasion; case"
+    "def": "occasion; case; when ...; if ..."
    },
    {
     "pos": "名詞",
@@ -14510,7 +14535,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "fumbling; groping"
+    "def": "fumbling; groping; feeling around"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "feeling one's way (without an established method); doing by trial and error; fumbling"
    }
   ]
  },
@@ -14520,7 +14550,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "fumbling; groping"
+    "def": "fumbling; groping; feeling around"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "feeling one's way (without an established method); doing by trial and error; fumbling"
    }
   ]
  },
@@ -15376,6 +15411,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to win; to gain victory"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to dominate; to prevail; to be predominant; to be stronger (of a quality, tendency, etc.)"
    }
   ]
  },
@@ -15801,6 +15841,16 @@
     "pos": "一段動詞",
     "zh": "",
     "def": "to count; to enumerate"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to number; to total; to amount to"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to count as; to include among; to regard as"
    }
   ]
  },
@@ -16681,6 +16731,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "boyfriend"
+   },
+   {
+    "pos": "",
+    "zh": "",
+    "def": "you"
    }
   ]
  },
@@ -16721,6 +16776,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "girlfriend"
+   },
+   {
+    "pos": "",
+    "zh": "",
+    "def": "you"
    }
   ]
  },
@@ -18646,6 +18706,11 @@
     "pos": "副詞",
     "zh": "",
     "def": "for example; for instance; e.g."
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "supposing; suppose; if (for example)"
    }
   ]
  },

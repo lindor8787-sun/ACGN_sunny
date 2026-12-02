@@ -785,7 +785,7 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to have expired; to have ended; to be over"
+    "def": "to expire; to end; to be over"
    },
    {
     "pos": "一段動詞",
@@ -800,7 +800,7 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to be excessive; to be too much; to be too ..."
+    "def": "to be too good for; to be more than one deserves"
    }
   ]
  },
@@ -4001,6 +4001,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "fuse"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "trigger (for an incident, conflict, etc.); spark"
    }
   ]
  },

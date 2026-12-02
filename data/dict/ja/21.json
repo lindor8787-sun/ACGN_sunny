@@ -1835,7 +1835,17 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "film"
+    "def": "photographic film"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "movie; film"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "thin film; membrane"
    }
   ]
  },
@@ -1845,7 +1855,17 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "film"
+    "def": "photographic film"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "movie; film"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "thin film; membrane"
    }
   ]
  },
@@ -4356,6 +4376,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to become tense; to be tightened; to become firm (e.g. body)"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to firm (of market prices); to strengthen"
    }
   ]
  },
@@ -4366,6 +4391,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to become tense; to be tightened; to become firm (e.g. body)"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to firm (of market prices); to strengthen"
    }
   ]
  },
@@ -4376,6 +4406,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to become tense; to be tightened; to become firm (e.g. body)"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to firm (of market prices); to strengthen"
    }
   ]
  },
@@ -4386,6 +4421,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to become tense; to be tightened; to become firm (e.g. body)"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to firm (of market prices); to strengthen"
    }
   ]
  },
@@ -5176,6 +5216,16 @@
     "pos": "感嘆詞",
     "zh": "",
     "def": "(so) what (are you trying to say)?; what (do you mean)?"
+   },
+   {
+    "pos": "感嘆詞",
+    "zh": "",
+    "def": "like; um; err; you know"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "well; look"
    }
   ]
  },
@@ -6651,6 +6701,11 @@
     "pos": "副詞",
     "zh": "",
     "def": "furthermore; again; after all; more and more"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "(not) at all; (not) in the least"
    }
   ]
  },
@@ -9101,6 +9156,11 @@
     "pos": "一段動詞",
     "zh": "",
     "def": "to rust; to become rusty"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to become deep and mellow (of a voice); to become soothing"
    }
   ]
  },
@@ -10166,6 +10226,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "finish; end; completion; result"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "fitness for competition; pre-match form"
    }
   ]
  },
@@ -10176,6 +10241,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "finish; end; completion; result"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "fitness for competition; pre-match form"
    }
   ]
  },
@@ -12335,7 +12405,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "animal"
+    "def": "animal; living creature; beast; fauna"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "animal other than humans (esp. mammals)"
    }
   ]
  },
@@ -13671,6 +13746,11 @@
     "pos": "副詞",
     "zh": "",
     "def": "even ... (e.g. \"even a genius\")"
+   },
+   {
+    "pos": "感嘆詞",
+    "zh": "",
+    "def": "impressive!; just as I expected!"
    }
   ]
  },
@@ -14846,6 +14926,16 @@
     "pos": "副詞",
     "zh": "",
     "def": "somehow; for some reason (or other); without knowing why"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "vaguely; indistinctly; more or less"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "without any particular purpose; aimlessly; without thinking"
    }
   ]
  },
@@ -14856,6 +14946,16 @@
     "pos": "副詞",
     "zh": "",
     "def": "somehow; for some reason (or other); without knowing why"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "vaguely; indistinctly; more or less"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "without any particular purpose; aimlessly; without thinking"
    }
   ]
  },

@@ -385,12 +385,22 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "seal"
+    "def": "seal; sticker; label; decal"
    },
    {
     "pos": "名詞",
     "zh": "",
-    "def": "sticker"
+    "def": "seal (esp. earless seal)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "seal skin"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "seal fur (attached to the base of skis)"
    }
   ]
  },
@@ -612,6 +622,16 @@
  "シェル": {
   "ph": "シェル",
   "senses": [
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "shell (e.g. of an egg); seashell"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "shell (racing boat)"
+   },
    {
     "pos": "名詞",
     "zh": "",
@@ -1671,6 +1691,11 @@
     "pos": "な形容詞",
     "zh": "",
     "def": "beautiful"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "beautiful woman; beauty"
    }
   ]
  },
@@ -1681,6 +1706,11 @@
     "pos": "な形容詞",
     "zh": "",
     "def": "beautiful"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "beautiful woman; beauty"
    }
   ]
  },
@@ -1740,7 +1770,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "shampoo"
+    "def": "shampoo (for washing hair)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "shampooing (one's hair)"
    }
   ]
  },
@@ -3241,6 +3276,21 @@
     "pos": "名詞",
     "zh": "",
     "def": "sea; ocean; waters"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "large lake"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "wide expanse (e.g. of flames, blood); sea (of)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "inkstone water reservoir"
    }
   ]
  },
@@ -5026,6 +5076,16 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to keep (i.e. a promise); to abide (by the rules); to observe; to obey"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to maintain (lead, position or order); to preserve; to hold on"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to play (a defensive position); to play defense"
    }
   ]
  },
@@ -6841,6 +6901,16 @@
     "pos": "一段動詞",
     "zh": "",
     "def": "to grow cold; to get chilly; to cool down"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to cool (of affection, enthusiasm, relations, etc.); to wane"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to cool (of the economy, consumer spending, etc.); to slump"
    }
   ]
  },
@@ -7471,6 +7541,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "damage; injury; wear; bruise"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "spoilage; going bad (of food); rotting"
    }
   ]
  },

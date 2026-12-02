@@ -311,6 +311,11 @@
     "pos": "サ變動詞",
     "zh": "",
     "def": "to be clear; to be definite; to be certain; to be exact"
+   },
+   {
+    "pos": "サ變動詞",
+    "zh": "",
+    "def": "to feel clear-headed; to feel refreshed"
    }
   ]
  },
@@ -1570,7 +1575,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "crystal"
+    "def": "crystal; rock crystal"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "crystal glass; crystal (glassware)"
    }
   ]
  },
@@ -1896,6 +1906,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "crêpe"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "crepe (fabric); crape"
    }
   ]
  },
@@ -2536,6 +2551,11 @@
     "pos": "な形容詞",
     "zh": "",
     "def": "wide"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "quinella place; bet on two horses to finish in the top three"
    }
   ]
  },
@@ -3711,6 +3731,21 @@
     "pos": "名詞",
     "zh": "",
     "def": "grey; gray; ashen"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "dreary; bleak; gloomy"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "uncertain; ambiguous"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "under suspicion (of wrongdoing)"
    }
   ]
  },
@@ -7425,7 +7460,7 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to commit (e.g. a crime); to perpetrate; to do; to act"
+    "def": "to commit (a crime or other wrongdoing); to perpetrate"
    },
    {
     "pos": "五段動詞",
@@ -7595,7 +7630,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "hegemony"
+    "def": "hegemony; supremacy; dominance"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "championship title"
    }
   ]
  },
@@ -8095,7 +8135,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "being defeated; being eliminated (from competition)"
+    "def": "retreating in defeat; being eliminated (from competition)"
    }
   ]
  },

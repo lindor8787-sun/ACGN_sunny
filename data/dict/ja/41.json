@@ -1845,7 +1845,17 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "rally"
+    "def": "rally (in tennis, volleyball, etc.)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "rally (motor race)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "public rally; mass gathering"
    }
   ]
  },
@@ -2491,6 +2501,11 @@
     "pos": "サ變動詞",
     "zh": "",
     "def": "to give"
+   },
+   {
+    "pos": "感嘆詞",
+    "zh": "",
+    "def": "over"
    }
   ]
  },
@@ -3276,6 +3291,21 @@
     "pos": "名詞",
     "zh": "",
     "def": "shoulder"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "shoulder (road, terrain)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "throwing power; throwing ability"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "upper corner (of a page, character, etc.)"
    }
   ]
  },
@@ -5420,7 +5450,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "animal"
+    "def": "animal; living creature; beast; fauna"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "animal other than humans (esp. mammals)"
    }
   ]
  },
@@ -6056,6 +6091,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "fuse"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "trigger (for an incident, conflict, etc.); spark"
    }
   ]
  },
@@ -6576,6 +6616,11 @@
     "pos": "感嘆詞",
     "zh": "",
     "def": "no way"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "on the contrary; far from it; unexpectedly; surprisingly"
    }
   ]
  },
@@ -6601,6 +6646,11 @@
     "pos": "感嘆詞",
     "zh": "",
     "def": "no way"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "on the contrary; far from it; unexpectedly; surprisingly"
    }
   ]
  },
@@ -6656,6 +6706,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to be worried; to be troubled"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to suffer from (physical pain, an illness, etc.); to be afflicted with"
    }
   ]
  },
@@ -7601,6 +7656,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to walk"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to go around; to travel around; to visit various places"
    }
   ]
  },

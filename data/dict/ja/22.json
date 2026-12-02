@@ -200,7 +200,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "bouquet"
+    "def": "bouquet (of flowers)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "bouquet (of a wine)"
    }
   ]
  },
@@ -210,7 +215,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "bouquet"
+    "def": "bouquet (of flowers)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "bouquet (of a wine)"
    }
   ]
  },
@@ -220,7 +230,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "bouquet"
+    "def": "bouquet (of flowers)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "bouquet (of a wine)"
    }
   ]
  },
@@ -281,6 +296,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "swim briefs; Speedos"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "something that rebounds on the originator (esp. criticism)"
    }
   ]
  },
@@ -661,6 +681,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "brand"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "luxury brand; designer label"
    }
   ]
  },
@@ -2256,6 +2281,11 @@
     "pos": "一段動詞",
     "zh": "",
     "def": "to come"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to become apparent; to be discernible; to see traces"
    }
   ]
  },
@@ -6256,6 +6286,16 @@
     "pos": "い形容詞",
     "zh": "",
     "def": "scary; frightening; eerie; dreadful"
+   },
+   {
+    "pos": "い形容詞",
+    "zh": "",
+    "def": "worried; anxious; apprehensive (about an unfavorable outcome)"
+   },
+   {
+    "pos": "い形容詞",
+    "zh": "",
+    "def": "formidable; not to be underestimated"
    }
   ]
  },
@@ -8051,6 +8091,46 @@
     "pos": "名詞",
     "zh": "",
     "def": "male senior-citizen"
+   }
+  ]
+ },
+ "ブー": {
+  "ph": "ブー",
+  "senses": [
+   {
+    "pos": "感嘆詞",
+    "zh": "",
+    "def": "beep; honk (car horn); buzz (buzzer); boo (wrong answer, like buzzer on quiz shows)"
+   },
+   {
+    "pos": "感嘆詞",
+    "zh": "",
+    "def": "boo; booing"
+   },
+   {
+    "pos": "感嘆詞",
+    "zh": "",
+    "def": "poot! (sound of a fart)"
+   }
+  ]
+ },
+ "ブーッ": {
+  "ph": "ブー",
+  "senses": [
+   {
+    "pos": "感嘆詞",
+    "zh": "",
+    "def": "beep; honk (car horn); buzz (buzzer); boo (wrong answer, like buzzer on quiz shows)"
+   },
+   {
+    "pos": "感嘆詞",
+    "zh": "",
+    "def": "boo; booing"
+   },
+   {
+    "pos": "感嘆詞",
+    "zh": "",
+    "def": "poot! (sound of a fart)"
    }
   ]
  },

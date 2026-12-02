@@ -761,6 +761,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "piston; plunger"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "piston valve (of a brass instrument)"
    }
   ]
  },
@@ -1640,7 +1645,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "honor (honour); face; dignity"
+    "def": "honor; honour; face; dignity"
    },
    {
     "pos": "名詞",
@@ -4176,6 +4181,16 @@
     "pos": "サ變動詞",
     "zh": "",
     "def": "to reach; to get to; to arrive at"
+   },
+   {
+    "pos": "サ變動詞",
+    "zh": "",
+    "def": "to accomplish; to achieve; to attain (an objective)"
+   },
+   {
+    "pos": "サ變動詞",
+    "zh": "",
+    "def": "to notify; to issue (an order)"
    }
   ]
  },

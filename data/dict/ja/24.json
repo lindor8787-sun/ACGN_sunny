@@ -171,6 +171,11 @@
     "pos": "接續詞",
     "zh": "",
     "def": "then; well; so; well then"
+   },
+   {
+    "pos": "感嘆詞",
+    "zh": "",
+    "def": "bye then; see you"
    }
   ]
  },
@@ -181,6 +186,11 @@
     "pos": "接續詞",
     "zh": "",
     "def": "then; well; so; well then"
+   },
+   {
+    "pos": "感嘆詞",
+    "zh": "",
+    "def": "bye then; see you"
    }
   ]
  },
@@ -9866,6 +9876,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "association; socializing; socialising; fellowship"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "social obligation; obligation to accompany someone"
    }
   ]
  },
@@ -9876,6 +9891,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "association; socializing; socialising; fellowship"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "social obligation; obligation to accompany someone"
    }
   ]
  },
@@ -11510,12 +11530,17 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to associate with; to keep company with; to go out with; to go steady with"
+    "def": "to associate with; to keep company with; to get on with"
    },
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to go along with; to follow someone's lead; to accompany someone; to compromise"
+    "def": "to date; to go out with; to see each other"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to go along with; to follow someone's lead; to accompany someone to; to do with"
    }
   ]
  },
@@ -11525,12 +11550,17 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to associate with; to keep company with; to go out with; to go steady with"
+    "def": "to associate with; to keep company with; to get on with"
    },
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to go along with; to follow someone's lead; to accompany someone; to compromise"
+    "def": "to date; to go out with; to see each other"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to go along with; to follow someone's lead; to accompany someone to; to do with"
    }
   ]
  },
@@ -11540,12 +11570,17 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to associate with; to keep company with; to go out with; to go steady with"
+    "def": "to associate with; to keep company with; to get on with"
    },
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to go along with; to follow someone's lead; to accompany someone; to compromise"
+    "def": "to date; to go out with; to see each other"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to go along with; to follow someone's lead; to accompany someone to; to do with"
    }
   ]
  },
@@ -11985,7 +12020,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "head of an army"
+    "def": "forefront (in battle); vanguard"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "forefront (of an activity or undertaking)"
    }
   ]
  },
@@ -13316,6 +13356,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "resident participation; citizen participation; public involvement (in local governance)"
+   }
+  ]
+ },
+ "ヘッ": {
+  "ph": "へっ",
+  "senses": [
+   {
+    "pos": "感嘆詞",
+    "zh": "",
+    "def": "huh!; hah!; humph!; hmph!"
    }
   ]
  }

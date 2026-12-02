@@ -375,12 +375,17 @@
    {
     "pos": "慣用表現",
     "zh": "",
-    "def": "speaking of ..."
+    "def": "speaking of ...; come to think of ..."
    },
    {
     "pos": "慣用表現",
     "zh": "",
     "def": "when it comes to ...; as for ...; if one were to say ..."
+   },
+   {
+    "pos": "慣用表現",
+    "zh": "",
+    "def": "if you say ..., I suppose it is ...; it is certainly ..., but"
    }
   ]
  },
@@ -390,12 +395,17 @@
    {
     "pos": "慣用表現",
     "zh": "",
-    "def": "speaking of ..."
+    "def": "speaking of ...; come to think of ..."
    },
    {
     "pos": "慣用表現",
     "zh": "",
     "def": "when it comes to ...; as for ...; if one were to say ..."
+   },
+   {
+    "pos": "慣用表現",
+    "zh": "",
+    "def": "if you say ..., I suppose it is ...; it is certainly ..., but"
    }
   ]
  },
@@ -4340,7 +4350,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "occasion; case"
+    "def": "occasion; case; when ...; if ..."
    },
    {
     "pos": "名詞",
@@ -9171,6 +9181,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "look; appearance; expression (vocal, etc.)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "scene (at a place); state of affairs"
    }
   ]
  },
@@ -10716,6 +10731,16 @@
     "pos": "一段動詞",
     "zh": "",
     "def": "to use; to make use of; to utilize; to utilise"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to appoint (someone; to a position); to employ"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to adopt (a method); to apply (a rule)"
    }
   ]
  },
@@ -12321,6 +12346,16 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to burst in; to barge in"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to throw oneself into (an activity, movement, etc.); to become involved in"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to come in unexpectedly (of news, work, etc.); to arrive suddenly"
    }
   ]
  },
@@ -12690,7 +12725,17 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "editing; compilation"
+    "def": "editing (a book, article, etc.); compilation; cutting (e.g. a video)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "editing (e.g. a file); changing (data)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "editor"
    }
   ]
  },
@@ -12700,7 +12745,17 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "editing; compilation"
+    "def": "editing (a book, article, etc.); compilation; cutting (e.g. a video)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "editing (e.g. a file); changing (data)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "editor"
    }
   ]
  },
@@ -12710,7 +12765,17 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "editing; compilation"
+    "def": "editing (a book, article, etc.); compilation; cutting (e.g. a video)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "editing (e.g. a file); changing (data)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "editor"
    }
   ]
  },
@@ -14501,6 +14566,36 @@
     "pos": "名詞",
     "zh": "",
     "def": "experience"
+   }
+  ]
+ },
+ "とうちゃん": {
+  "ph": "とうちゃん",
+  "senses": [
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "dad; daddy; papa; pa"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "husband"
+   }
+  ]
+ },
+ "とっちゃん": {
+  "ph": "とうちゃん",
+  "senses": [
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "dad; daddy; papa; pa"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "husband"
    }
   ]
  },

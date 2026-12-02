@@ -345,7 +345,27 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "paper"
+    "def": "paper; label"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "sandpaper; emery paper"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "(a) paper; article"
+   },
+   {
+    "pos": "",
+    "zh": "",
+    "def": "artificial; bogus; sham"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "leaflet or handout distributed by a dōjin circle"
    }
   ]
  },
@@ -355,7 +375,27 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "paper"
+    "def": "paper; label"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "sandpaper; emery paper"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "(a) paper; article"
+   },
+   {
+    "pos": "",
+    "zh": "",
+    "def": "artificial; bogus; sham"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "leaflet or handout distributed by a dōjin circle"
    }
   ]
  },
@@ -1301,6 +1341,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "memory; sense; experience"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "confidence in one's skill or ability"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "favour; trust; confidence (of a superior)"
    }
   ]
  },
@@ -1910,12 +1960,12 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to garner (support, etc.); to gather"
+    "def": "to garner (support, popularity, etc.); to gather"
    },
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to take as one's wife"
+    "def": "to cause; to provoke; to give rise to"
    }
   ]
  },
@@ -4270,7 +4320,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "set meal; special (of the day)"
+    "def": "set meal; fixed-price meal"
    }
   ]
  },

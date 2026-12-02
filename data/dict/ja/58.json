@@ -126,6 +126,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "karaoke"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "karaoke backing track; recorded accompaniment (without vocals)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "karaoke machine"
    }
   ]
  },
@@ -2560,7 +2570,12 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to remain; to be left"
+    "def": "to remain; to be left; to stay"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to hold one's ground (under an opponent's attack); to stay in the ring"
    }
   ]
  },
@@ -2915,7 +2930,7 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to submit (e.g. thesis); to turn in"
+    "def": "to submit (e.g. a thesis); to turn in"
    },
    {
     "pos": "五段動詞",
@@ -2925,12 +2940,12 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to send (e.g. letter)"
+    "def": "to send (e.g. a letter)"
    },
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to produce (a sound); to start (fire)"
+    "def": "to produce (a sound, result, etc.); to start (e.g. a fire)"
    }
   ]
  },

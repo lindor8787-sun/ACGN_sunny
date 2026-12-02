@@ -495,7 +495,17 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "dash"
+    "def": "dash; space"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "prime symbol (')"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "dash; rapid movement"
    }
   ]
  },
@@ -6551,6 +6561,16 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to cease; to stop"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to die (of stones that are captured or cannot avoid capture)"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to be put out; to be out"
    }
   ]
  },
@@ -9749,6 +9769,16 @@
    }
   ]
  },
+ "秀れる": {
+  "ph": "すぐれる",
+  "senses": [
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to be better (than); to be superior; to surpass; to excel"
+   }
+  ]
+ },
  "戀": {
   "ph": "こい",
   "senses": [
@@ -11116,6 +11146,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to go towards; to head towards"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to confront; to oppose; to resist; to stand against"
    }
   ]
  },
@@ -12266,6 +12301,26 @@
     "pos": "カ變動詞",
     "zh": "",
     "def": "to come with (something); to follow as a result (of); to be incidental (to)"
+   }
+  ]
+ },
+ "ダーツ": {
+  "ph": "ダーツ",
+  "senses": [
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "darts (game)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "dart (thrown at a dartboard)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "dart (in a garment)"
    }
   ]
  },

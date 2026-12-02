@@ -4870,7 +4870,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "moon viewing (esp. during the eight month of the lunar calendar)"
+    "def": "moon viewing (esp. on the 15th night of the eighth lunar month)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "dish topped with an egg"
    }
   ]
  },
@@ -5210,12 +5215,12 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to garner (support, etc.); to gather"
+    "def": "to garner (support, popularity, etc.); to gather"
    },
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to take as one's wife"
+    "def": "to cause; to provoke; to give rise to"
    }
   ]
  },
@@ -6040,7 +6045,12 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to have a result less severe than expected"
+    "def": "to suffice; to be enough; to get by with"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to escape (with only); to get away (with)"
    },
    {
     "pos": "五段動詞",
@@ -6421,6 +6431,31 @@
     "pos": "い形容詞",
     "zh": "",
     "def": "weak; frail; delicate; tender"
+   },
+   {
+    "pos": "い形容詞",
+    "zh": "",
+    "def": "weak (at); unskilled"
+   },
+   {
+    "pos": "い形容詞",
+    "zh": "",
+    "def": "faint; feeble; weak (wine); mild (of a stimulus, effect or sound)"
+   },
+   {
+    "pos": "い形容詞",
+    "zh": "",
+    "def": "weak-willed; timid; easily discouraged"
+   },
+   {
+    "pos": "い形容詞",
+    "zh": "",
+    "def": "susceptible (to); vulnerable (to); unable to tolerate"
+   },
+   {
+    "pos": "い形容詞",
+    "zh": "",
+    "def": "having a weakness (for); unable to resist"
    }
   ]
  },
@@ -6551,6 +6586,16 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to keep (i.e. a promise); to abide (by the rules); to observe; to obey"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to maintain (lead, position or order); to preserve; to hold on"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to play (a defensive position); to play defense"
    }
   ]
  },
@@ -6566,6 +6611,16 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to keep (i.e. a promise); to abide (by the rules); to observe; to obey"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to maintain (lead, position or order); to preserve; to hold on"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to play (a defensive position); to play defense"
    }
   ]
  },
@@ -7696,6 +7751,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "starting (in team sports)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "starting player; starter"
    }
   ]
  },
@@ -8636,6 +8696,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "piece of information that one has heard; I hear that ...; it is said that ..."
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "means; way; method"
    }
   ]
  },
@@ -9256,6 +9321,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "composure; placidity; complacency; calm"
+   },
+   {
+    "pos": "な形容詞",
+    "zh": "",
+    "def": "easy; no problem; well within one's capacity"
    }
   ]
  },

@@ -55,7 +55,7 @@
    {
     "pos": "接續詞",
     "zh": "",
-    "def": "if it's the case"
+    "def": "then; in that case; if so"
    }
   ]
  },
@@ -785,7 +785,12 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to be reflected; to harmonize with (harmonise); to come out (photo); to be projected"
+    "def": "to be reflected; to harmonize with; to harmonise with; to come out (of a photo)"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to appear (to someone); to seem; to strike one as"
    }
   ]
  },
@@ -1845,7 +1850,7 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to submit (e.g. thesis); to turn in"
+    "def": "to submit (e.g. a thesis); to turn in"
    },
    {
     "pos": "五段動詞",
@@ -1855,12 +1860,12 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to send (e.g. letter)"
+    "def": "to send (e.g. a letter)"
    },
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to produce (a sound); to start (fire)"
+    "def": "to produce (a sound, result, etc.); to start (e.g. a fire)"
    }
   ]
  },
@@ -2960,7 +2965,22 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "acting as agent; acting on (someone's) behalf; executing business for"
+    "def": "acting as agent for; acting on (someone's) behalf; executing business for"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "deputy; acting officeholder; proxy"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "substitute driving service (esp. for drunk people); drive-home service"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "substitute driver; designated driver"
    }
   ]
  },
@@ -5371,6 +5391,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to be silent; to say nothing"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to refrain from intervening; to leave things as they are"
    }
   ]
  },
@@ -7075,11 +7100,6 @@
    {
     "pos": "慣用表現",
     "zh": "",
-    "def": "I wonder; could it be (that) ...?; I'm not sure (if, whether, etc.)"
-   },
-   {
-    "pos": "慣用表現",
-    "zh": "",
     "def": "how could ...?; as if; would ... ever ...?"
    },
    {
@@ -7091,6 +7111,11 @@
     "pos": "慣用表現",
     "zh": "",
     "def": "even if; whether ... or ...; no matter (whether)"
+   },
+   {
+    "pos": "感嘆詞",
+    "zh": "",
+    "def": "I bet; yeah; I'd think so; see?"
    }
   ]
  },
@@ -7110,11 +7135,6 @@
    {
     "pos": "慣用表現",
     "zh": "",
-    "def": "I wonder; could it be (that) ...?; I'm not sure (if, whether, etc.)"
-   },
-   {
-    "pos": "慣用表現",
-    "zh": "",
     "def": "how could ...?; as if; would ... ever ...?"
    },
    {
@@ -7126,6 +7146,11 @@
     "pos": "慣用表現",
     "zh": "",
     "def": "even if; whether ... or ...; no matter (whether)"
+   },
+   {
+    "pos": "感嘆詞",
+    "zh": "",
+    "def": "I bet; yeah; I'd think so; see?"
    }
   ]
  },
@@ -7413,9 +7438,14 @@
     "def": "too; as well; also"
    },
    {
-    "pos": "助詞",
+    "pos": "慣用表現",
     "zh": "",
-    "def": "they say; I hear; you mean"
+    "def": "they say ...; I hear that ..."
+   },
+   {
+    "pos": "慣用表現",
+    "zh": "",
+    "def": "you said ...?; ... did you say?"
    }
   ]
  },
@@ -7571,6 +7601,16 @@
     "pos": "慣用表現",
     "zh": "",
     "def": "might it be that; could it be that; perhaps"
+   }
+  ]
+ },
+ "だとすると": {
+  "ph": "だとすると",
+  "senses": [
+   {
+    "pos": "接續詞",
+    "zh": "",
+    "def": "if that's the case; if so; assuming that's true"
    }
   ]
  }
