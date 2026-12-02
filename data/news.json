@@ -1,9 +1,285 @@
 {
  "meta": {
-  "last_updated": "2026-12-02T18:52+08:00",
+  "last_updated": "2026-12-03T06:42+08:00",
   "seed": false
  },
  "items": [
+  {
+   "id": "news_262440b05ebc",
+   "mod": "news",
+   "cat": "news",
+   "title": "《Pokémon Pokopia 擴充票》第 2 彈「樂陶陶百變裝飾」樣子有些不同的霜奶仙登場",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316000",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "株式會社寶可夢公布 Nintendo Switch 2 慢活沙盒遊戲最新資訊。",
+    "推出付費新增內容《Pokemon Pokopia 擴充票》第 2 彈「樂陶陶百變裝飾」。",
+    "在此次更新中，將有外貌與平常有些不同的霜奶仙正式登場亮相。"
+   ],
+   "summary": "株式會社寶可夢公布 Nintendo Switch 2 慢活沙盒遊戲最新資訊。",
+   "pick": false,
+   "added": "2026-12-03",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "news_6129df2933d3",
+   "mod": "news",
+   "cat": "news",
+   "title": "《魔物獵人 荒野》Switch 2 版試玩報導 重溫久違的面連合作狩獵樂趣！",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=315999",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "《魔物獵人 荒野》先前已登陸多個平台，即將於 12 月 4 日推出 Nintendo Switch 2 版本。",
+    "此舉補上了 CAPCOM 跨平台策略的最後一塊拼圖。",
+    "玩家透過 Switch 2 版可以重溫久違的面對面連線合作狩獵樂趣。"
+   ],
+   "summary": "《魔物獵人 荒野》先前已登陸多個平台，即將於 12 月 4 日推出 Nintendo Switch 2 版本。",
+   "pick": true,
+   "added": "2026-12-03",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "news_185a50322f55",
+   "mod": "news",
+   "cat": "news",
+   "title": "經典八點檔改編遊戲《臺灣霹靂火 Re:Burn》今日發售 公開專業臺語配音員、視網膜等跨領域演出陣容",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=315998",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "由台灣遊戲開發團隊 Toii Games 開發，改編自三立電視台經典八點檔。",
+    "遊戲《台灣霹靂火 Re:Burn》於今（2）日正式在 Steam 平台發售。",
+    "官方公開了包含專業台語配音員以及視網膜等跨領域的豪華演出陣容。",
+    "原作 2002 年播出時由鄭文華編劇，以商戰與權力鬥爭為核心題材。"
+   ],
+   "summary": "由台灣遊戲開發團隊 Toii Games 開發，改編自三立電視台經典八點檔。",
+   "pick": true,
+   "added": "2026-12-03",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "news_537e0513e1ab",
+   "mod": "news",
+   "cat": "news",
+   "title": "馬斯克展示即時電腦操作 AI「Groktimus」遊玩《暗黑破壞神 4》 僅憑畫面模擬人類鍵盤滑鼠操作引發討論",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=315997",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "業界",
+   "points": [
+    "特斯拉執行長伊隆·馬斯克透過《暗黑破壞神 4》新賽季實況展示最新人工智慧。",
+    "該即時電腦操作 AI 模型名為 Groktimus，由 SpaceX 與 Tesla Superintelligence 共同開發。",
+    "AI 僅憑遊戲畫面來模擬人類的鍵盤與滑鼠操作，引發了社群的熱烈討論。"
+   ],
+   "summary": "特斯拉執行長伊隆·馬斯克透過《暗黑破壞神 4》新賽季實況展示最新人工智慧。",
+   "pick": false,
+   "added": "2026-12-03",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "news_8d397dce3831",
+   "mod": "news",
+   "cat": "news",
+   "title": "你能活著離開詐騙園區嗎？犯罪懸疑真人冒險遊戲《血酬積分》亮相",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=315996",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "台灣遊戲團隊 SABAO 工作室自製的真人實拍互動冒險遊戲《血酬積分》首次曝光。",
+    "玩家將在遊戲中化身為受困於詐騙園區的主角。",
+    "必須依靠每一次的抉擇，找出能夠順利離開並重見天日的道路。",
+    "本作採用犯罪懸疑題材，並以電影級的真人實拍畫面來呈現。"
+   ],
+   "summary": "台灣遊戲團隊 SABAO 工作室自製的真人實拍互動冒險遊戲《血酬積分》首次曝光。",
+   "pick": true,
+   "added": "2026-12-03",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "news_2c220e1f8fde",
+   "mod": "news",
+   "cat": "news",
+   "title": "聖火降錄：命運交織遊戲評論",
+   "url": "https://www.animenewsnetwork.com/review/game/nintendo-switch-2/fire-emblem/fortune-weave/.243637",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "Fire Emblem: Fortune’s Weave does everything…except make me want to play it."
+   ],
+   "summary": "Fire Emblem: Fortune’s Weave does everything…except make me want to play it.",
+   "pick": false,
+   "added": "2026-12-03",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "news_8a27ac70757a",
+   "mod": "news",
+   "cat": "news",
+   "title": "我正在尋找一個殭屍 ‒ 第 8 集",
+   "url": "https://www.animenewsnetwork.com/review/im-looking-for-a-zombie/episode-8/.244343",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "While it's very basic, I'd be lying if I said I didn't think this episode was also sweet."
+   ],
+   "summary": "While it's very basic, I'd be lying if I said I didn't think this episode was also sweet.",
+   "pick": false,
+   "added": "2026-12-03",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "news_324e1d9ffbff",
+   "mod": "news",
+   "cat": "news",
+   "title": "女孩 crush 電視動畫公開 Pine Jam 主要製作團隊",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-02/girl-crush-tv-anime-unveils-main-staff-at-pine-jam/.244413",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "Flower and Asura's Ayumu Uwano helms K-pop-themed story scripted by BEASTARS' Nanami Higuchi"
+   ],
+   "summary": "Flower and Asura's Ayumu Uwano helms K-pop-themed story scripted by BEASTARS' Nanami Higuchi",
+   "pick": false,
+   "added": "2026-12-03",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "news_464a22559ca5",
+   "mod": "news",
+   "cat": "news",
+   "title": "《航海王》動畫重製版預告片確認更多聲優回歸，2 月 4 日全球首播",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-02/the-one-piece-anime-remake-trailer-confirms-return-of-more-voices-february-4-global-debut/.244410",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "《航海王》動畫重製版釋出最新預告片。",
+    "確認索隆、娜美、騙人布、香吉士以及紅髮傑克將保留原本的日本聲優陣容。",
+    "動畫預定於 2 月 4 日進行全球首播。"
+   ],
+   "summary": "《航海王》動畫重製版釋出最新預告片。",
+   "pick": false,
+   "added": "2026-12-03",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "news_b83d23d1315d",
+   "mod": "news",
+   "cat": "news",
+   "title": "《藥師少女的獨語》動畫推出首款手機益智遊戲",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-02/apothecary-diaries-anime-gets-1st-mobile-puzzle-game/.244378",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "人氣作品《藥師少女的獨語》將推出首款手遊《Kusuriya no Hitorigoto: Maomao no Magipuzzle》。",
+    "遊戲類型為益智拼圖玩法，以主角貓貓為主題。",
+    "預計於 2027 年春季在 iOS 與 Android 平台正式推出。"
+   ],
+   "summary": "人氣作品《藥師少女的獨語》將推出首款手遊《Kusuriya no Hitorigoto: Maomao no Magipuzzle》。",
+   "pick": false,
+   "added": "2026-12-03",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "news_ea3c8ad1564f",
+   "mod": "news",
+   "cat": "news",
+   "title": "GKIDS 將於 2 月發行《屋頂上的男孩》動畫電影 4K UHD Blu-ray",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-02/gkids-releases-the-imaginary-anime-film-on-4k-uhd-blu-ray-in-february/.244383",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "發行商 GKIDS 宣佈推出動畫電影的實體光碟版本。",
+    "預定於 2 月正式發行 4K UHD Blu-ray 規格。",
+    "此次發行的版本中將包含 Netflix 的英語配音內容。"
+   ],
+   "summary": "發行商 GKIDS 宣佈推出動畫電影的實體光碟版本。",
+   "pick": false,
+   "added": "2026-12-03",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "news_7f284de082b4",
+   "mod": "news",
+   "cat": "news",
+   "title": "Novect 公佈 Project Code M 遊戲最終定名 Killuminate，預定 2027 年秋季發售",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-02/novect-announces-project-code-m-game-finalized-killuminate-title-fall-2027-launch/.244387",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "Novect 正式公開旗下遊戲 Project Code M 的最終命名為《Killuminate》。",
+    "遊戲預計在 2027 年秋季正式推出上市。",
+    "預告片同步揭露將會登上 PS5、Switch 2、Switch 以及 PC Steam 等多個平台。"
+   ],
+   "summary": "Novect 正式公開旗下遊戲 Project Code M 的最終命名為《Killuminate》。",
+   "pick": false,
+   "added": "2026-12-03",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "news_cf299b6c8731",
+   "mod": "news",
+   "cat": "news",
+   "title": "FuRyu 與《斬魔大聖》編劇鋼屋ジン聯手公開《Astercord》動作遊戲",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-02/furyu-demonbane-writer-jin-haganeya-unveil-astercord-action-game/.244385",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "由 FuRyu 發行、知名編劇鋼屋ジン參與創作，正式公開動作遊戲新作品。",
+    "遊戲名稱為《Astercord》。",
+    "預計將會在 2027 年透過 Steam 平台推出 PC 版本。"
+   ],
+   "summary": "由 FuRyu 發行、知名編劇鋼屋ジン參與創作，正式公開動作遊戲新作品。",
+   "pick": false,
+   "added": "2026-12-03",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "news_72316286ebb7",
+   "mod": "news",
+   "cat": "news",
+   "title": "《蘭斯洛特傳奇 1 & 2 毀滅者傳奇》RPG 合輯將於 4 月 22 日發售",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-02/lufia-i-and-ii-the-sinistrals-saga-rpg-collection-launches-on-april-22/.244386",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "經典 RPG 遊戲系列推出全新合輯版本。",
+    "收錄了 1993 年的原版遊戲以及 1995 年的前傳作品。",
+    "合輯預定於 4 月 22 日在 Switch 2、Switch、PS5 與 Steam 等平台同步發售。"
+   ],
+   "summary": "經典 RPG 遊戲系列推出全新合輯版本。",
+   "pick": false,
+   "added": "2026-12-03",
+   "updated": "2026-12-03"
+  },
   {
    "id": "news_6a0923a639ae",
    "mod": "news",
