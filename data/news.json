@@ -1,9 +1,369 @@
 {
  "meta": {
-  "last_updated": "2026-12-04T10:00+08:00",
+  "last_updated": "2026-12-05T04:57+08:00",
   "seed": false
  },
  "items": [
+  {
+   "id": "news_1a19606fc253",
+   "mod": "news",
+   "cat": "news",
+   "title": "韓國遊戲與動漫盛會 AGF 2026 Coser & 現場花絮合集搶先看！",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316223",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "業界",
+   "points": [
+    "韓國動漫盛會 AGF 2026 於 12 月 4 日至 6 日在 KINTEX 舉行",
+    "活動以動畫與遊戲慶典為主旨，吸引多款備受期待的作品參展",
+    "展出名單包含《阿索拉：星之祈願》、《藍色星原：旅謠》與《FAREIDOLIA》"
+   ],
+   "summary": "韓國動漫盛會 AGF 2026 於 12 月 4 日至 6 日在 KINTEX 舉行",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_2dea5b7ea786",
+   "mod": "news",
+   "cat": "news",
+   "title": "回合制戰術 Roguelite 新作《影之石》G-Eight 版本電玩瘋試玩影片搶先看",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316222",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "前暴雪總裁 Mike Morhaime 成立之 Dreamhaven 攜旗下團隊開發新作",
+    "《影之石》為支援 1 至 4 人的回合制戰術 Roguelite 遊戲",
+    "該作已於台灣 G-Eight 遊戲展亮相並釋出電玩瘋試玩影片"
+   ],
+   "summary": "前暴雪總裁 Mike Morhaime 成立之 Dreamhaven 攜旗下團隊開發新作",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_cc7e823c8a45",
+   "mod": "news",
+   "cat": "news",
+   "title": "時隔近 20 年再迎大型更新！《激戰》全新 DLC《激戰：來世》新公開宣傳影片 明年 1 月 14 日上線",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316221",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "ArenaNet 於 PC Gaming Show 公開《激戰：來世》最新實機宣傳影片",
+    "此為《激戰》自 2007 年《北方之眼》後時隔近 20 年的大型更新",
+    "該 DLC 預計於明年 1 月 14 日正式上線供玩家體驗"
+   ],
+   "summary": "ArenaNet 於 PC Gaming Show 公開《激戰：來世》最新實機宣傳影片",
+   "pick": true,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_39068256b541",
+   "mod": "news",
+   "cat": "news",
+   "title": "【電玩瘋】834 集 Steam 取消 2027 新品節、G-Eight 活動現場報導等遊戲資訊",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316220",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "電玩瘋報導 Steam 因應 AI 遊戲增加而取消 2027 新品節活動",
+    "節目帶來 G-EIGHT 現場報導及俳句拯救世界新作《心奧》實機遊玩",
+    "介紹經典八點檔改編《台灣霹靂火 Re:Burn》等各類獨立遊戲情報"
+   ],
+   "summary": "電玩瘋報導 Steam 因應 AI 遊戲增加而取消 2027 新品節活動",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_5452303ad83b",
+   "mod": "news",
+   "cat": "news",
+   "title": "《蔚藍檔案》團隊新作《FAREIDOLIA》於韓國 AGF 展覽中亮相 首度開放韓文版現場試玩",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316219",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "NEXON 全新動漫風格遊戲《FAREIDOLIA》正式於韓國 AGF 展出",
+    "活動首度公開韓文版內容並提供現場玩家搶先試玩體驗",
+    "展區同步規劃互動小遊戲等活動吸引參觀者參與"
+   ],
+   "summary": "NEXON 全新動漫風格遊戲《FAREIDOLIA》正式於韓國 AGF 展出",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_a64856fd3125",
+   "mod": "news",
+   "cat": "news",
+   "title": "《Asterigos：失落迷城》世界觀續作《拂曉之光》首次實機試玩 遊戲總監談創作契機與設計理念",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316218",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "台灣艾可米遊戲開發的續作《拂曉之光》於 G-Eight 2026 首次開放試玩",
+    "巴哈姆特電玩瘋同步釋出實機影片，搶先揭露遊戲核心戰鬥特色",
+    "作品延續《Asterigos：失落迷城》世界觀，總監亦分享創作理念"
+   ],
+   "summary": "台灣艾可米遊戲開發的續作《拂曉之光》於 G-Eight 2026 首次開放試玩",
+   "pick": true,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_ebfac1ded489",
+   "mod": "news",
+   "cat": "news",
+   "title": "《阿索拉：星之祈願》以主贊助商身分參展 AGF 2026 遊戲總監 Jonggyu Lim 根據玩家意見進行全面最佳化",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316217",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "NC 旗下新傳奇魔法 RPG《阿索拉：星之祈願》參展 AGF 2026",
+    "該作由開發商 Dynamis One 製作，並以主贊助商身分盛大亮相",
+    "總監 Jonggyu Lim 表示已針對玩家回饋進行遊戲的全面最佳化"
+   ],
+   "summary": "NC 旗下新傳奇魔法 RPG《阿索拉：星之祈願》參展 AGF 2026",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_8555f9926b5b",
+   "mod": "news",
+   "cat": "news",
+   "title": "《柏德之門 3》開發商拉瑞安談新作《神諭》開發細節 揭露龐大抉擇分支、對話規模更勝以往",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316216",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "拉瑞安工作室於發表會中公開《神諭》系列最新作的開發訪談影片",
+    "團隊致力於世界觀建構、分支敘事與多人連線互動等層面的全面進化",
+    "新作揭露更龐大的抉擇分支設計，對話文本規模亦更勝以往作品"
+   ],
+   "summary": "拉瑞安工作室於發表會中公開《神諭》系列最新作的開發訪談影片",
+   "pick": true,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_c373e8c4fa90",
+   "mod": "news",
+   "cat": "news",
+   "title": "《鄉野奇運》推出大規模更新 新增快速旅行功能",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316213",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "卡車配送模擬遊戲《鄉野奇運》宣布推出上市以來最大規模更新",
+    "本次更新由 Pocketpair 發行品牌與開發團隊 MythicOwl 共同發布",
+    "遊戲核心強調物理運算機制，此次重大更新正式加入了快速旅行功能"
+   ],
+   "summary": "卡車配送模擬遊戲《鄉野奇運》宣布推出上市以來最大規模更新",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_f331ecf3f8c0",
+   "mod": "news",
+   "cat": "news",
+   "title": "《全知讀者視角》榮獲 2026 世界網漫大獎大賞",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-04/omniscient-reader-wins-grand-prize-at-2026-world-webtoon-awards/.244466",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "漫畫",
+   "points": [
+    "《全知讀者視角》於 2026 世界網漫大獎榮獲大賞殊榮",
+    "其他得獎作品包含《金部長》、《浪漫方程式》等熱門網漫",
+    "《神血的救世主》與《柔美的細胞小將》亦名列得獎名單中"
+   ],
+   "summary": "《全知讀者視角》於 2026 世界網漫大獎榮獲大賞殊榮",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_b42519c0100b",
+   "mod": "news",
+   "cat": "news",
+   "title": "新版《花樣少年少女》真人日劇宣佈石川愛大參演",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-04/new-live-action-hana-kimi-series-casts-manahiro-ishikawa/.244347",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "全新改編之《花樣少年少女》真人電視劇正式公開最新演員名單",
+    "官方宣布將由演員石川愛大加入劇組參與演出",
+    "石川愛大將在劇中飾演北花田剛史一角"
+   ],
+   "summary": "全新改編之《花樣少年少女》真人電視劇正式公開最新演員名單",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_d2c5dcab0cf4",
+   "mod": "news",
+   "cat": "news",
+   "title": "《肌肉魔法使-MASHLE-》第 1 至 9 卷漫畫評測",
+   "url": "https://www.animenewsnetwork.com/review/mashle/magic-and-muscles/volumes-1-9/.244081",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "漫畫",
+   "points": [
+    "外媒發布《肌肉魔法使-MASHLE-》單行本前 9 卷的詳細心得評測",
+    "故事描繪完全沒有魔法能力的馬修，單憑鍛鍊的肌肉打破魔法常規",
+    "聚焦主角能否憑藉強大肌肉力量與對泡芙的熱愛在敵意世界中生存"
+   ],
+   "summary": "外媒發布《肌肉魔法使-MASHLE-》單行本前 9 卷的詳細心得評測",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_02c24508f620",
+   "mod": "news",
+   "cat": "news",
+   "title": "岡上愛《淵底之星》漫畫休刊近 2 年後宣佈重啟連載",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-04/ai-okaue-roar-a-star-in-the-abyss-manga-resumes-after-almost-2-years/.244358",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "漫畫",
+   "points": [
+    "漫畫家岡上愛的作品《淵底之星》在歷經近兩年休刊後宣布重啟",
+    "該作於 2025 年休刊，主因作者需陪伴兒子進行大學考試",
+    "休刊期間作者同時針對受傷的手部進行復健治療，如今順利回歸"
+   ],
+   "summary": "漫畫家岡上愛的作品《淵底之星》在歷經近兩年休刊後宣布重啟",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_f4bad9a10622",
+   "mod": "news",
+   "cat": "news",
+   "title": "本週遊戲動態：生成式 AI 引發的新問題",
+   "url": "https://www.animenewsnetwork.com/this-week-in-games/2026-12-04/generating-problems/.244351",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "業界",
+   "points": [
+    "專欄討論生成式 AI 技術對整體遊戲與創作產業帶來的各項衝擊",
+    "內容以幽默口吻探討 AI 是否正在對各領域生態帶來負面破壞",
+    "專欄藉由美版星之卡比憤怒形象等趣味話題切入當前遊戲產業議題"
+   ],
+   "summary": "專欄討論生成式 AI 技術對整體遊戲與創作產業帶來的各項衝擊",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_467072a1a23f",
+   "mod": "news",
+   "cat": "news",
+   "title": "《飛龍騎士 II 重製版》宣佈明年 1 月 21 日正式推出",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-04/panzer-dragoon-ii-zwei-remake-game-launches-january-21/.244419",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "經典重製新作《飛龍騎士 II 重製版》確定於 1 月 21 日正式發售",
+    "遊戲預計登陸 PC、PS5 及 Xbox Series X|S 平台",
+    "發售名單同時確認包含次世代主機 Switch 2 版本"
+   ],
+   "summary": "經典重製新作《飛龍騎士 II 重製版》確定於 1 月 21 日正式發售",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_97f1c9580e08",
+   "mod": "news",
+   "cat": "news",
+   "title": "《朧村正：復仇之刃》專訪：揭露全新重製要素",
+   "url": "https://www.animenewsnetwork.com/interview/2026-12-04/all-that-new-with-muramasa-revenant-blades/.244205",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "導演中西晃史與製作人鹽田真接受訪談，大談《朧村正》HD 重製版細節",
+    "專訪深入探討香草社經典名作在新世代主機上的全新要素與革新",
+    "製作團隊針對高畫質重製內容與系統調整分享第一手開發秘辛"
+   ],
+   "summary": "導演中西晃史與製作人鹽田真接受訪談，大談《朧村正》HD 重製版細節",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_254c9e154c93",
+   "mod": "news",
+   "cat": "news",
+   "title": "動畫《He Does a Body Good》公開主題曲宣傳片 12 月 11 日開播",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-04/he-does-a-body-good-anime-video-reveals-theme-song-december-11-debut/.244468",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "全新動畫《He Does a Body Good》釋出最新主題曲宣傳影片",
+    "官方確定該部動畫作品將於 12 月 11 日正式開播",
+    "串流平台 OceanVeil 也將於 12 月 11 日同步展開線上播映"
+   ],
+   "summary": "全新動畫《He Does a Body Good》釋出最新主題曲宣傳影片",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_00d5cc01381f",
+   "mod": "news",
+   "cat": "news",
+   "title": "動畫《打天下！》公開主題曲歌手 1 月 3 日開播並推無修剪版",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-04/booty-royale-never-go-down-without-a-fight-anime-reveals-theme-song-artist-january-3-debut/.244470",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "動畫《打天下！》宣布將由佐野仁美負責演唱主題曲",
+    "電視動畫預計於 1 月 3 日正式首播迎來開播日",
+    "官方確認線上串流平台 AnimeFesta 將獨家推出無修剪版本"
+   ],
+   "summary": "動畫《打天下！》宣布將由佐野仁美負責演唱主題曲",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
   {
    "id": "news_eb8f3764170e",
    "mod": "news",
