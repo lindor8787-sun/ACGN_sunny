@@ -1,9 +1,135 @@
 {
  "meta": {
-  "last_updated": "2026-12-03T19:29+08:00",
+  "last_updated": "2026-12-05T01:56+08:00",
   "seed": false
  },
  "items": [
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "Board Reviews Should Look Beyond the Boardroom",
+   "url": "https://hbr.org/2026/12/board-reviews-should-look-beyond-the-boardroom",
+   "source": "Harvard Business Review",
+   "original": "Why evaluations often fall short—and how to do better.",
+   "id": "en_e78724cb7b9e",
+   "translation": "為什麼評估往往不如預期，以及如何做得更好。",
+   "points": [
+    "fall short = 未達標準、不如預期",
+    "do better = 精益求精、改善表現",
+    "performance evaluation = 績效評估/考評"
+   ],
+   "category": "商用慣用語",
+   "difficulty": "中級",
+   "dictWord": "fall short",
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "Research: How Companies Are Organizing Work Around Agents",
+   "url": "https://hbr.org/2026/12/research-how-companies-are-organizing-work-around-agents",
+   "source": "Harvard Business Review",
+   "original": "Lessons from Cisco, Virgin Atlantic, and Chatham Financial.",
+   "id": "en_f7566b4b1d76",
+   "translation": "來自思科、維珍航空和查塔姆金融的借鑑經驗。",
+   "points": [
+    "lessons from = 從……獲得的借鑑或啟發",
+    "case study = 案例研究/實例分析",
+    "key takeaway = 核心收穫、重點總結"
+   ],
+   "category": "報告撰寫",
+   "difficulty": "初級",
+   "dictWord": "lessons",
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "Innovation Summit 2026: HCLTech’s C Vijayakumar on Pivoting for the AI Era",
+   "url": "https://hbr.org/podcast/2026/12/innovation-summit-2026-hcltechs-c-vijayakumar-on-pivoting-for-the-ai-era",
+   "source": "Harvard Business Review",
+   "original": "A conversation with the leader of a multinational tech firm about how AI systems can enable companies to do more with less.",
+   "id": "en_16e076fbfc08",
+   "translation": "與跨國科技公司領導人的對話，探討人工智慧系統如何協助企業以更少資源創造更高效益。",
+   "points": [
+    "multinational firm = 跨國企業",
+    "enable someone to = 使……得以具備能力進行……",
+    "do more with less = 以少做多、提高綜效"
+   ],
+   "category": "商用慣用語",
+   "difficulty": "中級",
+   "dictWord": "do more with less",
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "AI Agents Are Changing Cybersecurity Risk",
+   "url": "https://hbr.org/2026/12/ai-agents-are-changing-cybersecurity-risk",
+   "source": "Harvard Business Review",
+   "original": "They can discover your company’s exposed credentials, vulnerable services, or poorly governed automated systems—even when they’re pursuing a different target.",
+   "id": "en_a5450d935dfe",
+   "translation": "它們能夠察覺貴公司外洩的憑證、有弱點的服務或缺乏妥善控管的自動化系統——即使它們當下鎖定的目標並非貴公司。",
+   "points": [
+    "exposed credentials = 外洩的存取憑證",
+    "poorly governed = 缺乏良好治理/控管不當的",
+    "pursue a target = 鎖定目標、追蹤標的"
+   ],
+   "category": "報告撰寫",
+   "difficulty": "高級",
+   "dictWord": "credential",
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜かねます",
+   "level": "N2",
+   "category": "文法",
+   "original": "誠に恐れ入りますが、社内規定により、契約締結前のサンプル提供はいたしかねます。",
+   "translation": "非常抱歉，礙於公司內部規定，我們無法在簽署合約前提供樣品。",
+   "points": [
+    "【N2文法】接續為「動詞ます形去ます＋かねます」。表示立場上、心理上難以做到某事，比起直接使用「できません」，能委婉且禮貌地表達拒絕。",
+    "【商用場景】職場上用來婉拒客戶的要求、交期調整或降價請求，營造出「雖然理解您的需求，但基於客觀條件實在無能為力」的誠懇態度。",
+    "【例句對照】個人情報保護の観点から、他のお客様のご利用状況についてはお答えいたしかねます。（基於個人資料保護考量，我們無法回答其他客戶的使用狀況。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "かねる",
+   "id": "ja_58987d3fe3db",
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜を踏まえて",
+   "level": "N2",
+   "category": "ビジネス",
+   "original": "先日の打ち合わせで頂戴したご意見を踏まえ、修正した企画書を添付ファイルにてお送りいたします。",
+   "translation": "根據前幾天會議中承蒙賜教的寶貴意見，我已將修正後的企劃書以附件寄出。",
+   "points": [
+    "【N2文法】接續為「名詞＋を踏まえて」。表示以某個前提、經驗、意見或客觀事實為基準，在此基礎之上進行下一步的思考或行動。",
+    "【商用場景】提交修改文件、匯報進度或提案時使用，明確傳達「我確實吸收了您的回饋並反映在工作成果上」，能展現極高的專業度與溝通誠意。",
+    "【例句對照】前年度の売上実績を踏まえて、下半期のマーケティング戦略を再検討いたします。（我們將根據前一年度的銷售實績，重新檢討下半年的行銷策略。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "踏まえる",
+   "id": "ja_31f338cc9481",
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
   {
    "mod": "lang",
    "cat": "en",
