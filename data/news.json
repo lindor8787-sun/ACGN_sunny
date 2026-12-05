@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_updated": "2026-12-05T04:57+08:00",
+  "last_updated": "2026-12-05T17:00+08:00",
   "seed": false
  },
  "items": [
@@ -60,7 +60,7 @@
     "該 DLC 預計於明年 1 月 14 日正式上線供玩家體驗"
    ],
    "summary": "ArenaNet 於 PC Gaming Show 公開《激戰：來世》最新實機宣傳影片",
-   "pick": true,
+   "pick": false,
    "added": "2026-12-05",
    "updated": "2026-12-05"
   },
@@ -120,7 +120,7 @@
     "作品延續《Asterigos：失落迷城》世界觀，總監亦分享創作理念"
    ],
    "summary": "台灣艾可米遊戲開發的續作《拂曉之光》於 G-Eight 2026 首次開放試玩",
-   "pick": true,
+   "pick": false,
    "added": "2026-12-05",
    "updated": "2026-12-05"
   },
@@ -160,7 +160,7 @@
     "新作揭露更龐大的抉擇分支設計，對話文本規模亦更勝以往作品"
    ],
    "summary": "拉瑞安工作室於發表會中公開《神諭》系列最新作的開發訪談影片",
-   "pick": true,
+   "pick": false,
    "added": "2026-12-05",
    "updated": "2026-12-05"
   },
@@ -360,6 +360,367 @@
     "官方確認線上串流平台 AnimeFesta 將獨家推出無修剪版本"
    ],
    "summary": "動畫《打天下！》宣布將由佐野仁美負責演唱主題曲",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_f579ac0a16b0",
+   "mod": "news",
+   "cat": "news",
+   "title": "創意遊戲《綠幕影帝》G-EIGHT 實機試玩 將想像中的故事化為電影",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316246",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "第七映画團隊開發的創意遊戲《綠幕影帝》於 G-EIGHT 展出試玩。",
+    "本作結合了綠幕拍攝、肢體表演以及電影後製等多元要素。",
+    "巴哈姆特電玩瘋團隊特別帶回展場第一手的現場實機試玩影片。"
+   ],
+   "summary": "第七映画團隊開發的創意遊戲《綠幕影帝》於 G-EIGHT 展出試玩。",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_f97c41ebdb91",
+   "mod": "news",
+   "cat": "news",
+   "title": "採複合媒材風格呈現動作遊戲《A Lovely Night》電玩瘋遊玩影片",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316245",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "一人獨立開發動作遊戲《A Lovely Night》於展會開放試玩。",
+    "電玩瘋釋出實機遊玩影片，搶先帶領玩家一窺本作獨特的美術風格。",
+    "故事描繪主角 Hanako 遭遇災難的夜晚，開啟美麗且奇妙的冒險。"
+   ],
+   "summary": "一人獨立開發動作遊戲《A Lovely Night》於展會開放試玩。",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_c4de95cb3fab",
+   "mod": "news",
+   "cat": "news",
+   "title": "紅白機射擊新作《超翼戰騎艾斯提克 2》作者親自示範遊玩 同門作品收錄臺北觀光後日談",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316244",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "日本獨立團隊打造的橫向捲軸射擊新作於遊戲展開放現場試玩。",
+    "巴哈姆特電玩瘋帶來實機遊玩影片，呈現本作濃厚的復古射擊風格。",
+    "現場訪問製作人駒林貴行，深入了解這款續作的特色與未來開發方向。"
+   ],
+   "summary": "日本獨立團隊打造的橫向捲軸射擊新作於遊戲展開放現場試玩。",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_caa08da89071",
+   "mod": "news",
+   "cat": "news",
+   "title": "合體決戰！《Gido Gido：激逗派對》電玩瘋實機對戰影片曝光",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316243",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "《廖添丁》核心成員組成團隊 Myth & Mortar 打造怪獸亂鬥新作。",
+    "本作主打 4v4 怪獸對戰玩法，並於展會現場首度開放玩家實機試玩。",
+    "電玩瘋曝光一手實機對戰影片，帶領玩家感受刺激的怪獸派對體驗。"
+   ],
+   "summary": "《廖添丁》核心成員組成團隊 Myth & Mortar 打造怪獸亂鬥新作。",
+   "pick": true,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_f477bb95f03c",
+   "mod": "news",
+   "cat": "news",
+   "title": "鐵道旅情冒險遊戲《靜穆急行列車 909 號房》G-Eight 實機影片 在迴圈往復的七天裡尋找本不該存在的 909 號房",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316242",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "Drecom 旗下獨立工作室攜五款作品參加 G-Eight 遊戲展出並開放試玩。",
+    "參展名單包含鐵道旅情冒險遊戲《靜穆急行列車 909 號房》等作。",
+    "巴哈姆特電玩瘋於展場進行實機體驗，帶來現場遊玩影片與特色介紹。"
+   ],
+   "summary": "Drecom 旗下獨立工作室攜五款作品參加 G-Eight 遊戲展出並開放試玩。",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_d7609bc59038",
+   "mod": "news",
+   "cat": "news",
+   "title": "主打無壓力爽快戰鬥動作遊戲《奪天行》電玩瘋試玩影片公開 故事探討「人與妖該如何面對命運」",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316241",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "Macaca Games 開發的東方神話動作遊戲《奪天行》於展會開放試玩。",
+    "電玩瘋釋出實機遊玩影片，遊戲背景設定於商周交替的神魔亂舞時代。",
+    "製作團隊接受 GNN 專訪，親自分享本作的開發進度與核心理念。"
+   ],
+   "summary": "Macaca Games 開發的東方神話動作遊戲《奪天行》於展會開放試玩。",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_22da2c1fc638",
+   "mod": "news",
+   "cat": "news",
+   "title": "BL 視覺小說《一落春》於 2026 G-EIGHT 遊戲展開放現場體驗 搶先認識世界觀與角色",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316240",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "台灣創作者 MuYou 獨立開發的 BL 視覺小說於遊戲展現場開放體驗。",
+    "現場提供實機試玩，讓熱愛視覺小說的玩家能搶先認識世界觀與角色。",
+    "本作以東方奇幻世界為故事背景，並融入了 ABO 等豐富設定元素。"
+   ],
+   "summary": "台灣創作者 MuYou 獨立開發的 BL 視覺小說於遊戲展現場開放體驗。",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_83eaabe88f38",
+   "mod": "news",
+   "cat": "news",
+   "title": "隱藏在可愛外表下的是？一窺 Roguelike × 3D 棋盤遊戲《獨自遊戲》實機影片",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316239",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "Drecom 旗下工作室攜帶五款獨立作品參展，並提供現場實機試玩。",
+    "參展陣容包含融合 Roguelike 與 3D 棋盤機制的《獨自遊戲》等多款新作。",
+    "巴哈姆特電玩瘋於展覽現場搶先體驗，並釋出該作品的實機遊玩影片。"
+   ],
+   "summary": "Drecom 旗下工作室攜帶五款獨立作品參展，並提供現場實機試玩。",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_077d7e636fed",
+   "mod": "news",
+   "cat": "news",
+   "title": "結合「性轉奇幻」的浪漫喜劇視覺小說《KISS 魔咒》G-Eight 2026 開放試玩 製作人分享選題原因",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316238",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "薔薇少女工作室首款女性向戀愛冒險遊戲《KISS 魔咒》開放現場體驗。",
+    "本作結合了性轉奇幻與浪漫喜劇元素，帶來獨特的故事走向與氛圍。",
+    "遊戲製作人特別於展會現場接受訪問，向大眾分享當初的選題原因。"
+   ],
+   "summary": "薔薇少女工作室首款女性向戀愛冒險遊戲《KISS 魔咒》開放現場體驗。",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_f37909ae971d",
+   "mod": "news",
+   "cat": "news",
+   "title": "獨立漫畫聯盟將發起群眾募資 發行佐藤秀峰漫畫《住院醫生PGY》",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-05/independent-manga-alliance-to-launch-crowdfunding-campaign-to-release-shuho-sato-give-my-regards-to-/.244485",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "漫畫",
+   "points": [
+    "獨立漫畫聯盟宣布將推動日本漫畫家佐藤秀峰作品的群眾募資專案。",
+    "本次計畫預計推出知名漫畫作品《住院醫生PGY》的實體發行。",
+    "官方表示該群眾募資活動預計將於 2027 年初正式對外展開。"
+   ],
+   "summary": "獨立漫畫聯盟宣布將推動日本漫畫家佐藤秀峰作品的群眾募資專案。",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_219ab7b5c3ce",
+   "mod": "news",
+   "cat": "news",
+   "title": "Manga Mavericks 取得《邊境的美食》與《降靈大師搜神》漫畫海外授權",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-05/manga-mavericks-licenses-mata-yuki-food-on-the-frontier-ohtori-master-soushen-the-spirit-medium-/.244484",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "漫畫",
+   "points": [
+    "漫畫發行商 Manga Mavericks 宣布取得兩部日本漫畫作品授權。",
+    "取得授權作品包含又悠紀的《邊境的美食》與鳳的《降靈大師搜神》。",
+    "兩部漫畫皆預計於 2027 年初以數位形式正式在平台上推出。"
+   ],
+   "summary": "漫畫發行商 Manga Mavericks 宣布取得兩部日本漫畫作品授權。",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_672b2bda939e",
+   "mod": "news",
+   "cat": "news",
+   "title": "HIDIVE 將於 2027 年春季播映 WIT STUDIO 原創動畫《LONA》與《我內心的糟糕念頭》第三季",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-05/hidive-to-stream-wit-studio-original-tv-anime-lona-the-dangers-in-my-heart-season-3-anime-in-spring-/.244483",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "歐美串流平台 HIDIVE 宣布將於 2027 年春季上線兩部注目動畫。",
+    "播映陣容包含 WIT STUDIO 製作的原創電視動畫新作《LONA》。",
+    "人氣動畫續作《我內心的糟糕念頭》第三季也將同步登上該平台。",
+    "播放地區涵蓋美國、加拿大、英國、愛爾蘭、澳洲以及紐西蘭。"
+   ],
+   "summary": "歐美串流平台 HIDIVE 宣布將於 2027 年春季上線兩部注目動畫。",
+   "pick": true,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_642fc884eab3",
+   "mod": "news",
+   "cat": "news",
+   "title": "《Star Detective 光之美少女》謎奇天使加入《快打旋風 6》擺姿勢風潮",
+   "url": "https://www.animenewsnetwork.com/interest/2026-12-04/star-detective-precure-cure-mystique-joins-street-fighter-6-posing/.244475",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "《Star Detective 光之美少女》的角色搭上跨界趣味擺姿勢風潮。",
+    "在解惑天使之後，搭檔謎奇天使接棒擺出《快打旋風 6》的招牌姿勢。",
+    "這項特別的擺姿勢互動成功引起了兩部作品愛好者的討論與關注。"
+   ],
+   "summary": "《Star Detective 光之美少女》的角色搭上跨界趣味擺姿勢風潮。",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_4419bb606954",
+   "mod": "news",
+   "cat": "news",
+   "title": "《幻想水滸傳：動畫版》第 8 至 9 集評論心得",
+   "url": "https://www.animenewsnetwork.com/review/suikoden-the-anime/episodes-8-9/.244458",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "海外動漫評論專欄發表了《幻想水滸傳：動畫版》最新集數的心得。",
+    "專欄作者驚訝劇中角色結識了神似道奇杜卡的奇幻版本新夥伴。",
+    "該角色特別邀請到知名聲優黑田崇矢親自參與動畫幕後配音。"
+   ],
+   "summary": "海外動漫評論專欄發表了《幻想水滸傳：動畫版》最新集數的心得。",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_471fb0e13ab6",
+   "mod": "news",
+   "cat": "news",
+   "title": "手機 RPG《快打旋風：對決》全球版將於 3 月 1 日結束營運",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-04/street-fighter-duel-smartphone-rpg-to-end-global-service-on-march-1/.244344",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "智慧型手機 RPG《快打旋風：對決》宣布即將結束全球版本營運。",
+    "官方預定將於 3 月 1 日正式關閉該作的全球伺服器並停止服務。",
+    "該手遊最早於 2020 年 11 月推出，在營運數年後正式畫下句點。"
+   ],
+   "summary": "智慧型手機 RPG《快打旋風：對決》宣布即將結束全球版本營運。",
+   "pick": true,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_795d1227a783",
+   "mod": "news",
+   "cat": "news",
+   "title": "田山碧 K-Pop 主題漫畫《少女心動》重啟連載 將採連載兩話休刊模式",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-04/midori-tayama-k-pop-themed-manga-girl-crush-resumes-serialization/.244301",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "漫畫",
+   "points": [
+    "漫畫家田山碧以 K-Pop 為主題的連載漫畫《少女心動》宣布正式復刊。",
+    "該作品未來將調整為不定期連載，每刊登兩話之後將進行一次休刊。",
+    "讀者將能繼續追蹤這部描繪韓國流行音樂圈故事的精采連載內容。"
+   ],
+   "summary": "漫畫家田山碧以 K-Pop 為主題的連載漫畫《少女心動》宣布正式復刊。",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_3450c1fb7b37",
+   "mod": "news",
+   "cat": "news",
+   "title": "《幻想水滸傳：動畫版》第 7 集評論心得",
+   "url": "https://www.animenewsnetwork.com/review/suikoden-the-anime/episode-7/.244457",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "海外專欄作者針對《幻想水滸傳：動畫版》第 7 集戰鬥場面進行點評。",
+    "評論指出該集採用的遊戲風格化呈現效果欠佳，畫面表現不盡理想。",
+    "作者認為該表現手法未能展現出戰鬥應有的磅礡規模感，相當可惜。"
+   ],
+   "summary": "海外專欄作者針對《幻想水滸傳：動畫版》第 7 集戰鬥場面進行點評。",
+   "pick": false,
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "news_292f1e68534a",
+   "mod": "news",
+   "cat": "news",
+   "title": "《JoJo的奇妙冒險 飆馬野郎》第 12 集評論心得",
+   "url": "https://www.animenewsnetwork.com/review/steel-ball-run-jojo-bizarre-adventure/episode-12/.244481",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "海外專欄發布《JoJo的奇妙冒險 飆馬野郎》第 12 集的最新觀後心得。",
+    "撰稿者認為雖然該集的結尾不算高潮迭起，但整體水準依然相當亮眼。",
+    "評論盛讚本季表現無疑為未來的戰鬥少年動畫樹立了全新標竿。"
+   ],
+   "summary": "海外專欄發布《JoJo的奇妙冒險 飆馬野郎》第 12 集的最新觀後心得。",
    "pick": false,
    "added": "2026-12-05",
    "updated": "2026-12-05"
