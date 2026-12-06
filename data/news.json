@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_updated": "2026-12-06T04:23+08:00",
+  "last_updated": "2026-12-06T16:48+08:00",
   "seed": false
  },
  "items": [
@@ -18,7 +18,7 @@
     "Devolver Digital 此次在 G-Eight 2026 遊戲展會場開放 Roguelike 自走棋新作《全軍出雞》試玩，巴哈姆特電玩瘋釋出現場實機試玩影片，展示如何從零開始招募動物，一路擴編大軍面對敵人來襲。 在《全軍出雞》中，"
    ],
    "summary": "Devolver Digital 此次在 G-Eight 2026 遊戲展會場開放 Roguelike 自走棋新作《全軍出雞》試玩，巴哈姆特電玩瘋釋出現場實機試玩影片，展示如何從零開始招募動物，一路擴編大軍面對敵人來襲。 在《全軍出雞》中，玩家要集結各種動物、植物，....",
-   "pick": true,
+   "pick": false,
    "added": "2026-12-06",
    "updated": "2026-12-06"
   },
@@ -36,7 +36,7 @@
     "中國遊戲廠商方塊遊戲週六晚間宣布，確定《仙劍奇俠傳四：重製版》將於 2027 年 5 月 28 日在中國上市，同時公告《仙劍奇俠傳三：重製版》正式設立開發專案。 於 2007 年推出的《仙劍奇俠傳四》是《仙劍奇俠傳》系列的第五部作品，本作劇"
    ],
    "summary": "中國遊戲廠商方塊遊戲週六晚間宣布，確定《仙劍奇俠傳四：重製版》將於 2027 年 5 月 28 日在中國上市，同時公告《仙劍奇俠傳三：重製版》正式設立開發專案。 於 2007 年推出的《仙劍奇俠傳四》是《仙劍奇俠傳》系列的第五部作品，本作劇情跳脫前代蜀山的著....",
-   "pick": true,
+   "pick": false,
    "added": "2026-12-06",
    "updated": "2026-12-06"
   },
@@ -54,7 +54,7 @@
     "由《Bionic Bay: 換影循跡》開發者來國彥獨自開發、多人合作恐怖探索遊戲《詭域深行》此次在 G-Eight 2026 遊戲展開放玩家試玩，巴哈姆特電玩瘋公開第一手實機試玩影片，供有興趣的玩家一窺遊戲風貌： 展會特別版本登場，搶..."
    ],
    "summary": "由《Bionic Bay: 換影循跡》開發者來國彥獨自開發、多人合作恐怖探索遊戲《詭域深行》此次在 G-Eight 2026 遊戲展開放玩家試玩，巴哈姆特電玩瘋公開第一手實機試玩影片，供有興趣的玩家一窺遊戲風貌： 展會特別版本登場，搶....",
-   "pick": true,
+   "pick": false,
    "added": "2026-12-06",
    "updated": "2026-12-06"
   },
@@ -289,6 +289,236 @@
    ],
    "summary": "East of Eden, Nagi Yanagi perform themes for series debuting on January 10",
    "pick": false,
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "news_ec2882645ad4",
+   "mod": "news",
+   "cat": "news",
+   "title": "受《GTA 6》發售影響？調查指 Steam 11 月營收首度罕見負成長",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316256",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "業界",
+   "points": [
+    "市場數據分析機構指出 Steam 2026 年 11 月營收出現下滑",
+    "這是 Valve 史上首度出現 11 月營收較前一年同期負成長的情況",
+    "研究機構推測營收罕見下滑原因可能與大作《GTA 6》有關"
+   ],
+   "summary": "市場數據分析機構指出 Steam 2026 年 11 月營收出現下滑",
+   "pick": true,
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "news_16c3e238ac78",
+   "mod": "news",
+   "cat": "news",
+   "title": "末日下最後兩名人類的最後一夜！恐怖視覺小說遊戲《睡前派對》電玩瘋實機試玩影片公開",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316255",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "獨立團隊 KittyWampus 研發的恐怖視覺小說開放現場試玩",
+    "巴哈姆特電玩瘋帶來現場一手實機試玩影片供玩家觀看",
+    "故事描述世界末日降臨時，地球上最後兩名少女共度的神秘夜晚"
+   ],
+   "summary": "獨立團隊 KittyWampus 研發的恐怖視覺小說開放現場試玩",
+   "pick": false,
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "news_248ecd338847",
+   "mod": "news",
+   "cat": "news",
+   "title": "《苔蘚綠洲》團隊新作《龜墟》於 G-eight 2026 開放試玩 在解謎的同時破譯甲骨文",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316254",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "浮苔遊戲開發的新作《龜墟》於 G-eight 遊戲展提供試玩",
+    "本作是一款融合視錯覺與空間邏輯的全新解謎作品",
+    "遊戲以篆刻中的陰刻與陽刻虛實交錯為核心機制，需旋轉推移方塊"
+   ],
+   "summary": "浮苔遊戲開發的新作《龜墟》於 G-eight 遊戲展提供試玩",
+   "pick": false,
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "news_a634f3f6ac5e",
+   "mod": "news",
+   "cat": "news",
+   "title": "漫畫《怪物事變》將於剩餘兩話後迎來完結",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-06/kemono-jihen-manga-ends-in-2-chapters/.244508",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "漫畫",
+   "points": [
+    "Series debuted in December 2016"
+   ],
+   "summary": "Series debuted in December 2016",
+   "pick": false,
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "news_715d9f097d3c",
+   "mod": "news",
+   "cat": "news",
+   "title": "《數碼寶貝物語》、《惡靈古堡》等多款作品榮獲 2026 PlayStation Partner Awards",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-06/digimon-story-time-stranger-resident-evil-requiem-more-games-win-2026-playstation-partner-awards/.244509",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "多款熱門遊戲榮獲 2026 年 PlayStation Partner Awards 殊榮",
+    "獲獎名單包含《數碼寶貝物語》、《惡靈古堡》等知名系列作品",
+    "《赤紅沙漠》、《仁王 3》以及《鬼武者》新作亦奪得獎項"
+   ],
+   "summary": "多款熱門遊戲榮獲 2026 年 PlayStation Partner Awards 殊榮",
+   "pick": true,
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "news_fc8a803f1434",
+   "mod": "news",
+   "cat": "news",
+   "title": "《航海王》衍生迷你動畫《喬巴的日常》確定製作第二季",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-06/one-piece-spinoff-mini-anime-chopper-gets-2nd-season/.244517",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "1st season debuted on January 5"
+   ],
+   "summary": "1st season debuted on January 5",
+   "pick": false,
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "news_bad98ef986ea",
+   "mod": "news",
+   "cat": "news",
+   "title": "展現時尚魅力！《美少女戰士》全新全球服飾品牌登場",
+   "url": "https://www.animenewsnetwork.com/interest/2026-12-05/look-stylish-in-sailor-moon-new-global-apparel-brand/.244482",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "業界",
+   "points": [
+    "It's time to “moon prism power makeup!”"
+   ],
+   "summary": "It's time to “moon prism power makeup!”",
+   "pick": false,
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "news_8b58874f934d",
+   "mod": "news",
+   "cat": "news",
+   "title": "動畫《Free Fire: Daybreak》將於 YouTube 全球免費播映",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-05/free-fire-daybreak-anime-will-stream-worldwide-for-free-on-youtube/.244516",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "Series debuts in April 2027"
+   ],
+   "summary": "Series debuts in April 2027",
+   "pick": false,
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "news_9b32cf20eb7d",
+   "mod": "news",
+   "cat": "news",
+   "title": "原創動畫《Maiden Blood》公開宣傳影片 預計 4 月開播並追加聲優名單",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-05/maiden-blood-original-anime-reveals-april-debut-more-cast-in-video/.244515",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "原創動畫《Maiden Blood》宣布將於 4 月正式播出",
+    "官方釋出最新宣傳影片並公布多名追加聲優陣容",
+    "木野日菜、小清水亞美與三宅健太等人確認加入配音陣容"
+   ],
+   "summary": "原創動畫《Maiden Blood》宣布將於 4 月正式播出",
+   "pick": false,
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "news_5d6c9c7bbfad",
+   "mod": "news",
+   "cat": "news",
+   "title": "《關於我轉生變成史萊姆這檔事》外傳小說延期至 2 月 27 日發售",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-05/that-time-i-got-reincarnated-as-a-slime-side-story-novels-delayed-to-february-27/.244507",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "小說",
+   "points": [
+    "《關於我轉生變成史萊姆這檔事》外傳小說宣布延期發行",
+    "外傳小說《利姆路的優雅逃亡劇》發售日調整至 2 月 27 日",
+    "該作品原本預計規劃於 2026 年內正式推出"
+   ],
+   "summary": "《關於我轉生變成史萊姆這檔事》外傳小說宣布延期發行",
+   "pick": false,
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "news_0bd37b7d06b6",
+   "mod": "news",
+   "cat": "news",
+   "title": "《櫻桃魔法》漫畫作者豐田悠即將推出全新連載作品",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-05/cherry-magic-manga-creator-yu-toyota-to-launch-new-series/.244417",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "漫畫",
+   "points": [
+    "《如果 30 歲還是處男》漫畫作者豐田悠宣布推出新連載",
+    "新作名為《雖然 40 歲了但要跟前男友純愛》（暫譯）",
+    "該全新連載預計將於 1 月 1 日之前正式刊登登場"
+   ],
+   "summary": "《如果 30 歲還是處男》漫畫作者豐田悠宣布推出新連載",
+   "pick": false,
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "news_b930dffa30cc",
+   "mod": "news",
+   "cat": "news",
+   "title": "劇場版《藥師少女的獨語》釋出最終預告片 本週五日本上映",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-05/the-apothecary-diaries-film-streams-final-trailer/.244504",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "Film opens in theaters in Japan on Friday"
+   ],
+   "summary": "Film opens in theaters in Japan on Friday",
+   "pick": true,
    "added": "2026-12-06",
    "updated": "2026-12-06"
   },
