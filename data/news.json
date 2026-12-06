@@ -1,9 +1,212 @@
 {
  "meta": {
-  "last_updated": "2026-12-06T16:48+08:00",
+  "last_updated": "2026-12-07T04:39+08:00",
   "seed": false
  },
  "items": [
+  {
+   "id": "news_4e5a6fa648b8",
+   "mod": "news",
+   "cat": "news",
+   "title": "譯者穿越到 RPG 世界？《瘋狂本地化》遊玩影片出爐 同場展出開發中迷你遊戲裝置",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316259",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "本作由三人獨立遊戲開發團隊「顧名不思義」所打造。",
+    "遊戲以在地化工作為題材，屬於冒險 RPG 類型。",
+    "本作在 2026 G-EIGHT 遊戲展中開放現場試玩。",
+    "現場展示實機遊玩影片並訪問負責程式設計的開發商。"
+   ],
+   "summary": "本作由三人獨立遊戲開發團隊「顧名不思義」所打造。",
+   "pick": false,
+   "added": "2026-12-07",
+   "updated": "2026-12-07"
+  },
+  {
+   "id": "news_33698668c7a0",
+   "mod": "news",
+   "cat": "news",
+   "title": "Blizzard 創辦人 Mike Morhaime 線上訪問 分享二次創業理念與遊戲開發議題",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316258",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "前 Blizzard 共同創辦人 Mike 線上參與座談會。",
+    "Secret Door 負責人 Chris Sigaty 一同受邀出席活動。",
+    "兩人在 2026 G-EIGHT 展座談會介紹開發中新作。",
+    "團隊在座談會中介紹 PC 回合制戰術 Roguelite 遊戲。"
+   ],
+   "summary": "前 Blizzard 共同創辦人 Mike 線上參與座談會。",
+   "pick": false,
+   "added": "2026-12-07",
+   "updated": "2026-12-07"
+  },
+  {
+   "id": "news_1169652768ba",
+   "mod": "news",
+   "cat": "news",
+   "title": "回合制戰術 Roguelite 遊戲《影之石》核心團隊訪問 打造無止盡遊玩樂趣",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316257",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "Dreamhaven 執行長 Mike 線上參與遊戲展座談會。",
+    "Secret Door 團隊負責人 Chris Sigaty 一同出席。",
+    "團隊受邀於 2026 G-EIGHT 遊戲展分享開發內容。",
+    "新作為即將在 Steam 展開搶先體驗的 PC 遊戲。"
+   ],
+   "summary": "Dreamhaven 執行長 Mike 線上參與遊戲展座談會。",
+   "pick": false,
+   "added": "2026-12-07",
+   "updated": "2026-12-07"
+  },
+  {
+   "id": "news_43785da6b20f",
+   "mod": "news",
+   "cat": "news",
+   "title": "《身為真正聖女的我被放逐，那個國家完蛋了！》漫畫第 1 至 6 卷評測",
+   "url": "https://www.animenewsnetwork.com/review/because-i-the-true-saint-was-banished-that-country-is-done-for/volumes-1-6/.244409",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "漫畫",
+   "points": [
+    "本作是一部閱讀體驗相當舒適輕鬆的漫畫故事。",
+    "評論指出本作可能無法吸引對聖女題材感到厭倦的讀者。",
+    "本次評測針對該作品漫畫第 1 到 6 卷進行內容評價。"
+   ],
+   "summary": "本作是一部閱讀體驗相當舒適輕鬆的漫畫故事。",
+   "pick": false,
+   "added": "2026-12-07",
+   "updated": "2026-12-07"
+  },
+  {
+   "id": "news_0d032a7b8226",
+   "mod": "news",
+   "cat": "news",
+   "title": "《不死不運》電視動畫第二季預計於 2028 年開播",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-06/undead-unluck-anime-season-2-to-air-in-2028/.244524",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "戶塚慶文創作的漫畫《不死不運》改編電視動畫。",
+    "官方網站於週一公開了動畫第二季的先行前導視覺圖。",
+    "電視動畫第二季正式宣佈預計於 2028 年開播。"
+   ],
+   "summary": "戶塚慶文創作的漫畫《不死不運》改編電視動畫。",
+   "pick": true,
+   "added": "2026-12-07",
+   "updated": "2026-12-07"
+  },
+  {
+   "id": "news_4d009451d1e9",
+   "mod": "news",
+   "cat": "news",
+   "title": "COVER 投資韓國虛擬偶像經紀公司 VRECORD",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-06/cover-corporation-invests-in-korean-virtual-idol-agency-vrecord/.244465",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "業界",
+   "points": [
+    "COVER 公司正式投資韓國虛擬偶像經紀公司 VRECORD。",
+    "VRECORD 旗下擁有虛擬偶像團體 MW:MEU。",
+    "團體 MW:MEU 在 YouTube 擁有超過 20 萬訂閱。"
+   ],
+   "summary": "COVER 公司正式投資韓國虛擬偶像經紀公司 VRECORD。",
+   "pick": true,
+   "added": "2026-12-07",
+   "updated": "2026-12-07"
+  },
+  {
+   "id": "news_e8142d7c471a",
+   "mod": "news",
+   "cat": "news",
+   "title": "《菜鳥魔王的新手商店》動畫公開追加聲優與主題曲 預計 1 月 4 日開播",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-06/the-fledgling-demon-lord-starter-shop-anime-reveals-more-cast-theme-songs-january-4-debut/.244523",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "動畫預計於 1 月 4 日正式播出並公開追加情報。",
+    "聲優日野聰確定為惡魔角色 Jabara 配音獻聲。",
+    "主題曲由 Mega Shinnosuke 與大空昴負責演唱。"
+   ],
+   "summary": "動畫預計於 1 月 4 日正式播出並公開追加情報。",
+   "pick": false,
+   "added": "2026-12-07",
+   "updated": "2026-12-07"
+  },
+  {
+   "id": "news_f37344bae27d",
+   "mod": "news",
+   "cat": "news",
+   "title": "Darkroom 線上串流播放動畫電影《琴之森》",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-06/darkroom-streams-the-piano-forest-anime-film/.244518",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "平台 Darkroom 開放串流播放動畫電影《琴之森》。",
+    "本片改編自漫畫家一色真人的同名漫畫作品。",
+    "該部動畫電影最早於 2007 年在日本地區首映。"
+   ],
+   "summary": "平台 Darkroom 開放串流播放動畫電影《琴之森》。",
+   "pick": false,
+   "added": "2026-12-07",
+   "updated": "2026-12-07"
+  },
+  {
+   "id": "news_ede26913df6b",
+   "mod": "news",
+   "cat": "news",
+   "title": "《她喜歡的根本不是男生》動畫公開主宣傳影片與片尾曲演唱者",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-06/the-guy-she-was-interested-in-wasnt-a-guy-at-all-anime-unveils-main-video-ending-song-artist/.244522",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "電視動畫預計將於 1 月 8 日正式在日本首播。",
+    "官方公開了最新的宣傳影片並釋出片尾曲相關資訊。",
+    "片尾曲〈NO DOUBT〉確定由歌手 Otoha 負責演唱。"
+   ],
+   "summary": "電視動畫預計將於 1 月 8 日正式在日本首播。",
+   "pick": false,
+   "added": "2026-12-07",
+   "updated": "2026-12-07"
+  },
+  {
+   "id": "news_e8fb633c6c53",
+   "mod": "news",
+   "cat": "news",
+   "title": "好萊塢報導：《殺手阿一》AI 動畫改編作品正籌備開發中",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-06/hollywood-reporter-ichi-the-killer-has-ai-animated-adaptation-in-development/.244505",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "據好萊塢報導，《殺手阿一》改編 AI 動畫正開發中。",
+    "製作團隊計畫在每個製作環節中全面導入 AI 工具。",
+    "這是針對漫畫作品《殺手阿一》展開的全新動畫企劃。"
+   ],
+   "summary": "據好萊塢報導，《殺手阿一》改編 AI 動畫正開發中。",
+   "pick": true,
+   "added": "2026-12-07",
+   "updated": "2026-12-07"
+  },
   {
    "id": "news_c20c304f467b",
    "mod": "news",
@@ -2166,447 +2369,6 @@
    "pick": true,
    "added": "2026-12-02",
    "updated": "2026-12-02"
-  },
-  {
-   "id": "news_eba51d77659f",
-   "mod": "news",
-   "cat": "news",
-   "title": "【電玩瘋】手機週報《魔物獵人 崛起 NETFLIX》、《hololive 麻將》與《Inugrams》等遊戲",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=315778",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "巴哈姆特電玩瘋本週共介紹了 11 款精選手機遊戲作品",
-    "內容包含卡普空與 Netflix 合作的多人動作遊戲魔物獵人",
-    "報導還提及了射擊新作以及我推的孩子官方益智遊戲"
-   ],
-   "summary": "巴哈姆特電玩瘋本週共介紹了 11 款精選手機遊戲作品",
-   "pick": false,
-   "added": "2026-11-29",
-   "updated": "2026-11-29"
-  },
-  {
-   "id": "news_b7142dad30f1",
-   "mod": "news",
-   "cat": "news",
-   "title": "歌手 LiSA 與聲優鈴木達央宣佈離婚 結束近 7 年夫妻關係",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=315777",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "業界",
-   "points": [
-    "知名動漫歌手 LiSA 與聲優鈴木達央於官網宣布離婚",
-    "兩人於 2020 年登記結婚並於 2023 年迎來第一子",
-    "雙方正式結束了長達近 7 年的夫妻婚姻關係"
-   ],
-   "summary": "知名動漫歌手 LiSA 與聲優鈴木達央於官網宣布離婚",
-   "pick": false,
-   "added": "2026-11-29",
-   "updated": "2026-11-29"
-  },
-  {
-   "id": "news_733572757728",
-   "mod": "news",
-   "cat": "news",
-   "title": "雪宮冬推出新作漫畫《Girl Meets Cakeboy》",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-28/fuyu-yukimiya-launches-girl-meets-cakeboy-manga/.243920",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "漫畫",
-   "points": [
-    "漫畫家雪宮冬宣布將推出全新漫畫連載作品",
-    "該作者過去曾創作過《櫻的獻身》等漫畫作品",
-    "全新漫畫系列預計將於 12 月 24 日正式展開連載"
-   ],
-   "summary": "漫畫家雪宮冬宣布將推出全新漫畫連載作品",
-   "pick": false,
-   "added": "2026-11-29",
-   "updated": "2026-11-29"
-  },
-  {
-   "id": "news_c51b5bab24ad",
-   "mod": "news",
-   "cat": "news",
-   "title": "《武士芭蕾伶娜 -巴黎之花-》動畫電影影評發布",
-   "url": "https://www.animenewsnetwork.com/review/samurai-ballerina-letoile-de-paris-en-fleur/anime-movie/.243707",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "影評介紹了動畫電影《武士芭蕾伶娜 -巴黎之花-》",
-    "該作品被形容為本質上展現跨文化融合的動畫",
-    "評論指出作品雖然概念聽來平凡但整體非常具有娛樂性"
-   ],
-   "summary": "影評介紹了動畫電影《武士芭蕾伶娜 -巴黎之花-》",
-   "pick": false,
-   "added": "2026-11-29",
-   "updated": "2026-11-29"
-  },
-  {
-   "id": "news_60fa0e7941ac",
-   "mod": "news",
-   "cat": "news",
-   "title": "小說《魔導帝的助手打破第二次大災難》宣佈改編漫畫",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-28/sty-the-sorcery-emperor-aide-breaks-the-second-catastrophe-novels-get-manga-adaptation/.244083",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "漫畫",
-   "points": [
-    "由 Sty 所創作的輕小說作品正式確定改編為漫畫版",
-    "漫畫改編版本由漫畫家奧田枠負責繪製",
-    "改編漫畫已於本週四正式展開連載與讀者見面"
-   ],
-   "summary": "由 Sty 所創作的輕小說作品正式確定改編為漫畫版",
-   "pick": false,
-   "added": "2026-11-29",
-   "updated": "2026-11-29"
-  },
-  {
-   "id": "news_8c872f99cdbd",
-   "mod": "news",
-   "cat": "news",
-   "title": "乾夏寧加入動畫《#我正在尋找殭屍》配音陣容",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-28/natsune-inui-joins-cast-of-im-looking-for-a-zombie-anime/.244269",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "聲優乾夏寧確定加入動畫《#我正在尋找殭屍》演出",
-    "乾夏寧將在本作中為名為 Zomko 的殭屍角色獻聲",
-    "該角色在設定上是一名不具攻擊性的特殊殭屍"
-   ],
-   "summary": "聲優乾夏寧確定加入動畫《#我正在尋找殭屍》演出",
-   "pick": false,
-   "added": "2026-11-29",
-   "updated": "2026-11-29"
-  },
-  {
-   "id": "news_09011f51efad",
-   "mod": "news",
-   "cat": "news",
-   "title": "美國德州 Anime Frontier 將舉行《Maiden Blood》動畫世界首映",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-28/texas-anime-frontier-to-screen-world-premiere-of-maiden-blood-anime/.244258",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "動畫活動 Anime Frontier 將在德州沃斯堡舉行世界首映",
-    "該展會預計放映動畫作品《Maiden Blood》",
-    "監督岸誠二與製作人北林達也將於 12 月 5 日到場"
-   ],
-   "summary": "動畫活動 Anime Frontier 將在德州沃斯堡舉行世界首映",
-   "pick": false,
-   "added": "2026-11-29",
-   "updated": "2026-11-29"
-  },
-  {
-   "id": "news_dc011cc0ae82",
-   "mod": "news",
-   "cat": "news",
-   "title": "《藥師少女的獨語》第三季第 57 集各項問題逐漸浮現",
-   "url": "https://www.animenewsnetwork.com/review/the-apothecary-diaries-season-3/episode-57/.244278",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "本週迎來動畫《藥師少女的獨語》第三季第 57 集",
-    "影評指出本週的單集標題完全如實反映了劇情走向",
-    "故事中的各項複雜問題在最新一集中確實不斷積累"
-   ],
-   "summary": "本週迎來動畫《藥師少女的獨語》第三季第 57 集",
-   "pick": false,
-   "added": "2026-11-29",
-   "updated": "2026-11-29"
-  },
-  {
-   "id": "news_227a3bff7db1",
-   "mod": "news",
-   "cat": "news",
-   "title": "Naver Webtoon 短影音 App「Cuts Make」榮獲韓國 Google Play 2026 年度最佳應用程式",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-28/naver-webtoon-cuts-make-app-wins-google-play-best-app-of-the-year-award-for-2026-in-s-korea/.244076",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "業界",
-   "points": [
-    "Naver Webtoon 旗下應用 Cuts Make 榮獲年度最佳 App",
-    "該獎項為南韓 Google Play 所評選的年度榮譽",
-    "該程式允許用戶使用官方授權的網漫 IP 製作短影音"
-   ],
-   "summary": "Naver Webtoon 旗下應用 Cuts Make 榮獲年度最佳 App",
-   "pick": false,
-   "added": "2026-11-29",
-   "updated": "2026-11-29"
-  },
-  {
-   "id": "news_9d51a4b31bc6",
-   "mod": "news",
-   "cat": "news",
-   "title": "歌手 LiSA 與聲優鈴木達央宣佈離婚",
-   "url": "https://www.animenewsnetwork.com/interest/2026-11-28/singer-lisa-voice-actor-tatsuhisa-suzuki-announce-divorce/.244275",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "業界",
-   "points": [
-    "日本知名歌手 LiSA 與聲優鈴木達央對外宣布離婚",
-    "兩位演藝界名人分別透過各自的管道獨立發表聲明",
-    "此消息公開後引起了動漫與音樂業界的高度關注"
-   ],
-   "summary": "日本知名歌手 LiSA 與聲優鈴木達央對外宣布離婚",
-   "pick": false,
-   "added": "2026-11-29",
-   "updated": "2026-11-29"
-  },
-  {
-   "id": "news_c18af84a2ee1",
-   "mod": "news",
-   "cat": "news",
-   "title": "《裝備製作大師》PC 與手機遊戲於臺港澳及韓國正式上線",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-28/temppal-overgeared-pc-mobile-game-debuts-in-korea-taiwan-hong-kong-macau/.244240",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "改編遊戲《Temppal: Overgeared》於台港澳與韓國推出",
-    "遊戲支援 PC 與智慧型手機跨平台遊玩體驗",
-    "原作網漫與小說在南韓 Kakao Page 累積超過 13 億次點擊"
-   ],
-   "summary": "改編遊戲《Temppal: Overgeared》於台港澳與韓國推出",
-   "pick": false,
-   "added": "2026-11-29",
-   "updated": "2026-11-29"
-  },
-  {
-   "id": "news_9e7fc0e96e98",
-   "mod": "news",
-   "cat": "news",
-   "title": "3D戀愛冒險《無人島狂想曲》登Steam 白天生存晚上生育的荒島三人行",
-   "url": "https://www.4gamers.com.tw/news/detail/83576/3d-rpg-castaway-rhapsody-reveal-on-steam-",
-   "source": "4Gamers",
-   "origin": "TW",
-   "image": "https://img.4gamers.com.tw/news-image/1e973875-6d38-4458-8adb-6ba56cdc349e.jpg",
-   "category": "遊戲",
-   "points": [
-    "遊戲工坊推出3D生存戀愛新作《無人島狂想曲》，已公開Steam頁面。",
-    "故事描述主角遭遇海難漂流到無名荒島，與兩名倖存女性攜手展開求生。",
-    "玩家需親手採集野生動植物並打造合適裝備，在多變氣候中建立營地。",
-    "成人內容主打動態演出，支援脫衣、身體互動、多種體位與視角切換。",
-    "本作預計2027年首季發行，官方亦預告將參展2026 G-EIGHT。"
-   ],
-   "summary": "遊戲工坊推出3D生存戀愛新作《無人島狂想曲》，已公開Steam頁面。",
-   "pick": false,
-   "added": "2026-11-29",
-   "updated": "2026-11-29"
-  },
-  {
-   "id": "news_e3a68bab0076",
-   "mod": "news",
-   "cat": "news",
-   "title": "SSD殺手再+1！Razer軟體也存在巨量寫入問題、無法動用許可權禁止",
-   "url": "https://www.4gamers.com.tw/news/detail/83575/razer-audio-software-ssd-overwirte",
-   "source": "4Gamers",
-   "origin": "TW",
-   "image": "https://img.4gamers.com.tw/news-image/bd80193f-674e-4c3f-99d3-8368e9ad4aae.jpg",
-   "category": "業界",
-   "points": [
-    "網友發現Razer環繞音效軟體的背景服務會對SSD進行頻繁巨量寫入。",
-    "實測顯示該服務每秒寫入達1MB，短短1.5小時就累積寫入3.2GB資料。",
-    "該服務無法透過系統權限禁止日誌覆寫，否則會導致音訊裝置被強制噤聲。",
-    "網友指出整個Synapse生態圈皆有此通病，目前只能改存至HDD機械硬碟。"
-   ],
-   "summary": "網友發現Razer環繞音效軟體的背景服務會對SSD進行頻繁巨量寫入。",
-   "pick": false,
-   "added": "2026-11-29",
-   "updated": "2026-11-29"
-  },
-  {
-   "id": "news_4dcca1969112",
-   "mod": "news",
-   "cat": "news",
-   "title": "hololive櫻巫女玩《GTA6》觀看時數破91萬小時 奪全球女實況主第一",
-   "url": "https://www.4gamers.com.tw/news/detail/83573/hololive-sakura-miko-gta6-female-streamer-most-watched-worldwide",
-   "source": "4Gamers",
-   "origin": "TW",
-   "image": "https://img.4gamers.com.tw/news-image/12922148-6677-4cc2-b53b-51fe2e115228.jpg",
-   "category": "遊戲",
-   "points": [
-    "櫻巫女直播《GTA6》十天累積觀看時數逾91萬小時，奪全球女實況主第一。",
-    "本次觀看排行前十名中有五位VTuber，櫻巫女時數更達第二名的1.7倍。",
-    "《GTA6》發售首日24小時內最高同時在線觀看人數突破791萬人刷新紀錄。",
-    "櫻巫女自2019年即實況該系列，藉此建立自信並成功打開海外知名度。"
-   ],
-   "summary": "櫻巫女直播《GTA6》十天累積觀看時數逾91萬小時，奪全球女實況主第一。",
-   "pick": true,
-   "added": "2026-11-29",
-   "updated": "2026-11-29"
-  },
-  {
-   "id": "news_7b03d0582700",
-   "mod": "news",
-   "cat": "news",
-   "title": "臺灣《SAMURAI SHODOWN侍魂》選手奪下SWC 2026季軍",
-   "url": "https://www.4gamers.com.tw/news/detail/83571/taiwanese-samurai-shodown-player-takes-third-place-at-swc-2026",
-   "source": "4Gamers",
-   "origin": "TW",
-   "image": "https://img.4gamers.com.tw/news-image/865d9cee-7547-4769-8d50-b754506962bc.jpg",
-   "category": "遊戲",
-   "points": [
-    "台灣選手NICEBALL於瑞典舉行的SWC 2026榮獲侍魂項目世界季軍。",
-    "他從61人參與的資格賽中突圍晉級，最終成功抱回5萬美元的豐厚獎金。",
-    "在敗部賽事對決日本選手MASATON，雖更換角色應戰仍未能逆轉戰局。"
-   ],
-   "summary": "台灣選手NICEBALL於瑞典舉行的SWC 2026榮獲侍魂項目世界季軍。",
-   "pick": true,
-   "added": "2026-11-29",
-   "updated": "2026-11-29"
-  },
-  {
-   "id": "news_3b89f197f1fa",
-   "mod": "news",
-   "cat": "news",
-   "title": "LiSA宣佈與鈴木達央離婚 男方外遇醜聞已屆五年",
-   "url": "https://www.4gamers.com.tw/news/detail/83570/lisa-announces-divorce-from-tatsuhisa-suzuki",
-   "source": "4Gamers",
-   "origin": "TW",
-   "image": "https://img.4gamers.com.tw/news-image/557937e9-ac1e-4296-a0ba-9354a44fef91.jpg",
-   "category": "動漫",
-   "points": [
-    "歌手LiSA透過官方網站宣布已與聲優鈴木達央離婚，雙方將共同扶養孩子。",
-    "兩人於2020年結婚，男方隔年爆發外遇醜聞並一度暫停所有演藝活動。",
-    "LiSA表示雙方是在相互尊重與體諒下商討出的決定，未來將繼續投入演藝。"
-   ],
-   "summary": "歌手LiSA透過官方網站宣布已與聲優鈴木達央離婚，雙方將共同扶養孩子。",
-   "pick": true,
-   "added": "2026-11-29",
-   "updated": "2026-11-29"
-  },
-  {
-   "id": "news_4184c96656f9",
-   "mod": "news",
-   "cat": "news",
-   "title": "「這件哪買？」開發者打造《GTA6》穿搭網站 收錄遊戲200間商店服飾與位置資料",
-   "url": "https://www.4gamers.com.tw/news/detail/83569/gta-6-community-outfit-database-gta-fits",
-   "source": "4Gamers",
-   "origin": "TW",
-   "image": "https://img.4gamers.com.tw/news-image/2a31b3ba-4812-47a0-86ac-42385b2e18f2.jpg",
-   "category": "遊戲",
-   "points": [
-    "因應社群求同款熱潮，開發者打造協作網站GTA Fits收錄主角穿搭指南。",
-    "該網站整合互動地圖，詳細列出遊戲中超過200間服飾、刺青與沙龍店面。",
-    "玩家點選穿搭即可查看單品名稱與位置，並支援依商店名稱或風格熱度篩選。",
-    "網站上線後吸引眾多玩家投稿，分享藉由遊戲拍照模式所搭配的各類穿搭。"
-   ],
-   "summary": "因應社群求同款熱潮，開發者打造協作網站GTA Fits收錄主角穿搭指南。",
-   "pick": false,
-   "added": "2026-11-29",
-   "updated": "2026-11-29"
-  },
-  {
-   "id": "news_8d8e01a74827",
-   "mod": "news",
-   "cat": "news",
-   "title": "曼谷寶可夢中心直擊：日本海外最大店鋪，泰服皮卡丘、泰拳皮卡丘說你好",
-   "url": "https://www.4gamers.com.tw/news/detail/83568/pokemon-center-bangkok-live-report",
-   "source": "4Gamers",
-   "origin": "TW",
-   "image": "https://img.4gamers.com.tw/news-image/71f0329f-b88a-4e7f-85b1-89ce3f1769d9.jpg",
-   "category": "動漫",
-   "points": [
-    "曼谷寶可夢中心於12月正式開幕，成為目前日本海外占地面積最大的店鋪。",
-    "入口設置謝米花田與大型螢幕，店內融入大榕樹信仰與大王銅象傳統意象。",
-    "現場販售多款泰服及泰拳造型皮卡丘限定周邊，並設有卡牌遊戲專屬對戰區。"
-   ],
-   "summary": "曼谷寶可夢中心於12月正式開幕，成為目前日本海外占地面積最大的店鋪。",
-   "pick": false,
-   "added": "2026-11-29",
-   "updated": "2026-11-29"
-  },
-  {
-   "id": "news_c2be4ccbd919",
-   "mod": "news",
-   "cat": "news",
-   "title": "《路人臉千金》短篇電視動畫化 預計1月7日開播由大橋彩香主演",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-28/shirokuro-mobgao-reijo-manga-gets-tv-light-anime-starting-on-january-7/.244281",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "漫畫家Shirokuro的作品《路人臉千金》改編為短篇電視動畫即將播出。",
-    "故事講述長相平凡的高中生轉生為女性向乙女遊戲中的反派千金角色。",
-    "官方宣布動畫主角將由人氣聲優大橋彩香擔任配音，預計1月7日開播。"
-   ],
-   "summary": "漫畫家Shirokuro的作品《路人臉千金》改編為短篇電視動畫即將播出。",
-   "pick": false,
-   "added": "2026-11-29",
-   "updated": "2026-11-29"
-  },
-  {
-   "id": "news_839801c2a8d9",
-   "mod": "news",
-   "cat": "news",
-   "title": "《寶可夢 風／波》新世代御三家玩偶 預計下週六正式開賣",
-   "url": "https://www.animenewsnetwork.com/interest/2026-11-28/pokemon-wind-wave-starter-plushes-land-next-saturday/.244260",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "Which will be your starter for the next generation?"
-   ],
-   "summary": "Which will be your starter for the next generation?",
-   "pick": false,
-   "added": "2026-11-29",
-   "updated": "2026-11-29"
-  },
-  {
-   "id": "news_d4b93da8ebb3",
-   "mod": "news",
-   "cat": "news",
-   "title": "《Free Fire：破曉》改編電視動畫公開第二支預告 確定2027年4月開播",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-28/free-fire-daybreak-tv-anime-confirms-april-2027-debut-in-2nd-trailer/.244283",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "改編自人氣大逃殺手遊的電視動畫《Free Fire：破曉》釋出第二支預告。",
-    "動畫由高橋賢執導，並由動畫公司Candy Box負責整體動畫製作。",
-    "官方宣布該作確定於2027年4月首播，帶領觀眾感受熱血射擊戰鬥。"
-   ],
-   "summary": "改編自人氣大逃殺手遊的電視動畫《Free Fire：破曉》釋出第二支預告。",
-   "pick": false,
-   "added": "2026-11-29",
-   "updated": "2026-11-29"
-  },
-  {
-   "id": "news_c6352e1942b9",
-   "mod": "news",
-   "cat": "news",
-   "title": "《我想成為影之強者！幻影共鳴》遊戲確定於5月13日跨平臺推出",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-28/the-eminence-in-shadow-phantom-echoes-game-to-launch-on-may-13/.244274",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "Game to run on PS5, Switch 2, PC"
-   ],
-   "summary": "Game to run on PS5, Switch 2, PC",
-   "pick": false,
-   "added": "2026-11-29",
-   "updated": "2026-11-29"
   }
  ]
 }
