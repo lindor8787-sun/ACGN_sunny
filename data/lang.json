@@ -1,9 +1,135 @@
 {
  "meta": {
-  "last_updated": "2026-12-08T21:14+08:00",
+  "last_updated": "2026-12-09T05:20+08:00",
   "seed": false
  },
  "items": [
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "From Functional Expert to Strategic Thinker",
+   "url": "https://hbr.org/2026/12/from-functional-expert-to-strategic-thinker",
+   "source": "Harvard Business Review",
+   "original": "Practical exercises to get you and your team out of a siloed headspace.",
+   "id": "en_d4e5995082de",
+   "translation": "透過實務練習，帶領你與團隊跳脫本位主義的封閉思維。",
+   "points": [
+    "practical exercises = 實務練習、實戰演練",
+    "get out of = 跳脫、擺脫某種狀態",
+    "siloed headspace = 本位主義的思維模式、部門壁壘心態"
+   ],
+   "category": "商用慣用語",
+   "difficulty": "高級",
+   "dictWord": "siloed",
+   "added": "2026-12-09",
+   "updated": "2026-12-09"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "How Multinationals Can Compete with a New Generation of Companies in China",
+   "url": "https://hbr.org/2026/12/how-multinationals-can-compete-with-a-new-generation-of-companies-in-china",
+   "source": "Harvard Business Review",
+   "original": "Examples from consumer goods, beauty, and restaurants show how multinationals can compete by adopting three approaches.",
+   "id": "en_3f2945c0176c",
+   "translation": "來自消費品、美妝與餐飲業的案例顯示，跨國企業如何透過採取三種策略方法來維持競爭力。",
+   "points": [
+    "consumer goods = 消費品、民生消費品",
+    "compete by = 透過……來競爭或維持優勢",
+    "adopt an approach = 採取某種策略或方法"
+   ],
+   "category": "報告撰寫",
+   "difficulty": "中級",
+   "dictWord": "multinational",
+   "added": "2026-12-09",
+   "updated": "2026-12-09"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "Inside Bairong’s Bet On A Performance-Based AI Workforce",
+   "url": "https://hbr.org/podcast/2026/12/inside-bairongs-bet-on-a-performance-based-ai-workforce",
+   "source": "Harvard Business Review",
+   "original": "A conversation with HBS professor Tsedal Neeley about what happens when AI no longer assists human employees, but does the work itself.",
+   "id": "en_11237a3181bd",
+   "translation": "與哈佛商學院教授 Tsedal Neeley 的深度對話，探討當人工智慧不再只是輔助人類員工，而是親自接手工作時會帶來的影響。",
+   "points": [
+    "a conversation with = 與……的深度訪談或交流",
+    "no longer = 不再、不再處於某狀態",
+    "assist employees = 協助員工、輔助同仁工作"
+   ],
+   "category": "人脈拓展",
+   "difficulty": "中級",
+   "dictWord": "assist",
+   "added": "2026-12-09",
+   "updated": "2026-12-09"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "TSMC Founder Morris Chang on Building a Company the World Depends On",
+   "url": "https://hbr.org/podcast/2026/12/tsmc-founder-morris-chang-on-building-a-company-the-world-depends-on",
+   "source": "Harvard Business Review",
+   "original": "A conversation with the legendary founder of the globe’s largest semiconductor maker about building a company that endures in a volatile world.",
+   "id": "en_6c3cdf7a6cf7",
+   "translation": "與全球最大半導體製造商的傳奇創辦人深度對談，探討如何在動盪莫測的局勢中建立歷久不衰的企業。",
+   "points": [
+    "semiconductor maker = 半導體製造商",
+    "endure in = 在……環境中長存、屹立不搖",
+    "volatile world = 局勢動盪不安的世界"
+   ],
+   "category": "商業詞彙",
+   "difficulty": "高級",
+   "dictWord": "volatile",
+   "added": "2026-12-09",
+   "updated": "2026-12-09"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜次第",
+   "level": "N2",
+   "category": "ビジネス",
+   "original": "担当者が戻り次第、折り返しお電話を差し上げるよう申し伝えます。",
+   "translation": "負責人一回來，我就會轉達請他立刻給您回電。",
+   "points": [
+    "【N2文法】接續在動詞連用形（ます形去掉ます）之後，表示「一旦完成某動作後，便立刻進行下一個預定的動作」，句尾常帶有說話者的意志或行動。",
+    "【商用場景】電話應對與商務書信中極為實用，專門用於向客戶或主管承諾「一旦收到回覆、確認完畢或人員就位，會以最快速度處理並主動聯繫」。",
+    "【例句對照】進捗状況が分かり次第、メールにてご報告いたします。（進度狀況一有消息，我就會立即透過電子郵件向您報告。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "次第",
+   "id": "ja_59f5731ae84b",
+   "added": "2026-12-09",
+   "updated": "2026-12-09"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜に伴い／〜に伴って",
+   "level": "N2",
+   "category": "文法",
+   "original": "新システムの導入に伴い、来月より業務フローが一部変更となります。",
+   "translation": "隨著新系統的導入，下個月起部分業務流程將會有所變更。",
+   "points": [
+    "【N2文法】接續在名詞或動詞辭書形之後，表示「隨著某重大事件的發生、推進，伴隨引發了另一個變化或連帶措施」。",
+    "【商用場景】商務公告、通知信或提案簡報中的高頻表達，特別適合用來正式說明因應組織架構改組、系統升級、營運政策調整所帶來的影響。",
+    "【例句對照】オフィスの移転に伴い、電話番号およびFAX番号が変更になります。（隨著辦公室搬遷，電話及傳真號碼將同步進行變更。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "伴う",
+   "id": "ja_6e263b8688ab",
+   "added": "2026-12-09",
+   "updated": "2026-12-09"
+  },
   {
    "mod": "lang",
    "cat": "en",
@@ -381,112 +507,6 @@
    "id": "ja_c678059297a6",
    "added": "2026-12-03",
    "updated": "2026-12-03"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "The Cost of Avoiding Difficult Conversations",
-   "url": "https://hbr.org/2026/11/what-goes-unsaid-could-undermine-your-leadership",
-   "source": "Harvard Business Review",
-   "original": "An HBR Executive Masterclass with HBS senior lecturer Christina Wing.",
-   "id": "en_c7e9dc7ade0b",
-   "translation": "由哈佛商學院資深講師克莉絲汀娜·溫恩主持的HBR高階主管大師班。",
-   "points": [
-    "Executive Masterclass = 高階主管大師班",
-    "senior lecturer = 資深講師",
-    "with = 由...主持 / 與...合作"
-   ],
-   "category": "人脈拓展",
-   "difficulty": "初級",
-   "dictWord": "Executive Masterclass",
-   "added": "2026-12-01",
-   "updated": "2026-12-01"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "An AI Supplier Wants Your Data. Here’s How to Negotiate.",
-   "url": "https://hbr.org/2026/11/an-ai-supplier-wants-your-data-heres-how-to-negotiate",
-   "source": "Harvard Business Review",
-   "original": "Lessons from an analysis of 28 companies’ agreements.",
-   "id": "en_6723c54cdb43",
-   "translation": "從28家公司的協議分析中學到的經驗教訓。",
-   "points": [
-    "Lessons from = 從...中學到的教訓",
-    "analysis of = 對...的分析",
-    "agreements = 協議／合約"
-   ],
-   "category": "談判協商",
-   "difficulty": "中級",
-   "dictWord": "agreements",
-   "added": "2026-12-01",
-   "updated": "2026-12-01"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "Most CEOs Join the Board When They Step Down. That’s a Mistake.",
-   "url": "https://hbr.org/2026/11/most-ceos-join-the-board-when-they-step-down-thats-a-mistake",
-   "source": "Harvard Business Review",
-   "original": "Tim Cook’s decision to stay on at Apple could make it harder for John Ternus to take charge.",
-   "id": "en_2bfe2452f5cf",
-   "translation": "提姆·庫克繼續留在蘋果公司的決定，可能會讓約翰·特努斯接掌大局變得更加困難。",
-   "points": [
-    "stay on = 續任／留任",
-    "make it harder for = 使得...變得更困難",
-    "take charge = 接管／接掌大局"
-   ],
-   "category": "報告撰寫",
-   "difficulty": "高級",
-   "dictWord": "take charge",
-   "added": "2026-12-01",
-   "updated": "2026-12-01"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜におきまして",
-   "level": "N2",
-   "category": "敬語",
-   "original": "本会議は、来月東京の本社におきまして開催される予定でございます。",
-   "translation": "本次會議預定於下個月在東京總公司舉辦。",
-   "points": [
-    "【N2文法】表示時間、場所、領域等，為「〜で」的升級版禮貌說法，常用於正式文書或口頭報告。",
-    "【商用場景】適用於大型活動、會議、儀式等官方通知，或是向客戶及上司報告重要場所與時間。",
-    "【例句對照】弊社におきましては、新商品の開発に全力で取り組んでおります。（本公司正全力投入於新產品的開發。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "おいて",
-   "id": "ja_dfa431aeb249",
-   "added": "2026-12-01",
-   "updated": "2026-12-01"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "お〜願います",
-   "level": "N3",
-   "category": "敬語",
-   "original": "詳細につきましては、添付の資料をご確認願います。",
-   "translation": "關於詳細內容，再請確認附件資料。",
-   "points": [
-    "【N3文法】「お＋動詞連用形＋願います」為客氣的請求表達方式，比直接命令更有禮貌。",
-    "【商用場景】適用於對平輩、客戶或一般商業往來郵件中，請求對方做某事時使用。",
-    "【例句對照】ご不明な点がございましたら、担当者までご連絡願います。（若有任何疑問，請與負責人聯繫。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "願う",
-   "id": "ja_18184223e3fd",
-   "added": "2026-12-01",
-   "updated": "2026-12-01"
   }
  ]
 }
