@@ -1,9 +1,95 @@
 {
  "meta": {
-  "last_updated": "2026-12-09T22:43+08:00",
+  "last_updated": "2026-12-10T08:01+08:00",
   "seed": false
  },
  "items": [
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "How Digital Public Infrastructure Is Reshaping Emerging Markets",
+   "url": "https://hbr.org/2026/12/how-digital-public-infrastructure-is-reshaping-emerging-markets",
+   "source": "Harvard Business Review",
+   "original": "Government-provided digital systems are creating new customers, enabling new business models, and changing the basis of competition.",
+   "id": "en_821c0b160864",
+   "translation": "政府提供的數位系統正在創造新客群、催生新型商業模式，並徹底改變競爭的基礎架構。",
+   "points": [
+    "enable business models = 促成／實現商業模式",
+    "basis of competition = 競爭基礎／競爭本質",
+    "government-provided = 政府提供的／公營的"
+   ],
+   "category": "報告撰寫",
+   "difficulty": "中級",
+   "dictWord": "enable",
+   "added": "2026-12-10",
+   "updated": "2026-12-10"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "Is Your Sales Team Built for the AI Era?",
+   "url": "https://hbr.org/2026/12/is-your-sales-team-built-for-the-ai-era",
+   "source": "Harvard Business Review",
+   "original": "Four ways leaders can rethink hiring, onboarding, coaching, and retention.",
+   "id": "en_92e47041d412",
+   "translation": "領導者重新審視招募、新人培訓引導、在職教練輔導與人才留任的四個切入點。",
+   "points": [
+    "hiring and onboarding = 招募與新人入職引導",
+    "coaching and retention = 輔導培育與人才留任",
+    "rethink = 重新反思／調整思維"
+   ],
+   "category": "報告撰寫",
+   "difficulty": "中級",
+   "dictWord": "onboarding",
+   "added": "2026-12-10",
+   "updated": "2026-12-10"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜につき",
+   "level": "N2",
+   "category": "文法",
+   "original": "本日は社内研修につき、カスタマーサポートの受付時間を15時までとさせていただきます。",
+   "translation": "本日因進行內部教育訓練，客服中心的服務時間調整至下午3點為止，敬請見諒。",
+   "points": [
+    "【N2文法】接在名詞後方，表示「因為……／由於……」的原因或理由，屬於較為生硬、鄭重的書面語與公告用語。",
+    "【商用場景】常用於公司對外公告、官方信件通知營業時間變更、系統維護或休業等正式場合。",
+    "【例句對照】システムメンテナンスにつき、今週末は社内ポータルサイトをご利用いただけません。（因系統維護，本週末將暫停提供內部入口網站之服務。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "につき",
+   "id": "ja_c0d78b5b6078",
+   "added": "2026-12-10",
+   "updated": "2026-12-10"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜申し上げます",
+   "level": "N3",
+   "category": "敬語",
+   "original": "プロジェクトの進捗につきまして、明日の定例会議にてご報告申し上げます。",
+   "translation": "關於專案的進度，我將於明天的例行會議上向各位進行報告。",
+   "points": [
+    "【N3文法】以「お／ご＋動詞連用形＋申し上げる」形式構成自謙語，藉由降低自身的行為來向對方表達敬意，比單用「します」更具正式商務禮儀。",
+    "【商用場景】用於商務書信或正式口語中向主管、客戶進行報告、說明、致歉（お詫び申し上げます）或致謝（お礼申し上げます）。",
+    "【例句對照】度重なる不手際によりご迷惑をおかけしましたことを、深くお詫び申し上げます。（因接連的疏失造成您的困擾，在此致上最深的歉意。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "申し上げる",
+   "id": "ja_c3241f1da039",
+   "added": "2026-12-10",
+   "updated": "2026-12-10"
+  },
   {
    "mod": "lang",
    "cat": "en",
