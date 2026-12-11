@@ -1,9 +1,135 @@
 {
  "meta": {
-  "last_updated": "2026-12-10T08:01+08:00",
+  "last_updated": "2026-12-12T02:03+08:00",
   "seed": false
  },
  "items": [
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "Which Risks Deserve Your Attention?",
+   "url": "https://hbr.org/2026/12/which-risks-deserve-your-attention",
+   "source": "Harvard Business Review",
+   "original": "Too often companies shift their attention to uncertainties they can’t do much about, at the expense of core risk-management concerns.",
+   "id": "en_a56bca6dc889",
+   "translation": "企業往往過度將注意力轉移到自身無能為力的不確定性上，卻犧牲了核心的風險管理要務。",
+   "points": [
+    "shift attention to = 將注意力轉移至",
+    "at the expense of = 以……為代價；犧牲……",
+    "risk-management concerns = 風險管理關注事項／考量"
+   ],
+   "category": "報告撰寫",
+   "difficulty": "高級",
+   "dictWord": "at the expense of",
+   "added": "2026-12-12",
+   "updated": "2026-12-12"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "Use “Forensic Referencing” to Hire the Right Leader",
+   "url": "https://hbr.org/2026/12/use-forensic-referencing-to-hire-the-right-leader",
+   "source": "Harvard Business Review",
+   "original": "As AI makes soft skills both more important and more difficult to judge, this technique can help you assess how executives will actually lead under pressure.",
+   "id": "en_490e1f384e91",
+   "translation": "隨著人工智慧讓軟實力變得更重要也更難以評估，這項技巧能協助你評估高階主管在壓力下將如何實際領導。",
+   "points": [
+    "soft skills = 軟實力；非技術性能力",
+    "assess how = 評估……如何",
+    "under pressure = 在壓力之下"
+   ],
+   "category": "商業詞彙",
+   "difficulty": "中級",
+   "dictWord": "assess",
+   "added": "2026-12-12",
+   "updated": "2026-12-12"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "Why Aren’t Activist Investors Targeting Nvidia?",
+   "url": "https://hbr.org/2026/12/why-arent-activist-investors-targeting-nvidia",
+   "source": "Harvard Business Review",
+   "original": "Lessons for boards on when activist investors choose to apply pressure—and when they don’t.",
+   "id": "en_beeaa9b85c46",
+   "translation": "提供董事會的借鑑：積極型投資人何時會選擇施加壓力，又在何時不會。",
+   "points": [
+    "activist investors = 積極型投資人；行動主義投資人",
+    "apply pressure = 施加壓力",
+    "lessons for = 給……的經驗借鑑／教訓"
+   ],
+   "category": "商業詞彙",
+   "difficulty": "中級",
+   "dictWord": "activist investors",
+   "added": "2026-12-12",
+   "updated": "2026-12-12"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "4 Mistakes to Avoid When Launching a Breakthrough Product",
+   "url": "https://hbr.org/2026/12/4-mistakes-to-avoid-when-launching-a-breakthrough-product",
+   "source": "Harvard Business Review",
+   "original": "First, don’t confuse early adopters with the broader market.",
+   "id": "en_37b54e76e89d",
+   "translation": "首先，切勿將早期採用者與更廣泛的整體市場混為一談。",
+   "points": [
+    "confuse A with B = 把A與B混淆／混為一談",
+    "early adopters = 早期採用者；先期採用者",
+    "broader market = 更廣大的市場；整體市場"
+   ],
+   "category": "簡報英文",
+   "difficulty": "初級",
+   "dictWord": "early adopters",
+   "added": "2026-12-12",
+   "updated": "2026-12-12"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜相まって",
+   "level": "N1",
+   "category": "ビジネス",
+   "original": "徹底したコスト削減と海外市場での需要拡大が相まって、当期の営業利益は過去最高を記録いたしました。",
+   "translation": "徹底的成本削減再加上海外市場需求的擴大，本期營業利益創下了歷史新高。",
+   "points": [
+    "【N1文法】前接名詞，以「AとBとが相まって」或「AがBと相まって」的形式，表示多個因素相互結合、加乘影響，產生了更顯著的正面或負面結果。",
+    "【商用場景】常用於財報會議、業績報告或市場分析簡報中，向主管、客戶或股東客觀且具說服力地說明達成成果或營運變化的多元驅動因素。",
+    "【例句對照】円安の追い風とインバウンド需要の回復が相まって、ホテル事業の収益が大幅に改善いたしました。（日圓貶值的順風加上訪日觀光需求回溫，飯店事業的收益大幅改善。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "相まる",
+   "id": "ja_ec9491b16e10",
+   "added": "2026-12-12",
+   "updated": "2026-12-12"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜折（に）",
+   "level": "N2",
+   "category": "ビジネス",
+   "original": "ご多忙の折、大変恐縮ではございますが、添付の契約書をご確認いただけますと幸いに存じます。",
+   "translation": "百忙之中十分冒昧，若您能撥冗確認隨信附上的合約書，將不勝感激。",
+   "points": [
+    "【N2文法】前接名詞＋「の」、動詞連體形或形容詞，意思為「……之際」或「……的時候」，相較於口語的「〜とき」，語氣更為正式且具商務書面感。",
+    "【商用場景】極常出現在商務 Email 或公文的開頭與結尾，多搭配「ご多忙の折（百忙之中）」、「寒冷の折（寒冬之際）」等體恤對方的客套話與請託事項。",
+    "【例句對照】東京へお越しの折には、ぜひ弊社オフィスにもお立ち寄りください。（您來到東京之際，請務必順道造訪弊公司辦公室。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "折",
+   "id": "ja_6d19dfc4ef4c",
+   "added": "2026-12-12",
+   "updated": "2026-12-12"
+  },
   {
    "mod": "lang",
    "cat": "en",
@@ -513,132 +639,6 @@
    "id": "ja_31f338cc9481",
    "added": "2026-12-05",
    "updated": "2026-12-05"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "Can Nvidia’s Board Govern Jensen Huang?",
-   "url": "https://hbr.org/2026/12/can-nvidias-board-govern-jensen-huang",
-   "source": "Harvard Business Review",
-   "original": "A Q&A with Harvard Business School professor Lynn S. Paine.",
-   "id": "en_b1f33e62a2ef",
-   "translation": "與哈佛商學院教授琳恩·S·佩恩的問答訪談。",
-   "points": [
-    "A Q&A with = 與...的問答訪談",
-    "Harvard Business School = 哈佛商學院",
-    "professor = 教授"
-   ],
-   "category": "人脈拓展",
-   "difficulty": "初級",
-   "dictWord": "Q&A",
-   "added": "2026-12-03",
-   "updated": "2026-12-03"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "What Warren Buffett Taught Us About Management",
-   "url": "https://hbr.org/2026/12/what-warren-buffett-taught-us-about-management",
-   "source": "Harvard Business Review",
-   "original": "Six articles from the HBR archive that explore his unique approach to leadership, investing for the long term, and writing to shareholders in plain English.",
-   "id": "en_ea766f3ef64a",
-   "translation": "來自 HBR 檔案庫的六篇文章，探討他獨特的領導風格、長期投資策略，以及用淺顯易懂的英文向股東寫信。",
-   "points": [
-    "investing for the long term = 長期投資",
-    "in plain English = 用淺顯易懂的英文",
-    "shareholders = 股東"
-   ],
-   "category": "報告撰寫",
-   "difficulty": "中級",
-   "dictWord": "shareholders",
-   "added": "2026-12-03",
-   "updated": "2026-12-03"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "Companies Are Cutting Design Budgets to Pay for AI—and It’s Costing Them",
-   "url": "https://hbr.org/2026/12/companies-are-cutting-design-budgets-to-pay-for-ai-and-its-costing-them",
-   "source": "Harvard Business Review",
-   "original": "New research confirms that design-led companies outperform their industry peers in both revenue growth and shareholder returns.",
-   "id": "en_682d426e8d69",
-   "translation": "一項新的研究證實，以設計為主導的公司在營收成長和股東報酬率方面，都表現得比同業還要好。",
-   "points": [
-    "design-led companies = 以設計為主導的公司",
-    "outperform = 勝過、表現優於",
-    "revenue growth = 營收成長"
-   ],
-   "category": "商業詞彙",
-   "difficulty": "高級",
-   "dictWord": "outperform",
-   "added": "2026-12-03",
-   "updated": "2026-12-03"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "AI Makes Individuals Faster but Teams Slower",
-   "url": "https://hbr.org/2026/12/ai-makes-individuals-faster-but-teams-slower",
-   "source": "Harvard Business Review",
-   "original": "A new survey finds that AI is creating more work than it eliminates.",
-   "id": "en_c1d3a6ad745c",
-   "translation": "一項新的調查發現，人工智慧所創造的工作量，比它所消除的工作量還要多。",
-   "points": [
-    "survey = 調查",
-    "create more work than = 創造比...更多的工作",
-    "eliminate = 消除"
-   ],
-   "category": "報告撰寫",
-   "difficulty": "中級",
-   "dictWord": "eliminate",
-   "added": "2026-12-03",
-   "updated": "2026-12-03"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜ていただく（恩惠授受表達）",
-   "level": "N3",
-   "category": "敬語",
-   "original": "お忙しい中、資料をご準備いただき、誠にありがとうございます。",
-   "translation": "百忙之中還請您準備資料，真的非常感謝。",
-   "points": [
-    "【N3文法】用於請求或接受對方為自己做某事，展現感謝與禮貌的授受表現。",
-    "【商用場景】向客戶、長官或外部合作夥伴表達感謝，或提出請求時最基礎且頻繁使用的句型。",
-    "【例句對照】先輩にご指導いただいたおかげで、無事にプロジェクトを完了できました。（多虧前輩的指導，專案才能順利完成。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "もらう",
-   "id": "ja_acc351aef9a4",
-   "added": "2026-12-03",
-   "updated": "2026-12-03"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜ざるを得ない（不得不……）",
-   "level": "N2",
-   "category": "文法",
-   "original": "システムの不具合が発生したため、予定を変更せざるを得ません。",
-   "translation": "由於系統發生故障，我們不得不變更預定計畫。",
-   "points": [
-    "【N2文法】表示雖然本人不願意，但在客觀情況或規定逼迫下，不得不採取某種行動。「する」的變化形為「せざるを得ない」。",
-    "【商用場景】在職場上用於向客戶或內部說明無法避免的延遲、變更或痛苦決定，展現非自願的無奈感。",
-    "【例句對照】予算が大幅に削減されたため、この計画は見直さざるを得ない。（由於預算大幅削減，這個計畫不得不重新審視。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "ざるを得ない",
-   "id": "ja_c678059297a6",
-   "added": "2026-12-03",
-   "updated": "2026-12-03"
   }
  ]
 }

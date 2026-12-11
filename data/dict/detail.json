@@ -718,5 +718,197 @@
   "syn": "accomplish, attain, reach",
   "ant": "fail, miss",
   "confuse": "常與 reach（到達）混淆，achieve 強調透過努力「達成」抽象的目標或成果。"
+ },
+ "at the expense of": {
+  "lang": "en",
+  "ph": "/æt ði ɪkˈspɛns ʌv/",
+  "level": "B2",
+  "forms": "慣用語；名詞形式 expense",
+  "senses": [
+   {
+    "pos": "prep. phr.",
+    "zh": "以…為代價；犧牲…",
+    "def": "so as to cause harm, loss, or sacrifice to something or someone",
+    "ex": "The company achieved aggressive quarterly growth at the expense of employee well-being.",
+    "exZh": "該公司以犧牲員工福祉為代價，達成了激進的季度成長。",
+    "scene": "檢討企業營運策略、權衡長短期目標之會議"
+   },
+   {
+    "pos": "prep. phr.",
+    "zh": "拿…開玩笑；嘲弄",
+    "def": "making someone look foolish or laughing at someone",
+    "ex": "He made an unprofessional joke at the expense of the new intern during the department meeting.",
+    "exZh": "他在部門會議上拿新來的實習生開玩笑，顯得很不專業。",
+    "scene": "職場人際溝通、職場霸凌防制或商務社交禮儀檢討"
+   }
+  ],
+  "syn": "at the cost of, to the detriment of",
+  "ant": "for the benefit of, to the advantage of",
+  "confuse": "易與「at someone's expense」（由某人買單／付費）混淆；作「以…為代價」解時，受詞通常是被犧牲的抽象事物（如品質、健康、信譽）。"
+ },
+ "assess": {
+  "lang": "en",
+  "ph": "/əˈsɛs/",
+  "level": "B2",
+  "forms": "assesses, assessing, assessed; n. assessment",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "評估；評定（性質、價值、影響）",
+    "def": "to judge or evaluate the nature, ability, or quality of someone or something",
+    "ex": "The audit committee will assess the operational risks before approving the overseas expansion plan.",
+    "exZh": "稽核委員會將在批准海外擴張計畫前評估其營運風險。",
+    "scene": "專案管理、風險評估與決策分析會議"
+   },
+   {
+    "pos": "v.",
+    "zh": "核定；估價（稅款、罰金、資產）",
+    "def": "to calculate or officially estimate the value of property or the amount of tax or fine to be paid",
+    "ex": "The local tax authority assessed the commercial building at five million dollars for tax purposes.",
+    "exZh": "地方稅捐稽徵機關將該商用大樓估價為五百萬美元以作課稅用途。",
+    "scene": "會計、稅務申報與不動產估價"
+   }
+  ],
+  "syn": "evaluate, appraise, gauge, estimate",
+  "ant": "—",
+  "confuse": "拼寫及發音易與 access（存取、取得途徑）混淆；與 evaluate 相比，assess 更常用於量化衡量、資產估價或風險審查。"
+ },
+ "activist investors": {
+  "lang": "en",
+  "ph": "/ˈæktɪvɪst ɪnˈvɛstərz/",
+  "level": "商用書面",
+  "forms": "單數形：activist investor；相關名詞：shareholder activism",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "積極型投資人；行動主義投資者",
+    "def": "shareholders who purchase significant minority stakes in a public company to influence its management and strategic direction",
+    "ex": "The activist investors demanded two board seats to push for the divestiture of underperforming units.",
+    "exZh": "積極型投資人要求獲得兩個董事會席次，以推動剝離績效不佳的部門。",
+    "scene": "董事會角力、股東常會、併購與公司治理談判"
+   }
+  ],
+  "syn": "shareholder activists",
+  "ant": "passive investors",
+  "confuse": "與「venture capitalists（創投業者）」不同，創投主要投資未上市的新創公司；積極型投資人則是買進成熟上市企業的股權，藉由行使股東權利干預公司營運策略以提振股價。"
+ },
+ "early adopters": {
+  "lang": "en",
+  "ph": "/ˈɜːrli əˈdɑːptərz/",
+  "level": "B2",
+  "forms": "單數形：early adopter；動詞片語：early adopt",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "早期採用者；先期使用者",
+    "def": "customers, businesses, or individuals who start using a new product, service, or technology before others do",
+    "ex": "We targeted tech-savvy early adopters during the beta phase to gather critical product feedback.",
+    "exZh": "我們在測試階段鎖定熟悉科技的早期採用者，以便收集關鍵的產品回饋。",
+    "scene": "新產品開發、Go-to-market（市場推廣）策略與科技行銷"
+   }
+  ],
+  "syn": "pioneers, trendsetters, early users",
+  "ant": "laggards, late adopters",
+  "confuse": "在創新擴散理論中，易與「innovators（創新者）」混淆；innovators 是極少數愛好嘗鮮或研發的極客，而 early adopters 則是重視實用價值並引領大眾市場趨勢的先鋒族群。"
+ },
+ "相まる": {
+  "lang": "ja",
+  "ph": "あいまる",
+  "level": "JLPT N1",
+  "forms": "五段活用；常用形：相まって（あいまって）",
+  "senses": [
+   {
+    "pos": "動詞",
+    "zh": "相互結合；相互影響；交織",
+    "def": "二つ以上の要素や要因が互いに重なり合って、いっそうの効果や結果を生み出す",
+    "ex": "卓越した技術力と円安の追い風が相まって、当四半期の輸出実績は過去最高を記録した。",
+    "exZh": "卓越的技術實力加上日圓貶值的順風相互帶動，本季出口業績創下了歷史新高。",
+    "scene": "業績檢討會、年度財務報告或市場環境分析報告"
+   }
+  ],
+  "syn": "重なり合う, 相乗効果をもたらす, 作用し合う",
+  "ant": "相殺する",
+  "confuse": "商務書面幾乎皆以「〜と相まって」的形式出現，用來強調「甲與乙兩個正面（或負面）因素互相結合而產生顯著加成效果」，不可用於彼此抵銷或毫不相干的單純並列。"
+ },
+ "折": {
+  "lang": "ja",
+  "ph": "おり",
+  "level": "JLPT N2",
+  "forms": "常用句型：〜の折（に）、折から、折に触れて",
+  "senses": [
+   {
+    "pos": "名詞",
+    "zh": "時機；機會；適逢之時",
+    "def": "何かをするのにちょうどよい機会や都合のよい時",
+    "ex": "来月東京へ出張する折に、ぜひ貴社オフィスへご挨拶に伺いたく存じます。",
+    "exZh": "下個月前往東京出差之際，務必希望能順道拜訪貴公司致意。",
+    "scene": "商務書信預約拜訪、洽談業務或信件往來開頭"
+   },
+   {
+    "pos": "名詞",
+    "zh": "時候；際（節氣或時令）",
+    "def": "特定の季節や時期、またはその折々の状況",
+    "ex": "寒冷の折、皆様の健康とご多幸を心よりお祈り申し上げます。",
+    "exZh": "值此嚴寒之際，衷心祝福各位身體健康、事業順遂。",
+    "scene": "商務公文、賀年卡或問候信結尾的客套應酬語"
+   }
+  ],
+  "syn": "機会, 際, 機, 時節",
+  "ant": "—",
+  "confuse": "名詞作「時機／場合」解時多寫作「折」；與「際（さい）」相比，「折」多了一層文雅、鄭重的商務書面色彩；若寫成「折り」有時可能指「折疊」或「折箱（便當盒）」，需依上下文判斷。"
+ },
+ "enable": {
+  "lang": "en",
+  "ph": "/ɪˈneɪbəl/",
+  "level": "B1",
+  "forms": "enables, enabling, enabled; adj. enabled",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "使能夠；使具備能力",
+    "def": "to give someone the means, ability, or authority to do something",
+    "ex": "Our updated API will enable third-party developers to integrate their applications effortlessly.",
+    "exZh": "我們更新後的 API 將使第三方開發者能夠毫不費力地整合其應用程式。",
+    "scene": "產品規格介紹、技術簡報與組織授權"
+   },
+   {
+    "pos": "v.",
+    "zh": "啟用；開啟（功能、系統）",
+    "def": "to activate or make an operational system or feature available for use",
+    "ex": "IT policy requires all employees to enable two-factor authentication on corporate laptops.",
+    "exZh": "資訊部門政策規定所有員工必須在公司筆電上啟用雙重身分驗證。",
+    "scene": "系統設定、資訊安全規範與軟體使用指南"
+   }
+  ],
+  "syn": "empower, facilitate, allow, activate",
+  "ant": "disable, prevent, prohibit",
+  "confuse": "與「allow / permit」相比，後兩者偏重於「主管、法規或權限上的允許／批准」；「enable」則強調「提供工具、條件或功能，使其客觀上能夠達成某事」。"
+ },
+ "onboarding": {
+  "lang": "en",
+  "ph": "/ˈɑːnbɔːrdɪŋ/",
+  "level": "B2",
+  "forms": "動詞形式：onboard；名詞衍生：client onboarding, employee onboarding",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "新人入職培訓；到職引導流程",
+    "def": "the process of integrating a new employee into an organization and familiarizing them with its culture, tools, and expectations",
+    "ex": "We have overhauled our onboarding process to reduce early turnover and accelerate time-to-productivity.",
+    "exZh": "我們全面翻修了新人入職流程，以降低初期離職率並加快員工發揮產能的速度。",
+    "scene": "人力資源管理、組織發展與員工到職說明會"
+   },
+   {
+    "pos": "n.",
+    "zh": "新客戶引導啟用；導入流程",
+    "def": "the process of guiding a new customer or client through the setup and adoption of a product or service",
+    "ex": "A seamless onboarding experience is essential to ensure user retention in SaaS business models.",
+    "exZh": "流暢的新客戶導入體驗，是確保 SaaS 商業模式維持用戶留存率的關鍵。",
+    "scene": "客戶成功管理（CSM）、產品營運與軟體服務交付"
+   }
+  ],
+  "syn": "induction, orientation, integration",
+  "ant": "offboarding",
+  "confuse": "與「orientation（單次新生訓練／說明會）」不同，onboarding 是一個長期且系統性的過程（通常歷時數週至數月）；且 onboarding 廣泛用於「內部員工入職」與「外部客戶軟體導入」兩個領域。"
  }
 }
