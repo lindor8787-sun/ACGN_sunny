@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_updated": "2026-12-12T02:03+08:00",
+  "last_updated": "2026-12-12T10:23+08:00",
   "seed": false
  },
  "items": [
@@ -127,6 +127,92 @@
    "url": "",
    "dictWord": "折",
    "id": "ja_6d19dfc4ef4c",
+   "added": "2026-12-12",
+   "updated": "2026-12-12"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "Innovation Summit 2026: IDEO’s Mike Peng on How to Lead Innovation",
+   "url": "https://hbr.org/podcast/2026/12/innovation-summit-2026-ideos-mike-peng-on-how-to-lead-innovation",
+   "source": "Harvard Business Review",
+   "original": "A conversation with the leader of a global design consultancy on how to empower experimentation and create the conditions for success.",
+   "id": "en_08f1f06d321d",
+   "translation": "與全球設計顧問公司領導人的對談，探討如何賦予團隊嘗試創新的權限，並打造邁向成功的有利條件。",
+   "points": [
+    "empower experimentation = 授權團隊大膽嘗試與創新",
+    "create the conditions for = 為…創造有利條件/奠定基礎",
+    "design consultancy = 設計顧問諮詢公司"
+   ],
+   "category": "商業詞彙",
+   "difficulty": "中級",
+   "dictWord": "empower",
+   "added": "2026-12-12",
+   "updated": "2026-12-12"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "The future of Vietnam’s coffee",
+   "url": "http://www.bbc.co.uk/programmes/p0psgn8p",
+   "source": "BBC Learning English",
+   "original": "Climate change is having an effect on all coffee growers, including those in Vietnam, and it may end up changing the type of coffee beans we make our coffee from.",
+   "id": "en_615fa4bd5f8d",
+   "translation": "氣候變遷正對所有咖啡種植者帶來衝擊，包括越南的農戶，且最終可能改變我們製作咖啡所使用的咖啡豆品種。",
+   "points": [
+    "have an effect on = 對…產生影響/帶來衝擊",
+    "end up doing = 最終演變成…/結果落得…",
+    "coffee growers = 咖啡種植業者/農戶"
+   ],
+   "category": "報告撰寫",
+   "difficulty": "中級",
+   "dictWord": "end up",
+   "added": "2026-12-12",
+   "updated": "2026-12-12"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜ていただければ幸いです",
+   "level": "N2",
+   "category": "ビジネス",
+   "original": "ご多忙のところ大変恐縮ですが、添付の企画書をご確認いただければ幸いです。",
+   "translation": "百忙之中冒昧打擾，若您能撥冗確認隨信附上的企劃書，將不勝感激。",
+   "points": [
+    "【N2文法】接續動詞「て形」，是「〜てもらえると嬉しい」的高級商務敬語表現，用於委婉向對方提出請求或表達期待。",
+    "【商用場景】撰寫商務 Email 時極為常用，向客戶或長官委託確認資料、回信或提供回饋時使用，語氣謙遜有禮且不帶強迫感。",
+    "【例句對照】日程のご都合がつかない場合は、明日までにご連絡いただければ幸いです。（若您的行程有所不便，還請於明日之前與我們聯絡。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "幸い",
+   "id": "ja_bedf4966105a",
+   "added": "2026-12-12",
+   "updated": "2026-12-12"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜の上で",
+   "level": "N2",
+   "category": "文法",
+   "original": "社内で慎重に検討いたしました上で、来週月曜日までに正式な回答を差し上げます。",
+   "translation": "在公司內部審慎研議之後，我們將於下週一之前給予正式回覆。",
+   "points": [
+    "【N2文法】接於「動詞た形」或「名詞＋の」之後，表示「在完成前述動作或既定程序的前提下，再進行後續動作」。",
+    "【商用場景】商務溝通、合約簽署或重大決策流程中，向客戶說明後續步驟時必備，強調並非草率決定，而是經過嚴謹評估或確認。",
+    "【例句對照】契約書の内容を十分にご確認の上、ご署名とご捺印をお願い申し上げます。（請您在充分確認合約內容後，再予以簽名並蓋章。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "上",
+   "id": "ja_86d5f1769028",
    "added": "2026-12-12",
    "updated": "2026-12-12"
   },
