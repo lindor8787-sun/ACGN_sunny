@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_updated": "2026-12-12T13:49+08:00",
+  "last_updated": "2026-12-12T23:36+08:00",
   "seed": false
  },
  "items": [
@@ -484,7 +484,7 @@
     "本次聯動將讓傳奇角色參與島嶼上的多人生存混戰對決"
    ],
    "summary": "《Final Fantasy VII 重製版》宣布將於明年 1 月與大逃殺遊戲合作",
-   "pick": true,
+   "pick": false,
    "added": "2026-12-12",
    "updated": "2026-12-12"
   },
@@ -544,7 +544,7 @@
     "官方在北美正式公映前搶先為加州洛杉磯的粉絲帶來專屬特映活動"
    ],
    "summary": "《魔法少女小圓》最新劇場版動畫將於 1 月 9 日在洛杉磯舉行首映",
-   "pick": true,
+   "pick": false,
    "added": "2026-12-12",
    "updated": "2026-12-12"
   },
@@ -564,7 +564,7 @@
     "該部劇場版電影確認將於 1 月 29 日在美國與加拿大地區戲院上映"
    ],
    "summary": "型月旗下改編劇場版動畫《魔法使之夜》公開全新英語配音預告片",
-   "pick": true,
+   "pick": false,
    "added": "2026-12-12",
    "updated": "2026-12-12"
   },
@@ -625,6 +625,209 @@
    ],
    "summary": "電視動畫《我與有二哥！！》公開主要宣傳影片並揭曉追加聲優名單",
    "pick": false,
+   "added": "2026-12-12",
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "news_c32a8379632d",
+   "mod": "news",
+   "cat": "news",
+   "title": "老牌歷史模擬遊戲最新作《三國志 15》確定展開製作",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316727",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "KOEI TECMO 今日正式公開了歷史模擬遊戲《三國志 15》的製作告知影片。",
+    "問世超過四十年的老牌歷史模擬遊戲系列，確定最新續作正在全力開發中。",
+    "官方目前尚未公開《三國志 15》的預計發行製作平台以及具體上市時程。",
+    "該系列在今年九月才剛推出了前作《三國志 14》的決定版相關內容。"
+   ],
+   "summary": "KOEI TECMO 今日正式公開了歷史模擬遊戲《三國志 15》的製作告知影片。",
+   "pick": true,
+   "added": "2026-12-12",
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "news_e606722e6dff",
+   "mod": "news",
+   "cat": "news",
+   "title": "CAPCOM 於 TGA 公開最多遊戲情報 《FFVII》成「跨界參戰王」",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316726",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "年度遊戲盛事 TGA 2026 於台灣時間十二月十一日順利落幕。",
+    "俠盜獵車手六於本屆典禮囊括年度最佳遊戲等八項大獎，表現相當亮眼。",
+    "典禮中接連公開的遊戲新作與最新情報，成為全球玩家高度關注的焦點。",
+    "CAPCOM 於展會公開最多情報，《FFVII》則獲評為跨界參戰王。"
+   ],
+   "summary": "年度遊戲盛事 TGA 2026 於台灣時間十二月十一日順利落幕。",
+   "pick": true,
+   "added": "2026-12-12",
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "news_c78123644c0f",
+   "mod": "news",
+   "cat": "news",
+   "title": "【電玩瘋】手機週報《星布穀地》、《忍者連結 -閃亂神樂-》與《我的英雄學院 終極亂鬥 Mobile》等遊戲",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316725",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "巴哈姆特電玩瘋本週手機週報一共為玩家介紹了十款不同特色的手機遊戲。",
+    "內容涵蓋米哈遊首款溫馨星球生活模擬類型遊戲作品《星布谷地》。",
+    "節目介紹戰術策略遊戲續作《破門而入 2：北方特遣隊》的相關情報。",
+    "同時收錄可自由規劃行進路線的策略塔防遊戲《PLOTW》等精彩作品。"
+   ],
+   "summary": "巴哈姆特電玩瘋本週手機週報一共為玩家介紹了十款不同特色的手機遊戲。",
+   "pick": false,
+   "added": "2026-12-12",
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "news_6c54d969cb32",
+   "mod": "news",
+   "cat": "news",
+   "title": "漫畫《搖滾少女！》改編電視動畫確定於 2027 年 7 月開播",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-12/girl-meets-rock-manga-gets-tv-anime-in-july-2027/.244707",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "漫畫《搖滾少女！》已正式宣布將於 2027 年 7 月推出電視動畫。",
+    "本次動畫改編原作是由 Kuwahali 與出內テツオ共同創作的漫畫作品。",
+    "動畫製作確定將由 A-1 Pictures 攜手 Psyde Kick Studio 共同打造。"
+   ],
+   "summary": "漫畫《搖滾少女！》已正式宣布將於 2027 年 7 月推出電視動畫。",
+   "pick": false,
+   "added": "2026-12-12",
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "news_4310e5f9c127",
+   "mod": "news",
+   "cat": "news",
+   "title": "《藥師少女的獨語》第三季第 59 集：壬氏與獅子孰更危險？",
+   "url": "https://www.animenewsnetwork.com/review/the-apothecary-diaries-season-3/episode-59/.244724",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "本文為電視動畫《藥師少女的獨語》第三季第五十九集的相關內容討論。",
+    "該集內容拋出了核心提問，探討究竟是角色壬氏還是獅子更具有危險性。",
+    "該劇集圍繞著壬氏與獅子之間的威脅程度對比展開了劇情的討論與反思。"
+   ],
+   "summary": "本文為電視動畫《藥師少女的獨語》第三季第五十九集的相關內容討論。",
+   "pick": false,
+   "added": "2026-12-12",
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "news_f00e588e9436",
+   "mod": "news",
+   "cat": "news",
+   "title": "《蠢蛋之夜》動畫系列評測：沉浸於絕望世界的淒美殘酷",
+   "url": "https://www.animenewsnetwork.com/review/fool-night/anime-series/.244709",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "評測指出《蠢蛋之夜》構建出近年動畫作品中最具真實感與完整度的世界觀。",
+    "評論認為身處該作如屠宰場般悲慘痛苦的世界中，能體驗到愉悅的驚悚快感。",
+    "本文深入探討了該部動畫作品所展現的殘酷悲涼氛圍與獨特的觀看體驗。"
+   ],
+   "summary": "評測指出《蠢蛋之夜》構建出近年動畫作品中最具真實感與完整度的世界觀。",
+   "pick": false,
+   "added": "2026-12-12",
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "news_0bc1b3ce2033",
+   "mod": "news",
+   "cat": "news",
+   "title": "《貓與龍》動畫第二季釋出第二支宣傳影片，公開追加聲優陣容並定檔 1 月 9 日開播",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-12/the-cat-and-the-dragon-season-2-2nd-video-unveils-more-cast-january-9-tv-debut/.244718",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "動畫《貓與龍》第二季釋出了第二支宣傳影片，並宣布將於 1 月 9 日電視首播。",
+    "官方公開追加聲優名單，花井美春與岩田杏治確定加入該作配音陣容。",
+    "資深聲優鯨（Kujira）、愛河里花子以及成田劍也確定參與本作演出。"
+   ],
+   "summary": "動畫《貓與龍》第二季釋出了第二支宣傳影片，並宣布將於 1 月 9 日電視首播。",
+   "pick": false,
+   "added": "2026-12-12",
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "news_b0d2704d5c6a",
+   "mod": "news",
+   "cat": "news",
+   "title": "《蠟筆小新》2027 年電影預告公開片名與魔法世界設定，預計夏季上映",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-12/2027-crayon-shin-chan-film-teaser-reveals-title-magical-world-setting-summer-debut/.244717",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "《蠟筆小新》2027 年電影版前導預告釋出，揭曉了作品名稱與魔法世界設定。",
+    "該作定檔於 2027 年夏季正式上映，為系列第三十四部 2D 動畫長片。",
+    "本部全新的動畫電影確定由佐佐木忍（Shinobu Sasaki）擔任監督執導。"
+   ],
+   "summary": "《蠟筆小新》2027 年電影版前導預告釋出，揭曉了作品名稱與魔法世界設定。",
+   "pick": false,
+   "added": "2026-12-12",
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "news_ad186cbde4c0",
+   "mod": "news",
+   "cat": "news",
+   "title": "電視動畫《非自願的幽靈冒險者》第二季預計於 2027 年 4 月開播",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-12/the-unwanted-undead-adventurer-tv-anime-2nd-season-debuts-in-april-2027/.244706",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "人氣電視動畫《非自願的幽靈冒險者》第二季確定將於 2027 年 4 月開播。",
+    "官方隨著播出時程的公佈，同步釋出了動畫第二季的最新主視覺圖。",
+    "本次宣傳活動中亦公開了回顧影片，帶領觀眾重溫先前的精采冒險歷程。"
+   ],
+   "summary": "人氣電視動畫《非自願的幽靈冒險者》第二季確定將於 2027 年 4 月開播。",
+   "pick": false,
+   "added": "2026-12-12",
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "news_edae7af5871a",
+   "mod": "news",
+   "cat": "news",
+   "title": "《YAIBA 鐵刃》第二季釋出主宣傳影片，公開片尾曲演唱陣容定檔 1 月 9 日開播",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-12/yaiba-samurai-legend-season-2-anime-reveals-main-promo-video-ending-theme-artists/.244716",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "動畫《YAIBA 鐵刃》第二季公開主宣傳影片，並定於 1 月 9 日正式開播。",
+    "本作片尾曲由 HoneyWorks 與知名 VTuber 兔田佩克拉攜手合作演唱。",
+    "官方透過本次發表揭露了全新宣傳影像，同時確認了動畫主題曲的合作陣容。"
+   ],
+   "summary": "動畫《YAIBA 鐵刃》第二季公開主宣傳影片，並定於 1 月 9 日正式開播。",
+   "pick": true,
    "added": "2026-12-12",
    "updated": "2026-12-12"
   },
