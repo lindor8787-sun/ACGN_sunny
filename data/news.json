@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_updated": "2026-12-13T12:21+08:00",
+  "last_updated": "2026-12-13T22:26+08:00",
   "seed": false
  },
  "items": [
@@ -21,7 +21,7 @@
     "宣傳影片中一舉揭曉本作登場的人類角色等相關內容。"
    ],
    "summary": "萬代南夢宮娛樂在情報節目中公開了最新劇情宣傳影片。",
-   "pick": true,
+   "pick": false,
    "added": "2026-12-13",
    "updated": "2026-12-13"
   },
@@ -61,7 +61,7 @@
     "新的重譯版本將直接取代原先最初規劃推出的印刷版本。"
    ],
    "summary": "Titan Manga 將於明年秋季推出《五星物語》重譯版本。",
-   "pick": true,
+   "pick": false,
    "added": "2026-12-13",
    "updated": "2026-12-13"
   },
@@ -81,6 +81,167 @@
     "本文針對該漫畫作品第1至8話的章節內容進行評價。"
    ],
    "summary": "評析對象為漫畫《在充滿殭屍的世界裡只有我不會被襲擊》。",
+   "pick": false,
+   "added": "2026-12-13",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "news_4915611d8ac8",
+   "mod": "news",
+   "cat": "news",
+   "title": "數碼寶貝新作？東映新動畫企劃12/15公開 《學園偶像大師》南野あき角色設計",
+   "url": "https://www.4gamers.com.tw/news/detail/83953/toei-new-animation-project-will-release-in-december-2026",
+   "source": "4Gamers",
+   "origin": "TW",
+   "image": "https://img.4gamers.com.tw/news-image/bc0e43b0-4400-45d7-af23-8a49afec35a3.jpg",
+   "category": "動漫",
+   "points": [
+    "東映動畫公開全新動畫企劃預告，預計12月15日公開進一步消息。",
+    "預告台詞提及紋章與月讀學園，不少粉絲猜測可能是數碼寶貝新作。",
+    "《學園偶像大師》角色原案南野あき轉發預告，邀粉絲期待解禁。"
+   ],
+   "summary": "東映動畫公開全新動畫企劃預告，預計12月15日公開進一步消息。",
+   "pick": true,
+   "added": "2026-12-13",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "news_9b79f76c9fa6",
+   "mod": "news",
+   "cat": "news",
+   "title": "華碩ROG 27吋2K OLED電競螢幕大特價 免萬元帶回家、再送螢幕掛燈",
+   "url": "https://www.4gamers.com.tw/news/detail/83952/rog-2k-oled-monitor-discount",
+   "source": "4Gamers",
+   "origin": "TW",
+   "image": "https://img.4gamers.com.tw/news-image/beb7892f-9485-4bbd-9210-1233c76a92bd.jpg",
+   "category": "業界",
+   "points": [
+    "華碩ROG電競螢幕限時特價不到萬元，PChome再加贈螢幕掛燈。",
+    "螢幕採用27吋QD-OLED面板，具備240Hz更新率與防烙印保固。",
+    "具備多角度調整支撐架，但接口改為DP1.4且無USB連接埠。"
+   ],
+   "summary": "華碩ROG電競螢幕限時特價不到萬元，PChome再加贈螢幕掛燈。",
+   "pick": false,
+   "added": "2026-12-13",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "news_2b9b8a531f10",
+   "mod": "news",
+   "cat": "news",
+   "title": "小太陽不敵大爆G，日本玩家挑戰《魔物獵人荒野 飛昇》公測用爆桶7分半炸死炎王龍",
+   "url": "https://www.4gamers.com.tw/news/detail/83951/mh-wilds-ascendance-obt-teostra-bomb-only-run",
+   "source": "4Gamers",
+   "origin": "TW",
+   "image": "https://img.4gamers.com.tw/news-image/50e44f20-d22f-4a1a-97dd-3c1c875bc959.jpg",
+   "category": "遊戲",
+   "points": [
+    "日本玩家挑戰公測全程不拔刀，僅用大爆彈桶G七分多鐘討伐炎王龍。",
+    "玩家利用簡易營地補給與投射器引爆，傷害流程比太刀單刷還要更快。",
+    "《飛昇》公測新增增威動作與炎王龍，吸引超過4萬玩家同時在線。",
+    "參與公測創角可獲柔毛秧雞外觀，完成指定狩獵任務還有紀念包獎勵。"
+   ],
+   "summary": "日本玩家挑戰公測全程不拔刀，僅用大爆彈桶G七分多鐘討伐炎王龍。",
+   "pick": true,
+   "added": "2026-12-13",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "news_26177ff6b9ff",
+   "mod": "news",
+   "cat": "news",
+   "title": "安裡アサト小說《八重吹氣管》改編漫畫 預計12月25日展開連載",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-13/asato-asato-yaebuki-kikan-novels-get-manga-adaptation/.244739",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "漫畫",
+   "points": [
+    "安里アサト的小說作品《八重吹氣管》確定將推出改編漫畫。",
+    "該部改編漫畫確定由漫畫家岩津モナガ負責繪製。",
+    "改編漫畫預計將於12月25日正式展開連載推出。"
+   ],
+   "summary": "安里アサト的小說作品《八重吹氣管》確定將推出改編漫畫。",
+   "pick": false,
+   "added": "2026-12-13",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "news_3c1234bf4299",
+   "mod": "news",
+   "cat": "news",
+   "title": "漫畫《大小姐和看門犬》結束休刊 預計明年1月13日重啟連載",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-13/a-girl-and-her-guard-dog-manga-resumes-on-january-13/.244736",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "漫畫",
+   "points": [
+    "漫畫作品《大小姐和看門犬》確定將於明年1月13日恢復連載。",
+    "該漫畫先前自2023年12月起便進入休刊狀態。",
+    "官方正式宣布作品休刊結束，即將重新刊登最新進度內容。"
+   ],
+   "summary": "漫畫作品《大小姐和看門犬》確定將於明年1月13日恢復連載。",
+   "pick": false,
+   "added": "2026-12-13",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "news_502b3c0541c6",
+   "mod": "news",
+   "cat": "news",
+   "title": "動畫《一色同學想知道戀愛》公開片尾曲演唱者 預定明年1月7日開播",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-13/isshiki-san-wants-to-know-about-love-anime-reveals-ending-theme-artist-january-7-debut/.244730",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "電視動畫《一色同學想知道戀愛》宣布將於明年1月7日正式開播。",
+    "動畫片尾主題曲確定將由歌手亞咲花負責演唱。",
+    "官方同步公開了本作的開播日期與主題曲演唱陣容情報。"
+   ],
+   "summary": "電視動畫《一色同學想知道戀愛》宣布將於明年1月7日正式開播。",
+   "pick": false,
+   "added": "2026-12-13",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "news_2d01d3ed829c",
+   "mod": "news",
+   "cat": "news",
+   "title": "電視動畫《茉莉花官吏傳》第二支主預告公開 1月5日開播並追加聲優名單",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-13/matsurika-kanriden-tv-anime-reveals-more-cast-january-5-debut-in-2nd-main-promo-video/.244738",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "電視動畫《茉莉花官吏傳》公開第二支主宣傳影片與全新視覺圖。",
+    "官方釋出追加聲優陣容與片尾曲演唱者，預計明年1月5日開播。",
+    "本作將於1月上旬正式播放，全新PV已公開更多精彩內容。"
+   ],
+   "summary": "電視動畫《茉莉花官吏傳》公開第二支主宣傳影片與全新視覺圖。",
+   "pick": false,
+   "added": "2026-12-13",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "news_3fbbc666c9fc",
+   "mod": "news",
+   "cat": "news",
+   "title": "日本環球影城預計2027年推出《名偵探柯南》主題活動 挑戰三大園區謎題",
+   "url": "https://www.animenewsnetwork.com/interest/2026-12-12/experience-the-world-of-detective-conan-at-universal-studios-japan-in-2027/.244719",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "日本環球影城宣布將於2027年推出《名偵探柯南》體驗活動。",
+    "遊客將能在主題樂園內親自感受名偵探柯南的世界觀魅力。",
+    "活動中將提供三組發生在園區內的謎題供遊客挑戰破解。"
+   ],
+   "summary": "日本環球影城宣布將於2027年推出《名偵探柯南》體驗活動。",
    "pick": true,
    "added": "2026-12-13",
    "updated": "2026-12-13"
