@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_updated": "2026-12-14T11:44+08:00",
+  "last_updated": "2026-12-14T23:43+08:00",
   "seed": false
  },
  "items": [
@@ -41,7 +41,7 @@
     "動畫官方預計將於 12 月 19 日正式公開首部特報影片。"
    ],
    "summary": "臼井彰一創作的漫畫《伏魔師祓清》宣布將改編為電視動畫。",
-   "pick": true,
+   "pick": false,
    "added": "2026-12-14",
    "updated": "2026-12-14"
   },
@@ -83,7 +83,7 @@
     "為紀念發卡與原作百刷，丸井百貨將於東京及大阪舉辦快閃店販售周邊。"
    ],
    "summary": "日本推出《涼宮春日》聯名信用卡，刷卡消費金額 0.1% 將回饋地方基金。",
-   "pick": true,
+   "pick": false,
    "added": "2026-12-14",
    "updated": "2026-12-14"
   },
@@ -123,7 +123,7 @@
     "萬代南夢宮等多家發行商已搶先祭出特惠，不少大作在冬特前已達歷史新低價。"
    ],
    "summary": "Steam 冬季特賣將於台灣時間 12 月 18 日凌晨 2 點正式展開為期 18 天。",
-   "pick": true,
+   "pick": false,
    "added": "2026-12-14",
    "updated": "2026-12-14"
   },
@@ -224,6 +224,330 @@
     "主角雖擁有頂尖伏魔能力，私底下卻非常害怕與惡魔戰鬥且極度怕生。"
    ],
    "summary": "漫畫家臼井彰一的作品《伏魔師祓清》正式宣布將改編為電視動畫。",
+   "pick": false,
+   "added": "2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "news_301f8557935f",
+   "mod": "news",
+   "cat": "news",
+   "title": "《生化奇兵》重製版公開致粉絲訊息影片 將實現所有 20 年前未能達成的要素",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316795",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "2K 於 12 月 12 日公開了暢談恐怖第一人稱射擊遊戲《生化奇兵》（BioShock）系列未來的影片「給生化奇兵粉絲的一則訊息（A message to BioShock fans.）」。 影片中登場的包括最新作的《生化奇兵：向死而生》"
+   ],
+   "summary": "2K 於 12 月 12 日公開了暢談恐怖第一人稱射擊遊戲《生化奇兵》（BioShock）系列未來的影片「給生化奇兵粉絲的一則訊息（A message to BioShock fans.）」。 影片中登場的包括最新作的《生化奇兵：向死而生》（BioShock Meme....",
+   "pick": true,
+   "added": "2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "news_ef9969b6b879",
+   "mod": "news",
+   "cat": "news",
+   "title": "奇幻料理新作《魔法食堂》2027 年 3 月上市 結合卡牌與奇幻餐廳經營、挑戰「秘其銀 3 星」",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316794",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "獨立遊戲開發團隊 Wonderbelly Games 週末宣布，旗下以奇幻美食烹飪為主題的 Roguelike 卡牌遊戲《魔法食堂》（Arcane Eats）將於明年 3 月 4 日在 Steam 平台上市。 研發團隊表示，《魔法食堂》是將"
+   ],
+   "summary": "獨立遊戲開發團隊 Wonderbelly Games 週末宣布，旗下以奇幻美食烹飪為主題的 Roguelike 卡牌遊戲《魔法食堂》（Arcane Eats）將於明年 3 月 4 日在 Steam 平台上市。 研發團隊表示，《魔法食堂》是將 Roguelike ....",
+   "pick": true,
+   "added": "2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "news_ee680b7d6177",
+   "mod": "news",
+   "cat": "news",
+   "title": "《金剛戰士：傳奇之戰》《金剛戰士：網絡之戰》開發工作室 nWay 宣布關閉",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316793",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "曾製作推出手機遊戲《金剛戰士：傳奇之戰》與對戰格鬥遊戲《金剛戰士：網絡之戰》的美國遊戲開發工作室 nWay，其執行長 Steve Kuroki 在領英（Linkedin）的貼文中，透露了工作室即將關閉的消息。 https://www.lin"
+   ],
+   "summary": "曾製作推出手機遊戲《金剛戰士：傳奇之戰》與對戰格鬥遊戲《金剛戰士：網絡之戰》的美國遊戲開發工作室 nWay，其執行長 Steve Kuroki 在領英（Linkedin）的貼文中，透露了工作室即將關閉的消息。 https://www.linkedin.com/posts/steve-....",
+   "pick": true,
+   "added": "2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "news_0c866c5f1b3d",
+   "mod": "news",
+   "cat": "news",
+   "title": "獨立動作 RPG《繁榮之書》參展韓國 Beaver Rocks 2026 攤位設會場限定計時挑戰",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316792",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "獨立遊戲開發者 SingKeys 宣布，旗下自製 2D 動作 RPG《繁榮之書》將參加韓國 Beaver Rocks 2026，玩家將可搶先體驗遊戲，並進行會場限定計時模式挑戰。 2D 動作 RPG《繁榮之書》舞台是一個充滿超現實氣氛的像素"
+   ],
+   "summary": "獨立遊戲開發者 SingKeys 宣布，旗下自製 2D 動作 RPG《繁榮之書》將參加韓國 Beaver Rocks 2026，玩家將可搶先體驗遊戲，並進行會場限定計時模式挑戰。 2D 動作 RPG《繁榮之書》舞台是一個充滿超現實氣氛的像素藝術世界，古老魔法滲入受香港啟發的現代街道與高樓之....",
+   "pick": false,
+   "added": "2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "news_a50c04d8c29c",
+   "mod": "news",
+   "cat": "news",
+   "title": "在數織 Roguelike 中征服九層地獄 《數織煉獄：666 個願望》免費試玩版今日上線",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316791",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "在數織 Roguelike 中征服九層地獄！獨立遊戲開發團隊 PURESO_STUDIO 宣布，旗下 Roguelike 解謎遊戲《數織煉獄：666 個願望（暫譯，原名：Picferno: 666 Wishes）》正式版將於 2027 年 "
+   ],
+   "summary": "在數織 Roguelike 中征服九層地獄！獨立遊戲開發團隊 PURESO_STUDIO 宣布，旗下 Roguelike 解謎遊戲《數織煉獄：666 個願望（暫譯，原名：Picferno: 666 Wishes）》正式版將於 2027 年 3 月 8 日在 Steam 平台發售。 《數織煉....",
+   "pick": false,
+   "added": "2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "news_e3f52778659d",
+   "mod": "news",
+   "cat": "news",
+   "title": "《逃離塔科夫》凌晨宣布維修原定 6 小時突改成「無限期延長」 原因未明引發玩家關注",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316790",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "Battlestate Games 今（14）日凌晨宣布，旗下 PC 撤離射擊遊戲《逃離塔科夫》將技術維修伺服器、預計維修時間需要 6 小時後，但之後又宣布伺服器維護時間將無限期延長，已經引發不少玩家討論與關心。 Battlestate G"
+   ],
+   "summary": "Battlestate Games 今（14）日凌晨宣布，旗下 PC 撤離射擊遊戲《逃離塔科夫》將技術維修伺服器、預計維修時間需要 6 小時後，但之後又宣布伺服器維護時間將無限期延長，已經引發不少玩家討論與關心。 Battlestate Games 今天凌晨 1....",
+   "pick": false,
+   "added": "2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "news_dc4fa1a077c4",
+   "mod": "news",
+   "cat": "news",
+   "title": "《伊莫》S2 賽季「鳴海拾音」登場 新傳說伊莫「鳴海螺」亮相",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316789",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "由 Pawprint Studio 開發的多人線上捉寵開放世界 RPG《伊莫》S2 賽季「鳴海拾音・上」登場，本次改版開放「潮音群島」四大全新區域及主線劇情、新增 69 隻伊莫與多種虹彩型態，而全新傳說伊莫「鳴海螺」也正式亮相。 【以下內容"
+   ],
+   "summary": "由 Pawprint Studio 開發的多人線上捉寵開放世界 RPG《伊莫》S2 賽季「鳴海拾音・上」登場，本次改版開放「潮音群島」四大全新區域及主線劇情、新增 69 隻伊莫與多種虹彩型態，而全新傳說伊莫「鳴海螺」也正式亮相。 【以下內容為廠商提供資料原文】 ....",
+   "pick": false,
+   "added": "2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "news_3e9adf6ee5bf",
+   "mod": "news",
+   "cat": "news",
+   "title": "《男性止步！美女公寓的秘密》《哦莫！美女們的閃婚修羅場》12 月 15 日起陸續發售",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316788",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "互動式劇情遊戲開發商 STORYTACO 宣布，旗下戀愛懸疑《男性止步！美女公寓的秘密》以及以海灘為舞台的《哦莫！美女們的閃婚修羅場》兩款真人互動影像（FMV）新遊戲將分別於 12 月 15 日、12 月 17 日上市。 真人互動影像戀愛驚"
+   ],
+   "summary": "互動式劇情遊戲開發商 STORYTACO 宣布，旗下戀愛懸疑《男性止步！美女公寓的秘密》以及以海灘為舞台的《哦莫！美女們的閃婚修羅場》兩款真人互動影像（FMV）新遊戲將分別於 12 月 15 日、12 月 17 日上市。 真人互動影像戀愛驚悚遊戲《男性止步！美女....",
+   "pick": false,
+   "added": "2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "news_458ef2eeeebf",
+   "mod": "news",
+   "cat": "news",
+   "title": "1-4 人合作盜寶遊戲《借光竊盜團》免費試玩版加入新關卡「冰冷爐膛」",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316787",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "由一人獨立遊戲開發工作室 Otter Outlaw 開發的 1-4 人合作 2D 橫向捲軸盜寶遊戲《借光竊盜團（暫譯，原名： Wicknick）》免費試玩版加入第四關「冰冷爐膛」。 《借光竊盜團》是一款 1-4 人合作盜寶遊戲，玩家將藉著一"
+   ],
+   "summary": "由一人獨立遊戲開發工作室 Otter Outlaw 開發的 1-4 人合作 2D 橫向捲軸盜寶遊戲《借光竊盜團（暫譯，原名： Wicknick）》免費試玩版加入第四關「冰冷爐膛」。 《借光竊盜團》是一款 1-4 人合作盜寶遊戲，玩家將藉著一盞提燈的光潛....",
+   "pick": false,
+   "added": "2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "news_d0ca1abb8cb0",
+   "mod": "news",
+   "cat": "news",
+   "title": "Japanese Animation TV Ranking, November 30-December 6",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-14/japanese-animation-tv-ranking-november-30-december-6/.244740",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "業界",
+   "points": [
+    "Demon Slayer: Kimetsu no Yaiba's rebroadcast earns 3.0% rating"
+   ],
+   "summary": "Demon Slayer: Kimetsu no Yaiba's rebroadcast earns 3.0% rating",
+   "pick": false,
+   "added": "2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "news_e2590011e113",
+   "mod": "news",
+   "cat": "news",
+   "title": "SPY×FAMILY Tops Oricon's Comic Ranking for November",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-14/spy-family-tops-oricon-comic-ranking-for-november/.244741",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "業界",
+   "points": [
+    "Kingdom volume 81 ranks at #2, Daemons of the Shadow Realm volume 14 ranks at #3"
+   ],
+   "summary": "Kingdom volume 81 ranks at #2, Daemons of the Shadow Realm volume 14 ranks at #3",
+   "pick": false,
+   "added": "2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "news_e0b8b8366943",
+   "mod": "news",
+   "cat": "news",
+   "title": "Sword Art Online Creator Reki Kawahara on Adapting Devils' Crest Into an Anime",
+   "url": "https://www.animenewsnetwork.com/interview/2026-12-14/sword-art-online-creator-reki-kawahara-on-adapting-devils-crest-into-an-anime/.243740",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "\"[Some authors] deeply treasure their original work and don't want to change anything due to outside influences. However"
+   ],
+   "summary": "\"[Some authors] deeply treasure their original work and don't want to change anything due to outside influences. However, I don't really care about that.\"",
+   "pick": false,
+   "added": "2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "news_e22a8099d143",
+   "mod": "news",
+   "cat": "news",
+   "title": "Witch on the Holy Night: Part 3 Novel Tops Oricon's Light Novel Ranking for November",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-14/witch-on-the-holy-night-part-3-novel-tops-oricon-light-novel-ranking-for-november/.244742",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "小說",
+   "points": [
+    "Sword Art Online: Progressive volume 10 ranks at #2, The Angel Next Door Spoils Me Rotten: Mahiru Shiina Side spinoff no"
+   ],
+   "summary": "Sword Art Online: Progressive volume 10 ranks at #2, The Angel Next Door Spoils Me Rotten: Mahiru Shiina Side spinoff novel ranks at #3",
+   "pick": false,
+   "added": "2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "news_58672e7319dd",
+   "mod": "news",
+   "cat": "news",
+   "title": "Korean TV Series Kidnap Game Gets Webtoon Adaptation",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-14/korean-tv-series-kidnap-game-gets-webtoon-adaptation/.244767",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "漫畫",
+   "points": [
+    "Thriller series centers on series of kidnappings occurring simultaneously across 7 Asian cities"
+   ],
+   "summary": "Thriller series centers on series of kidnappings occurring simultaneously across 7 Asian cities",
+   "pick": false,
+   "added": "2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "news_c8e2addb3333",
+   "mod": "news",
+   "cat": "news",
+   "title": "Magical Buffs Anime Casts Ryōta Takeuchi, Niina Nakabayashi",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-14/magical-buffs-anime-casts-ryota-takeuchi-niina-nakabayashi/.244772",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "Takeuchi voices Hans, Nakabayashi voices Bettina in January 4 anime"
+   ],
+   "summary": "Takeuchi voices Hans, Nakabayashi voices Bettina in January 4 anime",
+   "pick": false,
+   "added": "2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "news_9f793ce98204",
+   "mod": "news",
+   "cat": "news",
+   "title": "Oblivion Battery Manga Goes on Hiatus, to Return on March 4",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-14/oblivion-battery-manga-goes-on-hiatus-to-return-on-march-4/.244761",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "漫畫",
+   "points": [
+    "Baseball manga launched in 2018; English simulpub started in June 2025"
+   ],
+   "summary": "Baseball manga launched in 2018; English simulpub started in June 2025",
+   "pick": false,
+   "added": "2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "news_f52d1ad378f3",
+   "mod": "news",
+   "cat": "news",
+   "title": "BREAKERS Performs Detective Conan Anime's New Opening Song",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-14/breakers-performs-detective-conan-anime-new-opening-song/.244759",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "New opening \"Luv never die\" debuts on January 9"
+   ],
+   "summary": "New opening \"Luv never die\" debuts on January 9",
+   "pick": false,
+   "added": "2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "news_edf701ff6fa5",
+   "mod": "news",
+   "cat": "news",
+   "title": "Next 3 Starter Pokémon Meet All 28 Previous Starter Pokémon at Airport",
+   "url": "https://www.animenewsnetwork.com/interest/2026-12-13/next-3-starter-pokemon-meet-all-28-previous-starter-pokemon-at-airport/.244744",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "業界",
+   "points": [
+    "Pokémon Winds/Waves starter trio make 1st appearance at Noto Airport"
+   ],
+   "summary": "Pokémon Winds/Waves starter trio make 1st appearance at Noto Airport",
    "pick": false,
    "added": "2026-12-14",
    "updated": "2026-12-14"
