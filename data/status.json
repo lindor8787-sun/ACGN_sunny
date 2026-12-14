@@ -267,6 +267,15 @@
  },
  "runs": [
   {
+   "at": "2026-12-14T12:21+08:00",
+   "modules": [
+    "weekly"
+   ],
+   "notes": [
+    "weekly 完成（1）"
+   ]
+  },
+  {
    "at": "2026-12-14T11:44+08:00",
    "modules": [
     "acgn",
@@ -469,24 +478,15 @@
     "acgn 完成（20）",
     "news 完成（18）"
    ]
-  },
-  {
-   "at": "2026-12-05T01:56+08:00",
-   "modules": [
-    "lang:pm"
-   ],
-   "notes": [
-    "lang:pm 完成（6）"
-   ]
   }
  ],
- "updated": "2026-12-14T11:44+08:00",
+ "updated": "2026-12-14T12:21+08:00",
  "model": {
   "model": "gemini-3.8-flash",
   "fallback": "gemini-3.5-flash-lite",
-  "calls": 4,
+  "calls": 1,
   "by_model": {
-   "gemini-3.8-flash": 4
+   "gemini-3.8-flash": 1
   },
   "unavailable": [],
   "has_key": true
