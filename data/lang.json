@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_updated": "2026-12-15T01:18+08:00",
+  "last_updated": "2026-12-15T14:36+08:00",
   "seed": false
  },
  "items": [
@@ -107,6 +107,72 @@
    "url": "",
    "dictWord": "いただく",
    "id": "ja_9457a3bfebb0",
+   "added": "2026-12-15",
+   "updated": "2026-12-15"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "When AI Is (and Isn’t) the Right Tool for Understanding Employee Feedback",
+   "url": "https://hbr.org/2026/12/when-ai-is-and-isnt-the-right-tool-for-understanding-employee-feedback",
+   "source": "Harvard Business Review",
+   "original": "Asking AI to summarize employee concerns sets HR leaders up to misinterpret important data.",
+   "id": "en_739315aa1d4c",
+   "translation": "要求人工智慧統整員工關切的議題，會使人資主管面臨誤讀重要數據的風險。",
+   "points": [
+    "set someone up to = 使某人容易陷入（特定處境）",
+    "employee concerns = 員工關切的議題／員工心聲",
+    "misinterpret data = 誤判數據／曲解資料"
+   ],
+   "category": "報告撰寫",
+   "difficulty": "中級",
+   "dictWord": "misinterpret",
+   "added": "2026-12-15",
+   "updated": "2026-12-15"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜を踏まえ（て）",
+   "level": "N2",
+   "category": "ビジネス",
+   "original": "先日のミーティングでのご指摘を踏まえ、企画書の内容を一部修正いたしました。",
+   "translation": "根據日前會議中的指教，我們已修正了企劃書的部分內容。",
+   "points": [
+    "【N2文法】接在名詞後，表示「以……為依據、基礎或參考」來進行後續動作，多帶有經過深思熟慮後採納該要素的語感。",
+    "【商用場景】向上司或客戶回報進度時極為常用，用來強調自己充分考量了先前的建議、客戶意見或市場調查數據後所做的改善。",
+    "【例句對照】アンケート結果を踏まえまして、新商品のプロモーション戦略を見直す予定です。（我們預計將根據問卷調查的結果，重新檢討新產品的行銷推廣策略。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "踏まえる",
+   "id": "ja_31f338cc9481",
+   "added": "2026-12-15",
+   "updated": "2026-12-15"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "お／ご〜願えますでしょうか",
+   "level": "N3",
+   "category": "敬語",
+   "original": "お忙しいところ大変恐縮ですが、添付の書類をご確認願えますでしょうか。",
+   "translation": "百忙之中非常不好意思，能否請您確認隨信附上的文件呢？",
+   "points": [
+    "【N3文法】句型為「お＋和語動詞ます形」或「ご＋漢語名詞」搭配「願えますでしょうか」，是商業日文中委婉請求對方的經典句型，比「てください」更加客氣且尊重對方的排程。",
+    "【商用場景】撰寫商務電子郵件時請求對方審閱、回覆或提供協助的必備金句，能營造出替對方著想、不強加壓力的專業專業形象。",
+    "【例句對照】恐れ入りますが、明日の正午までにご返信願えますでしょうか。（非常不好意思，能否請您在明天中午前給予回覆呢？）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "願う",
+   "id": "ja_66aaaf8385a4",
    "added": "2026-12-15",
    "updated": "2026-12-15"
   },
