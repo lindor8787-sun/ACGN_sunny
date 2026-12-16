@@ -910,5 +910,173 @@
   "syn": "induction, orientation, integration",
   "ant": "offboarding",
   "confuse": "與「orientation（單次新生訓練／說明會）」不同，onboarding 是一個長期且系統性的過程（通常歷時數週至數月）；且 onboarding 廣泛用於「內部員工入職」與「外部客戶軟體導入」兩個領域。"
+ },
+ "find out": {
+  "lang": "en",
+  "ph": "/faɪnd aʊt/",
+  "level": "B1",
+  "forms": "finds out, finding out, found out, found out",
+  "senses": [
+   {
+    "pos": "phr v",
+    "zh": "查明、找出（資訊、事實等）",
+    "def": "To discover a fact or piece of information.",
+    "ex": "We need to find out why the server crashed before the client meeting.",
+    "exZh": "我們需要在客戶會議前查明伺服器當機的原因。",
+    "scene": "職場問題排查與資訊蒐集"
+   },
+   {
+    "pos": "phr v",
+    "zh": "發現（某人做錯事或說謊）",
+    "def": "To discover that someone has done something wrong.",
+    "ex": "If the manager finds out about the budget discrepancy, we will be in trouble.",
+    "exZh": "如果經理發現預算有落差，我們就麻煩了。",
+    "scene": "職場稽核與風險管理"
+   }
+  ],
+  "syn": "discover, ascertain, uncover",
+  "ant": "—",
+  "confuse": "與 find 的區別：find 通常指偶然找到實體物品，find out 多指透過調查或詢問得知訊息。"
+ },
+ "switch between": {
+  "lang": "en",
+  "ph": "/swɪtʃ bɪˈtwiːn/",
+  "level": "B2",
+  "forms": "switches between, switching between, switched between",
+  "senses": [
+   {
+    "pos": "phr v",
+    "zh": "在……之間切換、交替使用",
+    "def": "To alternate between two or more different things, tasks, or states.",
+    "ex": "As a project manager, I have to switch between multiple tasks throughout the day.",
+    "exZh": "身為專案經理，我整天必須在多項任務之間切換。",
+    "scene": "多工處理與軟體操作"
+   }
+  ],
+  "syn": "alternate between, toggle between",
+  "ant": "stick to",
+  "confuse": "—"
+ },
+ "make sense of": {
+  "lang": "en",
+  "ph": "/meɪk sɛns ɒv/",
+  "level": "B2",
+  "forms": "makes sense of, making sense of, made sense of",
+  "senses": [
+   {
+    "pos": "phr v",
+    "zh": "理解、弄懂（複雜或混亂的事物）",
+    "def": "To understand something that is complicated or difficult.",
+    "ex": "It took me hours to make sense of the financial report.",
+    "exZh": "我花了好幾個小時才看懂這份財務報告。",
+    "scene": "數據分析與文件解讀"
+   }
+  ],
+  "syn": "comprehend, figure out, decipher",
+  "ant": "misunderstand",
+  "confuse": "與 make sense（有道理）不同，make sense of 後面必須接受詞。"
+ },
+ "companions": {
+  "lang": "en",
+  "ph": "/kəmˈpæniənz/",
+  "level": "B2",
+  "forms": "companion (sing.), companions (pl.)",
+  "senses": [
+   {
+    "pos": "n",
+    "zh": "同伴、伴侶",
+    "def": "A person or animal with whom one spends a lot of time or goes somewhere.",
+    "ex": "Books are often considered our best intellectual companions during long business trips.",
+    "exZh": "書籍通常被認為是漫長出差途中最好的心智良伴。",
+    "scene": "商務差旅或日常對話"
+   }
+  ],
+  "syn": "partner, associate, companion",
+  "ant": "stranger, loner",
+  "confuse": "—"
+ },
+ "免れる": {
+  "lang": "ja",
+  "ph": "まぬかれる",
+  "level": "JLPT N1",
+  "forms": "免れます、免れて、免れた",
+  "senses": [
+   {
+    "pos": "v",
+    "zh": "免除、逃過、避開（災難或處罰）",
+    "def": "良くない状態や危険、責任などからのがれる。",
+    "ex": "徹底したリスク管理のおかげで、今回のペナルティを免れることができた。",
+    "exZh": "多虧了徹底的風險管理，才能免受這次的處罰。",
+    "scene": "危機管理與合規討論"
+   }
+  ],
+  "syn": "のがれる, 回避する",
+  "ant": "受ける, 被る",
+  "confuse": "與「避ける（さける）」相比，「免れる」偏向結果上幸免於難或逃脫負擔。"
+ },
+ "executive": {
+  "lang": "en",
+  "ph": "/ɪɡˈzɛkjʊtɪv/",
+  "level": "B2",
+  "forms": "executive (sing.), executives (pl.)",
+  "senses": [
+   {
+    "pos": "n",
+    "zh": "行政主管、高階經理人",
+    "def": "A person having senior managerial responsibility in a business organization.",
+    "ex": "The chief executive officer will present the annual strategy to the board.",
+    "exZh": "執行長將向董事會報告年度策略。",
+    "scene": "企業高層會議與決策"
+   },
+   {
+    "pos": "adj",
+    "zh": "高階主管的、行政的",
+    "def": "Relating to or having the power to put plans or laws into effect.",
+    "ex": "We have reserved an executive suite for the visiting keynote speaker.",
+    "exZh": "我們為來訪的主題演講者預訂了一間行政套房。",
+    "scene": "商務接待與設施安排"
+   }
+  ],
+  "syn": "director, manager, administrator",
+  "ant": "subordinate, employee",
+  "confuse": "—"
+ },
+ "misinterpret": {
+  "lang": "en",
+  "ph": "/ˌmɪsɪnˈtɜːprɪt/",
+  "level": "C1",
+  "forms": "misinterprets, misinterpreting, misinterpreted",
+  "senses": [
+   {
+    "pos": "v",
+    "zh": "誤解、曲解（話語、數據或意圖）",
+    "def": "To understand something wrongly; to form a wrong understanding of something.",
+    "ex": "We must clarify our project requirements so that contractors do not misinterpret them.",
+    "exZh": "我們必須釐清專案需求，以免承包商誤解。",
+    "scene": "合約溝通與跨部門協調"
+   }
+  ],
+  "syn": "misunderstand, misconstrue, misread",
+  "ant": "interpret, understand, comprehend",
+  "confuse": "—"
+ },
+ "erode": {
+  "lang": "en",
+  "ph": "/ɪˈrəʊd/",
+  "level": "C1",
+  "forms": "erodes, eroding, eroded",
+  "senses": [
+   {
+    "pos": "v",
+    "zh": "逐步侵蝕、削弱（價值、信心或優勢）",
+    "def": "To gradually destroy or be gradually destroyed; to wear away.",
+    "ex": "High inflation rates can gradually erode consumer purchasing power.",
+    "exZh": "高通膨率會逐漸侵蝕消費者的購買力。",
+    "scene": "經濟分析與市場策略"
+   }
+  ],
+  "syn": "wear away, undermine, diminish",
+  "ant": "build up, strengthen, reinforce",
+  "confuse": "—"
  }
 }
