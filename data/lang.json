@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_updated": "2026-12-17T16:26+08:00",
+  "last_updated": "2026-12-17T23:57+08:00",
   "seed": false
  },
  "items": [
@@ -107,6 +107,132 @@
    "url": "",
    "dictWord": "ある",
    "id": "ja_53645c67adc4",
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "Nvidia’s Governance Crisis Is a Warning for Boards",
+   "url": "https://hbr.org/2026/12/nvidias-governance-crisis-is-a-warning-for-boards",
+   "source": "Harvard Business Review",
+   "original": "Are you sure that your board would have done anything differently?",
+   "id": "en_d3637fb9fcf1",
+   "translation": "您確定貴公司的董事會當初會做出任何不同的決策嗎？",
+   "points": [
+    "board of directors = 董事會（商務中常簡稱為 board）",
+    "would have done = 與過去事實相反的假設語氣（當初可能會做...）",
+    "do something differently = 採取不同的應對方式或策略"
+   ],
+   "category": "談判協商",
+   "difficulty": "中級",
+   "dictWord": "board",
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "AI Is Rewriting the Economics of Fraud",
+   "url": "https://hbr.org/2026/12/ai-is-rewriting-the-economics-of-fraud",
+   "source": "Harvard Business Review",
+   "original": "What leaders need to know about how fraud is changing and how they can protect their organizations.",
+   "id": "en_3aebf1d23ef2",
+   "translation": "領導者必須了解詐欺手法正如何演變，以及該如何保護自身組織的安全。",
+   "points": [
+    "need to know = 必須掌握或了解的關鍵資訊",
+    "protect one's organization = 防護／保護自身企業或機構",
+    "corporate fraud = 企業詐欺或商業舞弊"
+   ],
+   "category": "報告撰寫",
+   "difficulty": "中級",
+   "dictWord": "fraud",
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "Innovation Summit 2026: Lumen Technologies’ Kate Johnson on Reinventing Infrastructure for the AI Era",
+   "url": "https://hbr.org/podcast/2026/12/innovation-summit-2026-lumen-technologies-kate-johnson-on-reinventing-infrastructure-for-the-ai-era",
+   "source": "Harvard Business Review",
+   "original": "A conversation with the global communications services CEO about accelerating transformation by putting people first.",
+   "id": "en_047d6d4b95c1",
+   "translation": "與全球通訊服務執行長深度對話，探討如何透過以人為本加速推動數位轉型。",
+   "points": [
+    "accelerate transformation = 加速（企業或數位）轉型進程",
+    "put people first = 以人為本／將員工與客戶放在首位",
+    "global communications services = 全球通訊服務"
+   ],
+   "category": "報告撰寫",
+   "difficulty": "高級",
+   "dictWord": "transformation",
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "How to enjoy winter",
+   "url": "http://www.bbc.co.uk/programmes/p0ptq39n",
+   "source": "BBC Learning English",
+   "original": "Many people in the UK find the winter months hard, as they don't get as much sunlight as they do in the summer, but there are things we can do to cheer ourselves up.",
+   "id": "en_8c351f42c131",
+   "translation": "英國有許多人覺得冬天的日子特別難熬，因為日照不像夏天那樣充足，但我們還是有些方法可以讓自己打起精神。",
+   "points": [
+    "cheer someone up = 讓某人打起精神、使心情好轉（社交破冰常用）",
+    "find something hard = 覺得某事很難熬或不易應付",
+    "winter months = 冬季期間（寒暄談論季節時適用）"
+   ],
+   "category": "人脈拓展",
+   "difficulty": "初級",
+   "dictWord": "cheer up",
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜次第（しだい）",
+   "level": "N2",
+   "category": "ビジネス",
+   "original": "詳細な日程が決まり次第、改めてメールにてご連絡差し上げます。",
+   "translation": "詳細日程一旦確定，將會立即以電子郵件再次向您聯絡。",
+   "points": [
+    "【N2文法】接續為「動詞連用形（ます形去ます）＋次第」，表示「前項事情一實現或告一段落，立刻進行後續動作」，後方多接表達意志、請求或行動的句型。",
+    "【商用場景】極為經典的商業書信與會話金句，常用於向客戶或主管承諾後續追蹤回覆，展現迅速且積極負責的商務態度。",
+    "【例句對照】資料の確認が取れ次第、速やかにご返信いたします。（資料一旦確認完畢，我會盡速給您回覆。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "次第",
+   "id": "ja_57a1583061c4",
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜に伴い／〜に伴って",
+   "level": "N2",
+   "category": "文法",
+   "original": "オフィスの移転に伴い、来月より電話番号およびFAX番号が変更となります。",
+   "translation": "隨著辦公室搬遷，下個月起電話及傳真號碼將會有所變更。",
+   "points": [
+    "【N2文法】接續為「名詞＋に伴い」或「動詞辭書形＋のに伴い」，表示「伴隨著前項重大事件或變化，後項也隨之產生相對應的變動或措施」。",
+    "【商用場景】常見於對外的「正式通知信件」、「官方公告」或內部「重大營運決策宣告」，語氣客觀而正式，極具專業公信力。",
+    "【例句對照】新システムへの移行に伴って、来週末に一時的なサーバーメンテナンスを実施いたします。（伴隨新系統的移轉，下週末將進行暫時性的伺服器維護。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "伴う",
+   "id": "ja_6e263b8688ab",
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
