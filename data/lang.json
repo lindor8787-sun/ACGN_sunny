@@ -1,9 +1,115 @@
 {
  "meta": {
-  "last_updated": "2026-12-16T21:40+08:00",
+  "last_updated": "2026-12-17T16:26+08:00",
   "seed": false
  },
  "items": [
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "Research: Feedback Can Backfire When It’s Too Specific",
+   "url": "https://hbr.org/2026/12/research-feedback-can-backfire-when-its-too-specific",
+   "source": "Harvard Business Review",
+   "original": "A study of 1,718 white-collar workers found that being too detailed about employees’ weaknesses can hinder their development.",
+   "id": "en_35ea0c8845f9",
+   "translation": "一項針對 1,718 名白領員工的研究發現，過於詳細指責員工的缺點反而會阻礙他們的發展。",
+   "points": [
+    "white-collar workers = 白領上班族／內勤工作者",
+    "hinder one's development = 阻礙某人的發展",
+    "be detailed about = 對……描述得非常詳盡"
+   ],
+   "category": "商業詞彙",
+   "difficulty": "中級",
+   "dictWord": "hinder",
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "Companies Can’t Just Adopt AI. They Need to Rethink How They’re Organized.",
+   "url": "https://hbr.org/2026/12/companies-cant-just-adopt-ai-they-need-to-rethink-how-theyre-organized",
+   "source": "Harvard Business Review",
+   "original": "Apple, Haier, and Bayer offer three different models.",
+   "id": "en_6aae180595db",
+   "translation": "蘋果、海爾與拜耳提供了三種截然不同的運作模式。",
+   "points": [
+    "offer a model = 提供典範／展現經營模式",
+    "different models = 不同的架構／多元的模式",
+    "role model = 模範／榜樣"
+   ],
+   "category": "簡報英文",
+   "difficulty": "初級",
+   "dictWord": "model",
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "The Comments on Your Social Media Ads Are Costing You Money",
+   "url": "https://hbr.org/2026/12/the-comments-on-your-social-media-ads-are-costing-you-money",
+   "source": "Harvard Business Review",
+   "original": "Treat comment moderation as part of paid media performance.",
+   "id": "en_9ad482091e4a",
+   "translation": "請將社群留言管理視為付費媒體成效的一環。",
+   "points": [
+    "treat A as B = 將 A 視為 B",
+    "comment moderation = 留言管理／評論審核",
+    "paid media performance = 付費廣告效益／付費媒體表現"
+   ],
+   "category": "商業詞彙",
+   "difficulty": "中級",
+   "dictWord": "moderation",
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜かねます",
+   "level": "N2",
+   "category": "ビジネス",
+   "original": "誠に恐れ入りますが、弊社の規定上、個別の契約条件の変更には応じかねます。",
+   "translation": "非常抱歉，礙於敝司的規定，我們難以配合個別合約條件的變更。",
+   "points": [
+    "【N2文法】接在動詞連用形（去ます形）之後，表示「在立場上或心理上難以做到」。商務上用來委婉拒絕對方的要求，避免直接使用「できません」而顯得生硬失禮。",
+    "【商用場景】常用於商務書信、合約談判或客服應對中，當必須婉拒對方的殺價、交期縮短或特例申請時，是日本職場必備的柔性拒絕表達。",
+    "【例句對照】個人情報保護の観点から、現時点では詳細な情報をお答えいたしかねます。（基於個人資料保護的考量，現階段我們難以提供詳細資訊。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "かねる",
+   "id": "ja_58987d3fe3db",
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜あっての",
+   "level": "N1",
+   "category": "文法",
+   "original": "弊社が創立50周年を迎えられましたのも、ひとえにお客様のご愛顧あってのことでございます。",
+   "translation": "敝公司能夠迎來創立50週年，完全是仰賴各位客戶長久以來的愛護與支持。",
+   "points": [
+    "【N1文法】接續為「名詞＋あっての＋名詞」，表示「正因為有了A的存在，B才得以成立」，強調前項是後項不可或缺的根本前提或決定性關鍵。",
+    "【商用場景】極常出現在公司週年慶、各類慶祝典禮的致詞，以及年節賀詞或致謝信函中，用以向客戶、合作夥伴或全體員工表達謙遜與由衷的感激。",
+    "【例句對照】どのような事業戦略も、現場の従業員の健康と安全あってのものです。（無論何種事業戰略，都是以現場員工的健康與安全為根本前提。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "ある",
+   "id": "ja_53645c67adc4",
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
   {
    "mod": "lang",
    "cat": "en",
@@ -599,178 +705,6 @@
    "id": "ja_c3241f1da039",
    "added": "2026-12-10",
    "updated": "2026-12-10"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "From Functional Expert to Strategic Thinker",
-   "url": "https://hbr.org/2026/12/from-functional-expert-to-strategic-thinker",
-   "source": "Harvard Business Review",
-   "original": "Practical exercises to get you and your team out of a siloed headspace.",
-   "id": "en_d4e5995082de",
-   "translation": "透過實務練習，帶領你與團隊跳脫本位主義的封閉思維。",
-   "points": [
-    "practical exercises = 實務練習、實戰演練",
-    "get out of = 跳脫、擺脫某種狀態",
-    "siloed headspace = 本位主義的思維模式、部門壁壘心態"
-   ],
-   "category": "商用慣用語",
-   "difficulty": "高級",
-   "dictWord": "siloed",
-   "added": "2026-12-09",
-   "updated": "2026-12-09"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "How Multinationals Can Compete with a New Generation of Companies in China",
-   "url": "https://hbr.org/2026/12/how-multinationals-can-compete-with-a-new-generation-of-companies-in-china",
-   "source": "Harvard Business Review",
-   "original": "Examples from consumer goods, beauty, and restaurants show how multinationals can compete by adopting three approaches.",
-   "id": "en_3f2945c0176c",
-   "translation": "來自消費品、美妝與餐飲業的案例顯示，跨國企業如何透過採取三種策略方法來維持競爭力。",
-   "points": [
-    "consumer goods = 消費品、民生消費品",
-    "compete by = 透過……來競爭或維持優勢",
-    "adopt an approach = 採取某種策略或方法"
-   ],
-   "category": "報告撰寫",
-   "difficulty": "中級",
-   "dictWord": "multinational",
-   "added": "2026-12-09",
-   "updated": "2026-12-09"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "Inside Bairong’s Bet On A Performance-Based AI Workforce",
-   "url": "https://hbr.org/podcast/2026/12/inside-bairongs-bet-on-a-performance-based-ai-workforce",
-   "source": "Harvard Business Review",
-   "original": "A conversation with HBS professor Tsedal Neeley about what happens when AI no longer assists human employees, but does the work itself.",
-   "id": "en_11237a3181bd",
-   "translation": "與哈佛商學院教授 Tsedal Neeley 的深度對話，探討當人工智慧不再只是輔助人類員工，而是親自接手工作時會帶來的影響。",
-   "points": [
-    "a conversation with = 與……的深度訪談或交流",
-    "no longer = 不再、不再處於某狀態",
-    "assist employees = 協助員工、輔助同仁工作"
-   ],
-   "category": "人脈拓展",
-   "difficulty": "中級",
-   "dictWord": "assist",
-   "added": "2026-12-09",
-   "updated": "2026-12-09"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "TSMC Founder Morris Chang on Building a Company the World Depends On",
-   "url": "https://hbr.org/podcast/2026/12/tsmc-founder-morris-chang-on-building-a-company-the-world-depends-on",
-   "source": "Harvard Business Review",
-   "original": "A conversation with the legendary founder of the globe’s largest semiconductor maker about building a company that endures in a volatile world.",
-   "id": "en_6c3cdf7a6cf7",
-   "translation": "與全球最大半導體製造商的傳奇創辦人深度對談，探討如何在動盪莫測的局勢中建立歷久不衰的企業。",
-   "points": [
-    "semiconductor maker = 半導體製造商",
-    "endure in = 在……環境中長存、屹立不搖",
-    "volatile world = 局勢動盪不安的世界"
-   ],
-   "category": "商業詞彙",
-   "difficulty": "高級",
-   "dictWord": "volatile",
-   "added": "2026-12-09",
-   "updated": "2026-12-09"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜次第",
-   "level": "N2",
-   "category": "ビジネス",
-   "original": "担当者が戻り次第、折り返しお電話を差し上げるよう申し伝えます。",
-   "translation": "負責人一回來，我就會轉達請他立刻給您回電。",
-   "points": [
-    "【N2文法】接續在動詞連用形（ます形去掉ます）之後，表示「一旦完成某動作後，便立刻進行下一個預定的動作」，句尾常帶有說話者的意志或行動。",
-    "【商用場景】電話應對與商務書信中極為實用，專門用於向客戶或主管承諾「一旦收到回覆、確認完畢或人員就位，會以最快速度處理並主動聯繫」。",
-    "【例句對照】進捗状況が分かり次第、メールにてご報告いたします。（進度狀況一有消息，我就會立即透過電子郵件向您報告。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "次第",
-   "id": "ja_59f5731ae84b",
-   "added": "2026-12-09",
-   "updated": "2026-12-09"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜に伴い／〜に伴って",
-   "level": "N2",
-   "category": "文法",
-   "original": "新システムの導入に伴い、来月より業務フローが一部変更となります。",
-   "translation": "隨著新系統的導入，下個月起部分業務流程將會有所變更。",
-   "points": [
-    "【N2文法】接續在名詞或動詞辭書形之後，表示「隨著某重大事件的發生、推進，伴隨引發了另一個變化或連帶措施」。",
-    "【商用場景】商務公告、通知信或提案簡報中的高頻表達，特別適合用來正式說明因應組織架構改組、系統升級、營運政策調整所帶來的影響。",
-    "【例句對照】オフィスの移転に伴い、電話番号およびFAX番号が変更になります。（隨著辦公室搬遷，電話及傳真號碼將同步進行變更。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "伴う",
-   "id": "ja_6e263b8688ab",
-   "added": "2026-12-09",
-   "updated": "2026-12-09"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜にあたり／〜にあたって",
-   "level": "N2",
-   "category": "文法",
-   "original": "新システムの導入にあたり、各部署のご担当者様には操作説明会へのご参加をお願い申し上げます。",
-   "translation": "在導入新系統之際，還請各部門負責同仁撥冗參加操作說明會。",
-   "points": [
-    "【N2文法】接在動詞辭書形或名詞之後，表示「在面臨重大事件、轉折點或進行重要行動之際」，語氣正式且具積極慎重感。",
-    "【商用場景】極常出現在專案啟動、業務合作、簽約儀式或新政策發布的正式書信與致詞中，比一般的「〜の時に」更顯莊重。",
-    "【例句對照】本契約の締結にあたり、双方の合意事項を改めて書面にてご確認願います。（在締結本合約之際，煩請再次以書面確認雙方的協議事項。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "あたる",
-   "id": "ja_b03c52f96ee3",
-   "added": "2026-12-09",
-   "updated": "2026-12-09"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜を余儀なくされる",
-   "level": "N1",
-   "category": "文法",
-   "original": "原材料費の高騰を受け、弊社といたしましても製品価格の改定を余儀なくされました。",
-   "translation": "受到原物料費用大幅上漲的影響，本公司也不得不重新調整產品價格。",
-   "points": [
-    "【N1文法】接在名詞之後，表示「受到外部無可奈何的客觀情勢所迫，即便違背本意也不得不做出某種決定或陷入某種困境」。",
-    "【商用場景】常用於對外正式公告產品調漲、專案延期、業務縮減或活動取消等不利消息，向客戶或股東表達「此決定實屬情勢所逼、絕非本意」的立場。",
-    "【例句對照】システム障害の発生により、新サービスのリリース延期を余儀なくされる見通しです。（由於系統故障的發生，預估新服務的上線將不得不延期。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "余儀ない",
-   "id": "ja_9d33bb14a01b",
-   "added": "2026-12-09",
-   "updated": "2026-12-09"
   }
  ]
 }

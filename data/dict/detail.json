@@ -1078,5 +1078,253 @@
   "syn": "wear away, undermine, diminish",
   "ant": "build up, strengthen, reinforce",
   "confuse": "—"
+ },
+ "hinder": {
+  "lang": "en",
+  "ph": "/ˈhɪndər/",
+  "level": "B2",
+  "forms": "hinders, hindering, hindered; noun: hindrance",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "阻礙、妨礙",
+    "def": "to make it difficult for somebody to do something or for something to happen",
+    "ex": "A lack of interdepartmental communication could hinder the project's progress.",
+    "exZh": "跨部門溝通不足可能會阻礙專案的進度。",
+    "scene": "專案進度檢討與風險評估"
+   }
+  ],
+  "syn": "impede, obstruct, hamper",
+  "ant": "facilitate, assist, promote",
+  "confuse": "與 prevent 區別：hinder 指製造阻礙讓事情進展變慢或困難，但該事情仍可能持續進行；prevent 則是徹底防堵、阻止其發生。"
+ },
+ "model": {
+  "lang": "en",
+  "ph": "/ˈmɑːdl/",
+  "level": "B1",
+  "forms": "models, modelling/modeling, modelled/modeled",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "商業模式、模型",
+    "def": "a particular design, system, or type of something that can be used as an example",
+    "ex": "The startup adopted a subscription-based business model to generate steady recurring revenue.",
+    "exZh": "該新創公司採用訂閱制商業模式，以創造穩定的經常性營收。",
+    "scene": "商業策略與營運規劃"
+   },
+   {
+    "pos": "n.",
+    "zh": "典範、模範",
+    "def": "a person or thing that is considered an excellent example worthy of imitation",
+    "ex": "Her structured workflow serves as a model for new hires in our department.",
+    "exZh": "她結構清晰的工作流程是我們部門新進員工的典範。",
+    "scene": "人才培訓與工作指導"
+   },
+   {
+    "pos": "v.",
+    "zh": "模擬、建立模型",
+    "def": "to create a representation of a system, process, or concept to understand or predict its behavior",
+    "ex": "The data analytics team modeled customer churn rates using historical transaction data.",
+    "exZh": "數據分析團隊利用歷史交易數據建立了客戶流失率的模型。",
+    "scene": "數據分析與預測決策"
+   }
+  ],
+  "syn": "framework, prototype, pattern, simulate",
+  "ant": "—",
+  "confuse": "名詞除「模型」外亦常指「模特兒」；作形容詞時指「模範的」（如 a model employee）；動詞則常與統計分析連用（model data）。"
+ },
+ "moderation": {
+  "lang": "en",
+  "ph": "/ˌmɑːdəˈreɪʃn/",
+  "level": "C1",
+  "forms": "moderate, moderator",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "適度、節制",
+    "def": "the quality of doing something within reasonable limits without going to extremes",
+    "ex": "Moderation is essential when aggressive cost-cutting measures are implemented across teams.",
+    "exZh": "在跨部門推行激進的削減成本措施時，拿捏適度是至關重要的。",
+    "scene": "管理決策與組織治理"
+   },
+   {
+    "pos": "n.",
+    "zh": "審核、管制作業",
+    "def": "the action of monitoring and reviewing content to ensure compliance with standards or rules",
+    "ex": "The platform enhanced its content moderation process to filter out inappropriate commercial spam.",
+    "exZh": "該平台加強了內容審核流程，以過濾不當的商業垃圾訊息。",
+    "scene": "平台營運與社群規範管理"
+   }
+  ],
+  "syn": "restraint, temperance, regulation",
+  "ant": "excess, extremity",
+  "confuse": "常用片語 in moderation（適度地）；容易與 mediation（調解、仲裁，源自 mediate）混淆。"
+ },
+ "ある": {
+  "lang": "ja",
+  "ph": "ある",
+  "level": "N5",
+  "forms": "ない、あった、あり（連用形／名詞形）",
+  "senses": [
+   {
+    "pos": "動詞",
+    "zh": "存在、有（無生物）",
+    "def": "物や抽象的な概念が存在する。",
+    "ex": "会議室にプロジェクターの予備がありますので、ご自由にお使いください。",
+    "exZh": "會議室有備用的投影機，請自由使用。",
+    "scene": "辦公室設備調度與日常溝通"
+   },
+   {
+    "pos": "動詞",
+    "zh": "舉辦、舉行（會議、活動）",
+    "def": "行事や催し物などが開催される。",
+    "ex": "来週の月曜日に、第3四半期の業績報告会があります。",
+    "exZh": "下週一將舉行第三季業績報告會。",
+    "scene": "公司行事曆排程與會議通知"
+   },
+   {
+    "pos": "動詞",
+    "zh": "發生、出現（狀況、問題）",
+    "def": "事件や出来事が生じる。",
+    "ex": "基幹システムに一時的な不具合があり、現在復旧対応を行っております。",
+    "exZh": "核心系統出現暫時性故障，目前正在進行修復作業。",
+    "scene": "系統故障與緊急狀態通報"
+   },
+   {
+    "pos": "連體詞",
+    "zh": "某、某個",
+    "def": "特定しない、あるいは名前を明かさない一つの。",
+    "ex": "ある大手クライアントから、新規開発案件の引き合いをいただきました。",
+    "exZh": "我們收到了一家大型客戶關於新開發案的詢價。",
+    "scene": "業務商務談判與報告"
+   }
+  ],
+  "syn": "存在する、開催される、生じる",
+  "ant": "ない",
+  "confuse": "表示存在時，花草樹木或無生命的物品使用「ある」，人或具備自主行動能力的動物則必須使用「いる」。作為連體詞時固定接在名詞前（例：ある日、ある企業）。"
+ },
+ "かたがた": {
+  "lang": "ja",
+  "ph": "かたがた",
+  "level": "N1",
+  "forms": "（名詞／動詞連用形＋かたがた）",
+  "senses": [
+   {
+    "pos": "接尾辭／助詞",
+    "zh": "順便、藉機兼作…",
+    "def": "一つの行為を通して、もう一つの別の目的も同時に果たすことを表す。",
+    "ex": "新製品発表会のご案内かたがた、御社へご挨拶にお伺いしたく存じます。",
+    "exZh": "想藉由寄送新產品發表會邀請函的機會，順道至貴公司拜訪致意。",
+    "scene": "商務書信與客戶拜訪預約"
+   },
+   {
+    "pos": "名詞（代名詞）",
+    "zh": "各位、大家（敬稱）",
+    "def": "多数の人を敬っていう語。皆様方。",
+    "ex": "本日ご臨席いただきました取引先のかたがたに、心より厚く御礼申し上げます。",
+    "exZh": "向今日蒞臨的各位合作夥伴，致上衷心的感謝。",
+    "scene": "商業典禮或大型活動致詞"
+   }
+  ],
+  "syn": "がてら、ついでに、皆様",
+  "ant": "—",
+  "confuse": "表示「兼作、順便」時，「〜かたがた」屬於高度正式的商務敬語表現；而同義的「〜がてら」則偏向個人日常休閒（如散步順便買東西），不宜在正式商業書信中對客戶使用。"
+ },
+ "いただく": {
+  "lang": "ja",
+  "ph": "いただく",
+  "level": "N4",
+  "forms": "いただきます、いただいた；漢字表記：頂く／戴く",
+  "senses": [
+   {
+    "pos": "動詞",
+    "zh": "收下、獲得、領受（「もらう」的謙讓語）",
+    "def": "「もらう」の謙譲語。相手から物や情報などを受け取る。",
+    "ex": "先ほど、ご送付いただいた契約書のドラフトを受領いたしました。",
+    "exZh": "剛才已收到您寄送的合約草案。",
+    "scene": "商務電郵回覆與文件簽收"
+   },
+   {
+    "pos": "動詞",
+    "zh": "吃、喝（「食べる・飲む」的謙讓語）",
+    "def": "「食べる」「飲む」の謙譲語。",
+    "ex": "頂戴したお菓子は、部署内のスタッフ一同で美味しくいただきました。",
+    "exZh": "您餽贈的伴手禮點心，部門全體同仁都十分開心地享用了。",
+    "scene": "收受客戶商務餽贈後的致謝"
+   },
+   {
+    "pos": "補助動詞",
+    "zh": "請（對方）為自己做…、承蒙（「〜てもらう」的謙讓語）",
+    "def": "「〜してもらう」の謙譲語。相手に頼んで自分のために何かをしてもらう。",
+    "ex": "お忙しいところ恐れ入りますが、添付資料をご確認いただけますでしょうか。",
+    "exZh": "百忙之中冒昧打擾，能否請您確認一下附加檔案？",
+    "scene": "商務請求與跨部門協作"
+   }
+  ],
+  "syn": "頂戴する、賜る、拝受する",
+  "ant": "差し上げる、与える",
+  "confuse": "「いただく」為謙讓語，主語是我方受惠；切勿與尊敬語「くださる」（對方施惠給我方）混淆。例如形容「主管給的意見」，應為「部長がくださった助言」而非「部長がいただいた助言」。"
+ },
+ "願う": {
+  "lang": "ja",
+  "ph": "ねがう",
+  "level": "N4",
+  "forms": "願います、願った；名詞形：願い",
+  "senses": [
+   {
+    "pos": "動詞",
+    "zh": "請求、拜託、懇請",
+    "def": "相手に自分の希望する行動をしてもらうよう頼む。",
+    "ex": "今後の手続きにつきまして、何卒ご協力のほどよろしくお願い申し上げます。",
+    "exZh": "關於後續手續，懇請多多協助配合，非常感謝。",
+    "scene": "商務書信結尾與業務請託"
+   },
+   {
+    "pos": "動詞",
+    "zh": "希望、祈求",
+    "def": "神仏に祈る、または物事の実現を強く心に念じる。",
+    "ex": "貴社のますますのご発展と、プロジェクトの成功を心より願っております。",
+    "exZh": "衷心祝願貴公司業務蒸蒸日上，專案圓滿成功。",
+    "scene": "賀年書信、問候信與正式祝詞"
+   }
+  ],
+  "syn": "頼む、望む、祈念する",
+  "ant": "断る、拒絶する",
+  "confuse": "商務書信中極少單獨以原形「願う」結尾，通常固定以極具敬意的慣用句「お願い申し上げます」或「お願いいたします」呈現，語氣比單純的「〜してください」更婉轉正式。"
+ },
+ "promote": {
+  "lang": "en",
+  "ph": "/prəˈmoʊt/",
+  "level": "B1",
+  "forms": "promotes, promoting, promoted; noun: promotion",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "晉升、升遷",
+    "def": "to raise someone to a higher rank, status, or job position",
+    "ex": "She was promoted to regional sales director after consistently exceeding her quarterly targets.",
+    "exZh": "在連續超越季度業績目標後，她被晉升為區域銷售總監。",
+    "scene": "人事異動與績效評估"
+   },
+   {
+    "pos": "v.",
+    "zh": "宣傳、推廣、促銷",
+    "def": "to encourage the sales, popularity, or public awareness of a product or service",
+    "ex": "The marketing team launched a campaign on social media to promote the new cloud service.",
+    "exZh": "行銷團隊在社群媒體上展開活動，以推廣新的雲端服務。",
+    "scene": "品牌推廣與行銷專案"
+   },
+   {
+    "pos": "v.",
+    "zh": "促進、倡導（發展或理念）",
+    "def": "to help something develop, increase, or happen",
+    "ex": "The CEO held a town hall meeting to promote cross-departmental collaboration and agility.",
+    "exZh": "執行長召開全員大會，以促進跨部門協作與敏捷文化。",
+    "scene": "企業文化建立與組織溝通"
+   }
+  ],
+  "syn": "advance, elevate, advertise, foster, encourage",
+  "ant": "demote, hinder, discourage",
+  "confuse": "用於職位晉升時，當事人常以被動語態表示，如「be promoted to + 職稱」，其反義詞為 demote（降職）；用於產品推廣時，名詞形為 promotion，常引申為折價促銷活動。"
  }
 }
