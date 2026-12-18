@@ -1,9 +1,75 @@
 {
  "meta": {
-  "last_updated": "2026-12-17T23:57+08:00",
+  "last_updated": "2026-12-18T16:12+08:00",
   "seed": false
  },
  "items": [
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "How Large Companies Can Reinvigorate Growth and Value Creation",
+   "url": "https://hbr.org/2026/12/how-large-companies-can-reinvigorate-growth-and-value-creation",
+   "source": "Harvard Business Review",
+   "original": "A study of “corporate vitality” identifies 15 markers—and the management practices—that are the biggest drivers of performance.",
+   "id": "en_fc3aa24b31f7",
+   "translation": "一項針對「企業活力」的研究指出了 15 項指標以及管理實務，這些是驅動績效表現的最大關鍵。",
+   "points": [
+    "corporate vitality = 企業活力（指組織持續成長與適應變化的能力）",
+    "management practices = 管理實務／經營管理常規",
+    "drivers of performance = 績效驅動因素／帶動表現的關鍵動力"
+   ],
+   "category": "商業詞彙",
+   "difficulty": "中級",
+   "dictWord": "corporate vitality",
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜に先立ち／〜に先立って",
+   "level": "N2",
+   "category": "文法",
+   "original": "新サービスの本格稼働に先立ち、主要なお取引先様向けの先行説明会を開催いたします。",
+   "translation": "在正式啟用新服務之前，我們將針對主要合作夥伴舉辦先行說明會。",
+   "points": [
+    "【N2文法】接續名詞，表示在進行某個重要動作、活動或事件「之前」，先做好的必要準備或前置作業。語氣正式且鄭重，是商務書信與發表會的經典句型。",
+    "【商用場景】常用於新專案啟動、系統上線、產品發表會、簽約儀式或會議正式開始前，向客戶或內部同仁說明前置規劃時使用。",
+    "【例句對照】「海外展開に先立って、現地市場の徹底的なリサーチを実施した。」（在進軍海外市場之前，我們先實施了徹底的當地市場調查。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "先立つ",
+   "id": "ja_5035e3a32344",
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜を余儀なくされる",
+   "level": "N1",
+   "category": "文法",
+   "original": "急なシステム障害の発生により、新プロジェクトのリリース延期を余儀なくされました。",
+   "translation": "由於突發系統故障，我們不得不延後新專案的發布時程。",
+   "points": [
+    "【N1文法】接續名詞，表示受到外部不可抗力因素或嚴峻形勢的影響，被迫做出違背本意、非自己所願的決定或行動。主詞通常為做出無奈決策的一方。",
+    "【商用場景】在遭遇天災、市場劇變、突發故障等不可控狀況時，向客戶、股東或合作方發出「延期通知」、「方針變更」或「道歉聲明」時極為常用，能展現出事情出於無奈的客觀鄭重感。",
+    "【例句對照】「業績の悪化により、事業計画の大幅な見直しを余儀なくされた。」（由於業績惡化，我們不得不大幅重新檢討事業計畫。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "余儀なくされる",
+   "id": "ja_9d33bb14a01b",
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
   {
    "mod": "lang",
    "cat": "en",
@@ -745,92 +811,6 @@
    "id": "ja_86d5f1769028",
    "added": "2026-12-12",
    "updated": "2026-12-12"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "How Digital Public Infrastructure Is Reshaping Emerging Markets",
-   "url": "https://hbr.org/2026/12/how-digital-public-infrastructure-is-reshaping-emerging-markets",
-   "source": "Harvard Business Review",
-   "original": "Government-provided digital systems are creating new customers, enabling new business models, and changing the basis of competition.",
-   "id": "en_821c0b160864",
-   "translation": "政府提供的數位系統正在創造新客群、催生新型商業模式，並徹底改變競爭的基礎架構。",
-   "points": [
-    "enable business models = 促成／實現商業模式",
-    "basis of competition = 競爭基礎／競爭本質",
-    "government-provided = 政府提供的／公營的"
-   ],
-   "category": "報告撰寫",
-   "difficulty": "中級",
-   "dictWord": "enable",
-   "added": "2026-12-10",
-   "updated": "2026-12-10"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "Is Your Sales Team Built for the AI Era?",
-   "url": "https://hbr.org/2026/12/is-your-sales-team-built-for-the-ai-era",
-   "source": "Harvard Business Review",
-   "original": "Four ways leaders can rethink hiring, onboarding, coaching, and retention.",
-   "id": "en_92e47041d412",
-   "translation": "領導者重新審視招募、新人培訓引導、在職教練輔導與人才留任的四個切入點。",
-   "points": [
-    "hiring and onboarding = 招募與新人入職引導",
-    "coaching and retention = 輔導培育與人才留任",
-    "rethink = 重新反思／調整思維"
-   ],
-   "category": "報告撰寫",
-   "difficulty": "中級",
-   "dictWord": "onboarding",
-   "added": "2026-12-10",
-   "updated": "2026-12-10"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜につき",
-   "level": "N2",
-   "category": "文法",
-   "original": "本日は社内研修につき、カスタマーサポートの受付時間を15時までとさせていただきます。",
-   "translation": "本日因進行內部教育訓練，客服中心的服務時間調整至下午3點為止，敬請見諒。",
-   "points": [
-    "【N2文法】接在名詞後方，表示「因為……／由於……」的原因或理由，屬於較為生硬、鄭重的書面語與公告用語。",
-    "【商用場景】常用於公司對外公告、官方信件通知營業時間變更、系統維護或休業等正式場合。",
-    "【例句對照】システムメンテナンスにつき、今週末は社内ポータルサイトをご利用いただけません。（因系統維護，本週末將暫停提供內部入口網站之服務。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "につき",
-   "id": "ja_c0d78b5b6078",
-   "added": "2026-12-10",
-   "updated": "2026-12-10"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜申し上げます",
-   "level": "N3",
-   "category": "敬語",
-   "original": "プロジェクトの進捗につきまして、明日の定例会議にてご報告申し上げます。",
-   "translation": "關於專案的進度，我將於明天的例行會議上向各位進行報告。",
-   "points": [
-    "【N3文法】以「お／ご＋動詞連用形＋申し上げる」形式構成自謙語，藉由降低自身的行為來向對方表達敬意，比單用「します」更具正式商務禮儀。",
-    "【商用場景】用於商務書信或正式口語中向主管、客戶進行報告、說明、致歉（お詫び申し上げます）或致謝（お礼申し上げます）。",
-    "【例句對照】度重なる不手際によりご迷惑をおかけしましたことを、深くお詫び申し上げます。（因接連的疏失造成您的困擾，在此致上最深的歉意。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "申し上げる",
-   "id": "ja_c3241f1da039",
-   "added": "2026-12-10",
-   "updated": "2026-12-10"
   }
  ]
 }
