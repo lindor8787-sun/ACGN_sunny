@@ -1,9 +1,369 @@
 {
  "meta": {
-  "last_updated": "2026-12-18T02:00+08:00",
+  "last_updated": "2026-12-20T01:03+08:00",
   "seed": false
  },
  "items": [
+  {
+   "id": "news_334b1a232bb2",
+   "mod": "news",
+   "cat": "news",
+   "title": "《潛水員戴夫》合作 DLC《一番的休日》《哥吉拉》今年底下架、《深海迷航 2》成最終 DLC 新作《料理人班喬》揭露研發進度",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317156",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "開發團隊 MINTROCKET 公開最後一集開發者日誌說明後續計畫。",
+    "合作DLC《一番的休日》與《哥吉拉》因授權因素於今年底全面下架。",
+    "目前開發中的《深海迷航 2》合作內容確定為本作最後一款 DLC。"
+   ],
+   "summary": "開發團隊 MINTROCKET 公開最後一集開發者日誌說明後續計畫。",
+   "pick": false,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "news_8802ee697951",
+   "mod": "news",
+   "cat": "news",
+   "title": "《魔獸爭霸》確定將改編成電視影集！《最後一戰》首部電影同步開發中",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317155",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "業界",
+   "points": [
+    "Xbox 宣布擴大與好萊塢 Skydance 合作夥伴關係。",
+    "官方計畫將旗下兩大經典遊戲 IP 改編並搬上全新銀幕。",
+    "團隊正著手開發史上首部《最後一戰》電影長片與《魔獸爭霸》影集。"
+   ],
+   "summary": "Xbox 宣布擴大與好萊塢 Skydance 合作夥伴關係。",
+   "pick": true,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "news_367d7f723040",
+   "mod": "news",
+   "cat": "news",
+   "title": "你敢應徵這夜班嗎？《日本事故物件監視協會》團隊新作《臺灣事故物件監視協會》擬真官網公開",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317154",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "獨立開發團隊 Loxarc 正式公開新作《台灣事故物件監視協會》官網。",
+    "本作凶宅監視恐怖遊戲《日本事故物件監視協會》系列最新作品。",
+    "官方網站同步介紹極具系列獨特世界觀的夜間監視員相關資訊。"
+   ],
+   "summary": "獨立開發團隊 Loxarc 正式公開新作《台灣事故物件監視協會》官網。",
+   "pick": false,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "news_426f8a6736dd",
+   "mod": "news",
+   "cat": "news",
+   "title": "《白箱 SHIROBAKO》真人版公開主要演員名單 乃木坂 46 成員參與演出 電影明年 4 月上映",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317153",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "原創動畫《白箱 SHIROBAKO》改編真人版電影公開主要演員名單。",
+    "原作動畫由 P.A.WORKS 創作，描繪追逐動畫夢想的五位女性。",
+    "官方宣布將有乃木坂 46 成員參與演出，電影預計明年 4 月上映。"
+   ],
+   "summary": "原創動畫《白箱 SHIROBAKO》改編真人版電影公開主要演員名單。",
+   "pick": false,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "news_e766eae94855",
+   "mod": "news",
+   "cat": "news",
+   "title": "不義遊戲參戰！《吸血鬼倖存者》團隊新作《咒術迴戰 激鬥：倖存潮汐》「貓熊」與「東堂葵」加入可操作角色行列",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317152",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "《吸血鬼倖存者》團隊 poncle 製作的咒術迴戰新作公開新情報。",
+    "官方宣布「貓熊」與「東堂葵」確定成為本作全新可操作角色。",
+    "兩名新角色將於發售時同步登場，官方已公開最新參戰預告影片。"
+   ],
+   "summary": "《吸血鬼倖存者》團隊 poncle 製作的咒術迴戰新作公開新情報。",
+   "pick": true,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "news_b864d6a55503",
+   "mod": "news",
+   "cat": "news",
+   "title": "《封神演義 逆命承天》揭曉新主角與四不象、楊戩等豪華聲優陣容 藤崎龍全新繪製 BOSS「龍王」亮相",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317151",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "集英社遊戲於活動舞台公開《封神演義 逆命承天》最新情報。",
+    "聲優小野賢章與飾演新主角桃辰的戶谷菊之介共同出席舞台活動。",
+    "原作者藤崎龍全新繪製的 BOSS 角色龍王亮相並釋出宣傳影片。"
+   ],
+   "summary": "集英社遊戲於活動舞台公開《封神演義 逆命承天》最新情報。",
+   "pick": false,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "news_949ca7a65da4",
+   "mod": "news",
+   "cat": "news",
+   "title": "【電玩瘋】手機週報《白銀之城》、《Dispatch》與《SodiumGUI》等遊戲",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317150",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "電玩瘋本週介紹共十款最新手機遊戲情報與玩法展示。",
+    "介紹作品包含大世界動作角色扮演遊戲《白銀之城》。",
+    "同步收錄《Dispatch》與《SodiumGUI》等多種類型遊戲。"
+   ],
+   "summary": "電玩瘋本週介紹共十款最新手機遊戲情報與玩法展示。",
+   "pick": false,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "news_c15cb982b56d",
+   "mod": "news",
+   "cat": "news",
+   "title": "《火影忍者》新作漫畫宣佈 2027 年展開短期連載 描述鳴人成為火影前的空白故事",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317149",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "漫畫",
+   "points": [
+    "岸本齊史所著《火影忍者》宣布將推出新作漫畫短期連載。",
+    "新作定名為《火影忍者 SHADOW RISING》預計 2027 年連載。",
+    "故事背景設定於鳴人成為火影前的空白時期冒險故事。"
+   ],
+   "summary": "岸本齊史所著《火影忍者》宣布將推出新作漫畫短期連載。",
+   "pick": true,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "news_5c5fbf4ab87d",
+   "mod": "news",
+   "cat": "news",
+   "title": "臺灣 IP 鴨梨子快閃咖啡廳即日起臺北登場 一窺可愛聯名餐點與全新商品樣貌",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317148",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "台灣插畫家 C4 創作的療癒 IP 鴨梨子舉辦快閃咖啡廳。",
+    "活動「鴨梨子的午茶派對」即日起至 12 月 27 日於台北登場。",
+    "現場將展示可愛聯名餐點、全新周邊商品並結合社群人氣角色。"
+   ],
+   "summary": "台灣插畫家 C4 創作的療癒 IP 鴨梨子舉辦快閃咖啡廳。",
+   "pick": false,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "news_5ce0f5db020e",
+   "mod": "news",
+   "cat": "news",
+   "title": "多人生存遊戲《咒術迴戰 激鬥：倖存潮汐》確定加入操作角色「貓熊」與「東堂葵」",
+   "url": "https://www.gematsu.com/2026/12/jujutsu-kaisen-rumble-survivaton-adds-panda-aoi-todo",
+   "source": "Gematsu",
+   "origin": "INTL",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Jujutsu-Kaisen-PV_12-19-26.jpg",
+   "category": "遊戲",
+   "points": [
+    "多人生存遊戲《咒術迴戰 激鬥：倖存潮汐》公開新可用角色。",
+    "官方宣布角色「貓熊」將作為可操作角色正式參戰。",
+    "角色「東堂葵」亦將同步加入多人生存戰鬥的可操作陣容中。"
+   ],
+   "summary": "多人生存遊戲《咒術迴戰 激鬥：倖存潮汐》公開新可用角色。",
+   "pick": false,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "news_74ee2388b0cf",
+   "mod": "news",
+   "cat": "news",
+   "title": "Xbox 擴大與 Skydance 合作 開發《最後一戰》電影長片與《魔獸爭霸》電視影集",
+   "url": "https://www.gematsu.com/2026/12/xbox-expands-partnership-with-skydance-to-develop-halo-film-warcraft-tv-series",
+   "source": "Gematsu",
+   "origin": "INTL",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Xbox-Skydance_12-18-26.jpg",
+   "category": "業界",
+   "points": [
+    "Xbox 宣布擴大與影視公司 Skydance 的合作夥伴關係。",
+    "雙方將攜手共同開發《最後一戰》真人改編長篇電影。",
+    "同時計畫將暴雪經典 IP《魔獸爭霸》改編為電視影集。"
+   ],
+   "summary": "Xbox 宣布擴大與影視公司 Skydance 的合作夥伴關係。",
+   "pick": false,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "news_495e11dee57d",
+   "mod": "news",
+   "cat": "news",
+   "title": "手機格鬥遊戲《火影忍者：忍者對決》宣佈將於 2027 年全球同步推出",
+   "url": "https://www.gematsu.com/2026/12/naruto-ninja-duel-launches-in-2027-worldwide",
+   "source": "Gematsu",
+   "origin": "INTL",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Naruto-Ninja-Duel-Release_12-18-26.jpg",
+   "category": "遊戲",
+   "points": [
+    "由魔方工作室開發的火影格鬥遊戲宣布將推全球版。",
+    "遊戲預計於 2027 年在全球多個地區同步正式發行。",
+    "本作預計登陸 iOS 等智慧型手機平台展開格鬥對戰。"
+   ],
+   "summary": "由魔方工作室開發的火影格鬥遊戲宣布將推全球版。",
+   "pick": false,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "news_5c7335956e1b",
+   "mod": "news",
+   "cat": "news",
+   "title": "《吸血鬼倖存者》開發商 poncle 發表四人同樂新作《Vampire Party》已於 PC 推出",
+   "url": "https://www.gematsu.com/2026/12/poncle-announces-four-player-party-game-vampire-party-for-pc-now-available",
+   "source": "Gematsu",
+   "origin": "INTL",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Vampire-Party_2026_12-18-26_012.jpg",
+   "category": "遊戲",
+   "points": [
+    "知名獨立團隊 poncle 正式公開全新派對遊戲新作。",
+    "新作《Vampire Party》是一款主打互相丟石頭的四人沙發遊戲。",
+    "本作目前已正式於 PC 平台推出供玩家即刻體驗對戰。"
+   ],
+   "summary": "知名獨立團隊 poncle 正式公開全新派對遊戲新作。",
+   "pick": false,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "news_91f125d7982c",
+   "mod": "news",
+   "cat": "news",
+   "title": "跨國團隊 alchymic 發表 3D 類銀河戰士惡魔城新作《Moonblade: The Goddess of the Abyss》",
+   "url": "https://www.gematsu.com/2026/12/3d-metroidvania-moonblade-the-goddess-of-the-abyss-announced-for-pc",
+   "source": "Gematsu",
+   "origin": "INTL",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Moonblade-Ann_12-18-26.jpg",
+   "category": "遊戲",
+   "points": [
+    "跨國四人獨立開發團隊 alchymic 正式發表全新 3D 新作。",
+    "新作為 3D 類銀河戰士惡魔城遊戲《Moonblade》。",
+    "團隊成員分布於墨西哥城、美國及東京，遊戲預計登陸 PC。"
+   ],
+   "summary": "跨國四人獨立開發團隊 alchymic 正式發表全新 3D 新作。",
+   "pick": false,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "news_cc0b03c9661e",
+   "mod": "news",
+   "cat": "news",
+   "title": "《復活邪惡 3：Destinies United》公開同伴、四魔貴族與深淵之門等新情報",
+   "url": "https://www.gematsu.com/2026/12/romancing-saga-3-destinies-united-details-more-traveling-companions-the-four-sinistrals-abyss-gates-and-war-mode",
+   "source": "Gematsu",
+   "origin": "INTL",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Romancing-SaGa-3-Destinies-United_2026_12-18-26_016.jpg",
+   "category": "遊戲",
+   "points": [
+    "Square Enix 釋出新作最新遊戲情報與精彩遊戲畫面截圖。",
+    "詳細介紹了旅途同行夥伴以及強敵四魔貴族的角色情報。",
+    "同步公開深淵之門與全新戰鬥模式等核心遊戲系統機制。"
+   ],
+   "summary": "Square Enix 釋出新作最新遊戲情報與精彩遊戲畫面截圖。",
+   "pick": false,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "news_e3ea85cec06b",
+   "mod": "news",
+   "cat": "news",
+   "title": "IO Interactive 宣佈《007 First Light》續作正積極開發中",
+   "url": "https://www.gematsu.com/2026/12/007-first-light-sequel-in-development",
+   "source": "Gematsu",
+   "origin": "INTL",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/007-First-Light-Sequel_12-18-26.jpg",
+   "category": "遊戲",
+   "points": [
+    "開發商 IO Interactive 正式宣布已展開續作開發工作。",
+    "本作確認為諜報動作遊戲《007 First Light》之全新續作。",
+    "開發團隊於近期公告中向外界證實該專案目前正積極進行中。"
+   ],
+   "summary": "開發商 IO Interactive 正式宣布已展開續作開發工作。",
+   "pick": false,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "news_1c5bbfc4f8f4",
+   "mod": "news",
+   "cat": "news",
+   "title": "任天堂宣佈將於 12 月 22 日舉行《薩爾達傳說》真人電影專場發表會",
+   "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-movie-direct-set-for-december-22",
+   "source": "Gematsu",
+   "origin": "INTL",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Zelda-Direct-Ann_12-18-26.jpg",
+   "category": "業界",
+   "points": [
+    "任天堂宣布將於 12 月 22 日舉辦專場線上直面會。",
+    "本次直播發表會主題將聚焦於《薩爾達傳說》真人改編電影。",
+    "節目預計於特定時段播出並帶來更多這部改編電影的最新進展。"
+   ],
+   "summary": "任天堂宣布將於 12 月 22 日舉辦專場線上直面會。",
+   "pick": false,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "news_97d9fe651479",
+   "mod": "news",
+   "cat": "news",
+   "title": "《朧村正：復仇之刃》公開「反叛傳奇／鬼之娘」實機遊玩影片",
+   "url": "https://www.gematsu.com/2026/12/muramasa-revenant-blades-the-tale-of-the-rebellion-the-devils-daughter-gameplay",
+   "source": "Gematsu",
+   "origin": "INTL",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Muramasa-Revenant-Gameplay_12-18-26.jpg",
+   "category": "遊戲",
+   "points": [
+    "發行商 Marvelous 攜手香草社公開橫向卷軸動作新作影片。",
+    "官方釋出名為「反叛傳奇／鬼之娘」的全新實機遊玩畫面。",
+    "影片展示了橫向卷軸動作角色扮演遊戲的戰鬥與關卡特色。"
+   ],
+   "summary": "發行商 Marvelous 攜手香草社公開橫向卷軸動作新作影片。",
+   "pick": false,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
   {
    "id": "news_41dd0d532cb5",
    "mod": "news",
@@ -1477,833 +1837,6 @@
    "pick": true,
    "added": "2026-12-13",
    "updated": "2026-12-13"
-  },
-  {
-   "id": "news_c07a08036407",
-   "mod": "news",
-   "cat": "news",
-   "title": "【電玩瘋】835 集 TGA 新作情報整理《巫師 4》、《戰神：勞菲》、《Final Fantasy VII 啟示》",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316717",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "本週巴哈姆特電玩瘋將帶來年度遊戲盛事「The Game Awards」新作情報整理：《巫師 4》揭露由女神卡卡飾演的全新反派、《戰神：勞菲》公開預告片敘述勞菲在死後世界「萬時界」的故事、終章結局究竟如何發展《Final Fantasy VI"
-   ],
-   "summary": "本週巴哈姆特電玩瘋將帶來年度遊戲盛事「The Game Awards」新作情報整理：《巫師 4》揭露由女神卡卡飾演的全新反派、《戰神：勞菲》公開預告片敘述勞菲在死後世界「萬時界」的故事、終章結局究竟如何發展《Final Fantasy VII 啟示》公開第四支宣傳影片「圍繞星球的戰鬥」、《快打旋風 6》第四季迎....",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_8c22deaa1021",
-   "mod": "news",
-   "cat": "news",
-   "title": "《生化奇兵：傳承合輯》今日上線 兩款《生化奇兵》新作揭幕全新紀元",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316716",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "2K 今日於 The Game Awards 遊戲大獎盛會上，向全球玩家宣告《生化奇兵》正式邁入全新紀元，並重磅揭曉兩款系列新作：預計 2028 年初於PlayStation 5（PS5）、XBOX Series X|S 及 PC（Stea"
-   ],
-   "summary": "2K 今日於 The Game Awards 遊戲大獎盛會上，向全球玩家宣告《生化奇兵》正式邁入全新紀元，並重磅揭曉兩款系列新作：預計 2028 年初於PlayStation 5（PS5）、XBOX Series X|S 及 PC（Steam 與 XBOX PC）平台推出的 2007 年初代《生化奇兵》全面重製....",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_7062cbaf8561",
-   "mod": "news",
-   "cat": "news",
-   "title": "《餓狼傳說 City of the Wolves》公布《鐵拳 8》瞬擊紫電「麗奈」角色預告影片",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316715",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "株式會社 SNK 宣布，發售中的對戰格鬥遊戲《餓狼傳說 City of the Wolves》將與 Bandai Namco Entertainment Inc. 人氣對戰格鬥遊戲《鐵拳》系列進行合作，《鐵拳 8》的人氣角色「麗奈」將作為 "
-   ],
-   "summary": "株式會社 SNK 宣布，發售中的對戰格鬥遊戲《餓狼傳說 City of the Wolves》將與 Bandai Namco Entertainment Inc. 人氣對戰格鬥遊戲《鐵拳》系列進行合作，《鐵拳 8》的人氣角色「麗奈」將作為 Season 3 第 6 彈 DLC 角色於 2026 年 12 月 1....",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_20113f72747d",
-   "mod": "news",
-   "cat": "news",
-   "title": "《Pokemon Pokopia 擴充票》第 2 彈「樂陶陶百變裝飾」發布中",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316714",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "可享受自由自在慢活生活的 Nintendo Switch 2 軟體《Pokemon Pokopia》付費新增內容《Pokemon Pokopia 擴充票》第 2 彈「樂陶陶百變裝飾」現正發布中。 在「樂陶陶百變裝飾」中，不僅可以與寶可夢們一"
-   ],
-   "summary": "可享受自由自在慢活生活的 Nintendo Switch 2 軟體《Pokemon Pokopia》付費新增內容《Pokemon Pokopia 擴充票》第 2 彈「樂陶陶百變裝飾」現正發布中。 在「樂陶陶百變裝飾」中，不僅可以與寶可夢們一起戴上「飾品」，享受自....",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_d816ed087088",
-   "mod": "news",
-   "cat": "news",
-   "title": "兩人獨立團隊打造《利維坦：巨獸》登陸 Switch 平台",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316713",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "來自吉爾吉斯的兩人獨立團隊 AmortizGames 宣布，存在主義恐怖遊戲《利維坦：巨獸（Leviathan: Rhino）》已於 2026 年 12 月 10 日在 Nintendo Switch 台灣 eShop 上市，支援繁體中文。"
-   ],
-   "summary": "來自吉爾吉斯的兩人獨立團隊 AmortizGames 宣布，存在主義恐怖遊戲《利維坦：巨獸（Leviathan: Rhino）》已於 2026 年 12 月 10 日在 Nintendo Switch 台灣 eShop 上市，支援繁體中文。 玩家將親歷一位老人在....",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_4a51c8204d10",
-   "mod": "news",
-   "cat": "news",
-   "title": "【TpGS 27】MOZA Racing 推出 PlayStation 授權賽車模擬器新品",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316712",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "羽澤科技總代理的全球模擬賽車硬體品牌 MOZA Racing 今日宣布，將正式於「2027 台北國際電玩展（Taipei Game Show）」登場。繼成為《Gran Turismo World Series》合作夥伴、並與《跑車浪漫旅 7"
-   ],
-   "summary": "羽澤科技總代理的全球模擬賽車硬體品牌 MOZA Racing 今日宣布，將正式於「2027 台北國際電玩展（Taipei Game Show）」登場。繼成為《Gran Turismo World Series》合作夥伴、並與《跑車浪漫旅 7》開發團隊「Polyphony Digital」展開合作後，MOZA 此....",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_7c77fbe04f4e",
-   "mod": "news",
-   "cat": "news",
-   "title": "亞克系統亞洲實施 ASW Fighting Game Sale",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316711",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "亞克系統亞洲（ARC SYSTEM WORKS ASIA）宣布，即日起於香港＆台灣 Nintendo eShop、Microsoft Store、Steam 進行 ASW Fighting Game Sale 活動。本次活動除了《聖騎士之戰"
-   ],
-   "summary": "亞克系統亞洲（ARC SYSTEM WORKS ASIA）宣布，即日起於香港＆台灣 Nintendo eShop、Microsoft Store、Steam 進行 ASW Fighting Game Sale 活動。本次活動除了《聖騎士之戰 -奮戰-》之外，也公開了多款 Nintendo Switch、Xbox....",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_1c20357f2752",
-   "mod": "news",
-   "cat": "news",
-   "title": "繪圖方塊 S 系列的集大成之作《繪圖方塊 S CLIMAX》發售",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316710",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "業界",
-   "points": [
-    "Jupiter 宣布，繪圖方塊 S 系列的集大成之作《繪圖方塊 S CLIMAX（PICROSS S CLIMAX）》已正式對外發售。 【以下內容為廠商提供資料原文】 精選收錄來自 9 部「繪圖方塊 S」系列的 1,020 道謎題！ 重新劃"
-   ],
-   "summary": "Jupiter 宣布，繪圖方塊 S 系列的集大成之作《繪圖方塊 S CLIMAX（PICROSS S CLIMAX）》已正式對外發售。 【以下內容為廠商提供資料原文】 精選收錄來自 9 部「繪圖方塊 S」系列的 1,020 道謎題！ 重新劃分謎....",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_ce3ce5950c13",
-   "mod": "news",
-   "cat": "news",
-   "title": "Com2uS 旗下 Roguelike 遊戲《Guidus Zero》推出 Switch 版",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316709",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "Com2uS Holdings 於今（11）日宣布，正式推出動作類 Roguelike 遊戲《Guidus Zero》的 Nintendo Switch 版本。 《Guidus Zero》是一款以探索未知巨大天坑「傷痕」並與強大敵人展開戰鬥"
-   ],
-   "summary": "Com2uS Holdings 於今（11）日宣布，正式推出動作類 Roguelike 遊戲《Guidus Zero》的 Nintendo Switch 版本。 《Guidus Zero》是一款以探索未知巨大天坑「傷痕」並與強大敵人展開戰鬥為主軸的動作類 Roguelike 遊戲。玩家必須....",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_c194e06253cc",
-   "mod": "news",
-   "cat": "news",
-   "title": "Arcanadea TV Anime Reveals More Cast, Theme Song Artists, January 9 Premiere",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-11/arcanadea-tv-anime-reveals-more-cast-theme-song-artists-january-9-premiere/.244701",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "Yoko Hikasa, Ryōtarō Okiayu, Tomokazu Sugita join cast"
-   ],
-   "summary": "Yoko Hikasa, Ryōtarō Okiayu, Tomokazu Sugita join cast",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_8e0b7e7b51a4",
-   "mod": "news",
-   "cat": "news",
-   "title": "Yamishibai: Japanese Ghost Stories Anime Gets 18th Season, PC Game in January",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-11/yamishibai-japanese-ghost-stories-anime-gets-18th-season-pc-game-in-january/.244700",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "The staff of the Yamishibai: Japanese Ghost Stories television anime announced on Friday that the anime is receiving an "
-   ],
-   "summary": "The staff of the Yamishibai: Japanese Ghost Stories television anime announced on Friday that the anime is receiving an 18th season which will air on the...",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_3ad3d659c43e",
-   "mod": "news",
-   "cat": "news",
-   "title": "This Week in Games - Interview with Studio BON and Artist Atsushi Okada of BUZZ or DIE",
-   "url": "https://www.animenewsnetwork.com/this-week-in-games/2026-12-11/interview-with-studio-bon-and-artist-atsushi-okada-of-buzz-or-die/.244580",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "Yes, there's an interview this week, but more importantly, Jean-Karlo has a retrospective of five favorite games from hi"
-   ],
-   "summary": "Yes, there's an interview this week, but more importantly, Jean-Karlo has a retrospective of five favorite games from his childhood! Come find out if they hold ",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_55dc3db65fb2",
-   "mod": "news",
-   "cat": "news",
-   "title": "Understanding Xenoblade Chronicles",
-   "url": "https://www.animenewsnetwork.com/feature/2026-12-11/understanding-xenoblade-chronicles/.237052",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "業界",
-   "points": [
-    "While even the most \"adult\" of Nintendo's hallowed franchises still play with their themes and settings rather loosely, "
-   ],
-   "summary": "While even the most \"adult\" of Nintendo's hallowed franchises still play with their themes and settings rather loosely, Xenoblade Chronicles is a complex series",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_6b40185b13f6",
-   "mod": "news",
-   "cat": "news",
-   "title": "Suikoden: The Anime ‒ Episode 10",
-   "url": "https://www.animenewsnetwork.com/review/suikoden-the-anime/episode-10/.244687",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "Sometimes Suikoden asks questions like, “Can you hit the griddy before you’re late for fourth period?”"
-   ],
-   "summary": "Sometimes Suikoden asks questions like, “Can you hit the griddy before you’re late for fourth period?”",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_2b344ae8aaf6",
-   "mod": "news",
-   "cat": "news",
-   "title": "FX Fighter Kurumi-chan ‒ Episode 11",
-   "url": "https://www.animenewsnetwork.com/review/fx-fighter-kurumi-chan/episode-11/.244674",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "業界",
-   "points": [
-    "If Mochiko is my most hated character (complimentary) then Yasuko is my most liked character (also complimentary) as she"
-   ],
-   "summary": "If Mochiko is my most hated character (complimentary) then Yasuko is my most liked character (also complimentary) as she's the anti-Mochiko.",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_4c5cc9a8d022",
-   "mod": "news",
-   "cat": "news",
-   "title": "I Got a Cheat Skill in Another World Season 2's 2nd Video Reveals Songs, January 12 Debut",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-11/i-got-a-cheat-skill-in-another-world-season-2-2nd-video-reveals-songs-january-12-debut/.244695",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "業界",
-   "points": [
-    "Leo Ieiri, RIM perform opening, ending songs"
-   ],
-   "summary": "Leo Ieiri, RIM perform opening, ending songs",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_70abe918429d",
-   "mod": "news",
-   "cat": "news",
-   "title": "Gacha Girls Corps TV Anime Unveils 2nd Promo Video, Ending Song",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-11/gacha-girls-corps-tv-anime-unveils-2nd-promo-video-ending-song/.244694",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "Norl Fanya, Estel, Shisuha Alvy perform ending theme"
-   ],
-   "summary": "Norl Fanya, Estel, Shisuha Alvy perform ending theme",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_2e14277cc5d8",
-   "mod": "news",
-   "cat": "news",
-   "title": "Hikaru Nakamura's Black Night Parade Manga Gets TV Anime in 2027",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-11/hikaru-nakamura-black-night-parade-manga-gets-tv-anime-in-2027/.244692",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "漫畫",
-   "points": [
-    "Kazuki Ura, Yuichi Nakamura star in comedy about Santa for naughty kids from Liden Films"
-   ],
-   "summary": "Kazuki Ura, Yuichi Nakamura star in comedy about Santa for naughty kids from Liden Films",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_f20756ef51d4",
-   "mod": "news",
-   "cat": "news",
-   "title": "以日本兒童遊戲為主題線上對戰遊戲《踢罐子》公開 目標是在時間內多踢幾次罐子",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316724",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "開發團隊 WAIWAI STUDIO 公開線上對戰遊戲《踢罐子》頁面",
-    "本作預計於 12 月 25 日在 Steam 以搶先體驗形式推出",
-    "遊戲主題改編自日本傳統兒童遊戲「踢罐子」的遊玩玩法"
-   ],
-   "summary": "開發團隊 WAIWAI STUDIO 公開線上對戰遊戲《踢罐子》頁面",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_061e1ecd3ed7",
-   "mod": "news",
-   "cat": "news",
-   "title": "《眼中的世界－榮耀的卡夫特－》新版本 Demo 推出 可體驗六個完整關卡",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316723",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "獨立團隊 Maker 製造機開發的回合制戰棋 RPG 釋出新試玩",
-    "《眼中的世界 - 榮耀的卡夫特 -》新 Demo 於 Steam 免費開放",
-    "本次推出的試玩版本為策略角色扮演玩法並提供六個關卡體驗"
-   ],
-   "summary": "獨立團隊 Maker 製造機開發的回合制戰棋 RPG 釋出新試玩",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_ab45f3f214a5",
-   "mod": "news",
-   "cat": "news",
-   "title": "點選式冒險遊戲《鬼靈精探》公佈發售日 新影片展示新遊戲畫面",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316722",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "發行商與開發團隊宣布《鬼靈精探》發售日為 2027 年 3 月 10 日",
-    "本作是一款像素風格的經典 2D 點擊解謎冒險遊戲",
-    "官方釋出全新宣傳影像，以現代角度重新詮釋 90 年代冒險風格"
-   ],
-   "summary": "發行商與開發團隊宣布《鬼靈精探》發售日為 2027 年 3 月 10 日",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_ef3e92123e1c",
-   "mod": "news",
-   "cat": "news",
-   "title": "2D 平臺跳躍動作冒險遊戲《神諭者法拉》釋出首部預告影片 聆聽一個聲音講述過往",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316721",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "西班牙獨立團隊 Scriptorium Artis 曝光自製新作預告",
-    "動作冒險遊戲《神諭者法拉》預計於 2027 年登陸 Steam 平台",
-    "玩家將在迷宮關卡中跳躍攀爬探索，並喚醒神龕聆聽過往的聲音"
-   ],
-   "summary": "西班牙獨立團隊 Scriptorium Artis 曝光自製新作預告",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_869f2c2d33c6",
-   "mod": "news",
-   "cat": "news",
-   "title": "《歌劇裁判 ～午夜判決～》第 1 話 12 月 23 日免費公開 將推理化為歌詞的法庭推理冒險遊戲",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316720",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "遊戲團隊宣布《歌劇裁判》第 1 話將於 12 月 23 日在 Steam 免費公開",
-    "官方預估該法庭推理冒險遊戲第 1 話的遊玩內容約為 3 小時",
-    "本作主打以歌聲展開對決，並將法庭推理過程轉化為對抗的歌詞"
-   ],
-   "summary": "遊戲團隊宣布《歌劇裁判》第 1 話將於 12 月 23 日在 Steam 免費公開",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_7899e5e06343",
-   "mod": "news",
-   "cat": "news",
-   "title": "《德波尼亞求生》新宣傳影片展示即時戰鬥、角色專長系統 《木木屋》免費更新禪意模式",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316719",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "發行商 Daedalic 於線上發表會公開兩款作品的最新宣傳影像",
-    "冒險新作《德波尼亞求生》展示即時戰鬥系統並預定 2027 年發售",
-    "同發行商作品《木木屋》於發表會同步推出全新禪意模式免費更新"
-   ],
-   "summary": "發行商 Daedalic 於線上發表會公開兩款作品的最新宣傳影像",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_4232e50651ec",
-   "mod": "news",
-   "cat": "news",
-   "title": "《地獄公主》新內容更新上線 開放第三圈「暴食地獄」",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316718",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "動作 Roguelite 作品《地獄公主》於 Steam 推出大型更新",
-    "遊戲開放全新關卡第三圈「暴食」地獄與新頭目「刻耳柏洛斯」",
-    "本次更新同步調整了戰鬥操作、介面顯示、牌組機制與法術系統"
-   ],
-   "summary": "動作 Roguelite 作品《地獄公主》於 Steam 推出大型更新",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_c97bc459f59c",
-   "mod": "news",
-   "cat": "news",
-   "title": "《Final Fantasy VII 重製版》將於 1 月跨界加入《要塞英雄》",
-   "url": "https://www.animenewsnetwork.com/interest/2026-12-11/final-fantasy-vii-remake-joins-fortnite-in-january/.244693",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "《Final Fantasy VII 重製版》宣布將於明年 1 月與大逃殺遊戲合作",
-    "知名反派角色「單翼天使」賽菲羅斯將正式降臨全新的要塞英雄島嶼",
-    "本次聯動將讓傳奇角色參與島嶼上的多人生存混戰對決"
-   ],
-   "summary": "《Final Fantasy VII 重製版》宣布將於明年 1 月與大逃殺遊戲合作",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_df471a0b8fe5",
-   "mod": "news",
-   "cat": "news",
-   "title": "北美 12 月 6 日至 12 日動漫與漫畫發行情報公開",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-11/north-american-anime-manga-releases-december-6-12/.244568",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "北美市場公布 12 月 6 日至 12 日期間的動漫與漫畫發行清單",
-    "動畫陣容包含《擁有超常技能的異世界流浪美食家》第二季等作品發行",
-    "漫畫實體書部分則推出《破刃之劍》與《極道主夫遇上貓》等作品"
-   ],
-   "summary": "北美市場公布 12 月 6 日至 12 日期間的動漫與漫畫發行清單",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_d7beec80e1ef",
-   "mod": "news",
-   "cat": "news",
-   "title": "《魔法騎士雷阿斯》第 10 話心得評論解析",
-   "url": "https://www.animenewsnetwork.com/review/magic-knight-rayearth/episode-10/.244708",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "海外動漫評論專欄針對經典動畫《魔法騎士雷阿斯》第 10 話展開探討",
-    "專欄解析指出三位魔法騎士當前心境更像是誤闖未知的陌生異鄉人",
-    "角色們在不熟悉的異世界中對於自身行動目的與背後理由感到迷惘"
-   ],
-   "summary": "海外動漫評論專欄針對經典動畫《魔法騎士雷阿斯》第 10 話展開探討",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_c000e0fe2256",
-   "mod": "news",
-   "cat": "news",
-   "title": "《魔法少女小圓 瓦爾普吉斯之天迴》劇場版動畫將於 1 月 9 日洛杉磯舉行全美首映",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-11/madoka-magica-walpurgisnacht-rising-anime-film-screens-u.s-premiere-at-los-angeles-on-january-9/.244705",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "《魔法少女小圓》最新劇場版動畫將於 1 月 9 日在洛杉磯舉行首映",
-    "該部全新動畫電影隨後預計於 1 月 16 日至 19 日在北美各地正式上映",
-    "官方在北美正式公映前搶先為加州洛杉磯的粉絲帶來專屬特映活動"
-   ],
-   "summary": "《魔法少女小圓》最新劇場版動畫將於 1 月 9 日在洛杉磯舉行首映",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_9a48c3d434a5",
-   "mod": "news",
-   "cat": "news",
-   "title": "劇場版動畫《魔法使之夜》公開英文配音版預告與聲優名單",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-11/witch-on-the-holy-night-anime-film-reveals-english-dub-trailer-cast/.244704",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "型月旗下改編劇場版動畫《魔法使之夜》公開全新英語配音預告片",
-    "官方揭曉英語配音名單，由 Abby Trott 與 Emi Lo 等聲優共同主演",
-    "該部劇場版電影確認將於 1 月 29 日在美國與加拿大地區戲院上映"
-   ],
-   "summary": "型月旗下改編劇場版動畫《魔法使之夜》公開全新英語配音預告片",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_6fefb70aca19",
-   "mod": "news",
-   "cat": "news",
-   "title": "改編自真實企鵝戀愛觀察記！電視動畫《墨田企鵝戀愛白書》正式發表",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-11/sumida-penguin-renai-hakusho-tv-anime-announced-based-on-observed-love-lives-of-real-penguins/.244703",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "取材自真實水族館企鵝戀愛紀錄的原創電視動畫正式宣布展開製作",
-    "官方同步公開了本作的前導宣傳影片、主視覺圖以及核心製作團隊陣容",
-    "《墨田企鵝戀愛白書》已敲定將於 2027 年 4 月正式播出"
-   ],
-   "summary": "取材自真實水族館企鵝戀愛紀錄的原創電視動畫正式宣布展開製作",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_fd8b3201aa3d",
-   "mod": "news",
-   "cat": "news",
-   "title": "《萬年愚者的賢者密語》漫畫第 1 至 3 卷書評出爐",
-   "url": "https://www.animenewsnetwork.com/review/eternal-fool-words-of-wisdom/volumes-1-3/.244511",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "漫畫",
-   "points": [
-    "海外動漫媒體發布漫畫《萬年愚者的賢者密語》前三卷的整體閱讀評測",
-    "評論指出本作在世界觀建構上屬於讀者相當熟悉的典型奇幻故事套路",
-    "文章透過幽默詼諧的筆調點出作品中屢見不鮮的既視感與風格呈現"
-   ],
-   "summary": "海外動漫媒體發布漫畫《萬年愚者的賢者密語》前三卷的整體閱讀評測",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_5b38fa2af14f",
-   "mod": "news",
-   "cat": "news",
-   "title": "電視動畫《我與有二哥！！》主宣傳影片公開 宣佈 1 月 10 日開播與主題曲情報",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-11/ore-to-yu-nii-tv-anime-main-promo-video-reveals-more-cast-opening-theme-song-january-10-debut/.244702",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "電視動畫《我與有二哥！！》公開主要宣傳影片並揭曉追加聲優名單",
-    "片頭主題曲確定由大石昌良負責操刀演唱，並由莉犬客串參與獻聲",
-    "該部電視動畫作品已正式敲定將於 1 月 10 日起展開電視播映"
-   ],
-   "summary": "電視動畫《我與有二哥！！》公開主要宣傳影片並揭曉追加聲優名單",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_c32a8379632d",
-   "mod": "news",
-   "cat": "news",
-   "title": "老牌歷史模擬遊戲最新作《三國志 15》確定展開製作",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316727",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "KOEI TECMO 今日正式公開了歷史模擬遊戲《三國志 15》的製作告知影片。",
-    "問世超過四十年的老牌歷史模擬遊戲系列，確定最新續作正在全力開發中。",
-    "官方目前尚未公開《三國志 15》的預計發行製作平台以及具體上市時程。",
-    "該系列在今年九月才剛推出了前作《三國志 14》的決定版相關內容。"
-   ],
-   "summary": "KOEI TECMO 今日正式公開了歷史模擬遊戲《三國志 15》的製作告知影片。",
-   "pick": true,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_e606722e6dff",
-   "mod": "news",
-   "cat": "news",
-   "title": "CAPCOM 於 TGA 公開最多遊戲情報 《FFVII》成「跨界參戰王」",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316726",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "年度遊戲盛事 TGA 2026 於台灣時間十二月十一日順利落幕。",
-    "俠盜獵車手六於本屆典禮囊括年度最佳遊戲等八項大獎，表現相當亮眼。",
-    "典禮中接連公開的遊戲新作與最新情報，成為全球玩家高度關注的焦點。",
-    "CAPCOM 於展會公開最多情報，《FFVII》則獲評為跨界參戰王。"
-   ],
-   "summary": "年度遊戲盛事 TGA 2026 於台灣時間十二月十一日順利落幕。",
-   "pick": true,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_c78123644c0f",
-   "mod": "news",
-   "cat": "news",
-   "title": "【電玩瘋】手機週報《星布穀地》、《忍者連結 -閃亂神樂-》與《我的英雄學院 終極亂鬥 Mobile》等遊戲",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316725",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "巴哈姆特電玩瘋本週手機週報一共為玩家介紹了十款不同特色的手機遊戲。",
-    "內容涵蓋米哈遊首款溫馨星球生活模擬類型遊戲作品《星布谷地》。",
-    "節目介紹戰術策略遊戲續作《破門而入 2：北方特遣隊》的相關情報。",
-    "同時收錄可自由規劃行進路線的策略塔防遊戲《PLOTW》等精彩作品。"
-   ],
-   "summary": "巴哈姆特電玩瘋本週手機週報一共為玩家介紹了十款不同特色的手機遊戲。",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_6c54d969cb32",
-   "mod": "news",
-   "cat": "news",
-   "title": "漫畫《搖滾少女！》改編電視動畫確定於 2027 年 7 月開播",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-12/girl-meets-rock-manga-gets-tv-anime-in-july-2027/.244707",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "漫畫《搖滾少女！》已正式宣布將於 2027 年 7 月推出電視動畫。",
-    "本次動畫改編原作是由 Kuwahali 與出內テツオ共同創作的漫畫作品。",
-    "動畫製作確定將由 A-1 Pictures 攜手 Psyde Kick Studio 共同打造。"
-   ],
-   "summary": "漫畫《搖滾少女！》已正式宣布將於 2027 年 7 月推出電視動畫。",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_4310e5f9c127",
-   "mod": "news",
-   "cat": "news",
-   "title": "《藥師少女的獨語》第三季第 59 集：壬氏與獅子孰更危險？",
-   "url": "https://www.animenewsnetwork.com/review/the-apothecary-diaries-season-3/episode-59/.244724",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "本文為電視動畫《藥師少女的獨語》第三季第五十九集的相關內容討論。",
-    "該集內容拋出了核心提問，探討究竟是角色壬氏還是獅子更具有危險性。",
-    "該劇集圍繞著壬氏與獅子之間的威脅程度對比展開了劇情的討論與反思。"
-   ],
-   "summary": "本文為電視動畫《藥師少女的獨語》第三季第五十九集的相關內容討論。",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_f00e588e9436",
-   "mod": "news",
-   "cat": "news",
-   "title": "《蠢蛋之夜》動畫系列評測：沉浸於絕望世界的淒美殘酷",
-   "url": "https://www.animenewsnetwork.com/review/fool-night/anime-series/.244709",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "評測指出《蠢蛋之夜》構建出近年動畫作品中最具真實感與完整度的世界觀。",
-    "評論認為身處該作如屠宰場般悲慘痛苦的世界中，能體驗到愉悅的驚悚快感。",
-    "本文深入探討了該部動畫作品所展現的殘酷悲涼氛圍與獨特的觀看體驗。"
-   ],
-   "summary": "評測指出《蠢蛋之夜》構建出近年動畫作品中最具真實感與完整度的世界觀。",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_0bc1b3ce2033",
-   "mod": "news",
-   "cat": "news",
-   "title": "《貓與龍》動畫第二季釋出第二支宣傳影片，公開追加聲優陣容並定檔 1 月 9 日開播",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-12/the-cat-and-the-dragon-season-2-2nd-video-unveils-more-cast-january-9-tv-debut/.244718",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "動畫《貓與龍》第二季釋出了第二支宣傳影片，並宣布將於 1 月 9 日電視首播。",
-    "官方公開追加聲優名單，花井美春與岩田杏治確定加入該作配音陣容。",
-    "資深聲優鯨（Kujira）、愛河里花子以及成田劍也確定參與本作演出。"
-   ],
-   "summary": "動畫《貓與龍》第二季釋出了第二支宣傳影片，並宣布將於 1 月 9 日電視首播。",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_b0d2704d5c6a",
-   "mod": "news",
-   "cat": "news",
-   "title": "《蠟筆小新》2027 年電影預告公開片名與魔法世界設定，預計夏季上映",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-12/2027-crayon-shin-chan-film-teaser-reveals-title-magical-world-setting-summer-debut/.244717",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "《蠟筆小新》2027 年電影版前導預告釋出，揭曉了作品名稱與魔法世界設定。",
-    "該作定檔於 2027 年夏季正式上映，為系列第三十四部 2D 動畫長片。",
-    "本部全新的動畫電影確定由佐佐木忍（Shinobu Sasaki）擔任監督執導。"
-   ],
-   "summary": "《蠟筆小新》2027 年電影版前導預告釋出，揭曉了作品名稱與魔法世界設定。",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_ad186cbde4c0",
-   "mod": "news",
-   "cat": "news",
-   "title": "電視動畫《非自願的幽靈冒險者》第二季預計於 2027 年 4 月開播",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-12/the-unwanted-undead-adventurer-tv-anime-2nd-season-debuts-in-april-2027/.244706",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "人氣電視動畫《非自願的幽靈冒險者》第二季確定將於 2027 年 4 月開播。",
-    "官方隨著播出時程的公佈，同步釋出了動畫第二季的最新主視覺圖。",
-    "本次宣傳活動中亦公開了回顧影片，帶領觀眾重溫先前的精采冒險歷程。"
-   ],
-   "summary": "人氣電視動畫《非自願的幽靈冒險者》第二季確定將於 2027 年 4 月開播。",
-   "pick": false,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "id": "news_edae7af5871a",
-   "mod": "news",
-   "cat": "news",
-   "title": "《YAIBA 鐵刃》第二季釋出主宣傳影片，公開片尾曲演唱陣容定檔 1 月 9 日開播",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-12/yaiba-samurai-legend-season-2-anime-reveals-main-promo-video-ending-theme-artists/.244716",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "動畫《YAIBA 鐵刃》第二季公開主宣傳影片，並定於 1 月 9 日正式開播。",
-    "本作片尾曲由 HoneyWorks 與知名 VTuber 兔田佩克拉攜手合作演唱。",
-    "官方透過本次發表揭露了全新宣傳影像，同時確認了動畫主題曲的合作陣容。"
-   ],
-   "summary": "動畫《YAIBA 鐵刃》第二季公開主宣傳影片，並定於 1 月 9 日正式開播。",
-   "pick": true,
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
   }
  ]
 }
