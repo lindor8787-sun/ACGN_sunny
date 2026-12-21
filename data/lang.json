@@ -1,9 +1,115 @@
 {
  "meta": {
-  "last_updated": "2026-12-21T16:51+08:00",
+  "last_updated": "2026-12-22T02:53+08:00",
   "seed": false
  },
  "items": [
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "When Green Means Cheaper, Faster, and Better",
+   "url": "https://hbr.org/2026/12/when-green-means-cheaper-faster-and-better",
+   "source": "Harvard Business Review",
+   "original": "In the face of political, physical, and economic realities, low-emission approaches offer companies real competitive advantages.",
+   "id": "en_a7af43c9819c",
+   "translation": "面對政治、實體環境與經濟現實的挑戰，低碳排方案能為企業帶來實質的競爭優勢。",
+   "points": [
+    "in the face of = 面對（困難或挑戰時）",
+    "low-emission approach = 低碳排放做法／方案",
+    "competitive advantage = 競爭優勢"
+   ],
+   "category": "報告撰寫",
+   "difficulty": "中級",
+   "dictWord": "competitive advantage",
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "Investment Is Pouring into AI. What Does That Mean for Everyone Else?",
+   "url": "https://hbr.org/2026/12/investment-is-pouring-into-ai-what-does-that-mean-for-everyone-else",
+   "source": "Harvard Business Review",
+   "original": "How leaders should navigate major shifts in capital allocation—and the new divide this dynamic is creating.",
+   "id": "en_4f5fbd4d23f2",
+   "translation": "領導者應如何因應資本配置的重大轉移，以及此動態局勢所造成的全新分歧。",
+   "points": [
+    "navigate major shifts = 因應／駕馭重大轉變",
+    "capital allocation = 資本配置",
+    "create a divide = 造成分歧／鴻溝"
+   ],
+   "category": "報告撰寫",
+   "difficulty": "高級",
+   "dictWord": "capital allocation",
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "2026: The Year of Overwork and Overwhelm",
+   "url": "https://hbr.org/2026/12/2026-the-year-of-overwork-and-overwhelm",
+   "source": "Harvard Business Review",
+   "original": "Research and ideas that marked a year of stress and exhaustion—and strategies that can help.",
+   "id": "en_bfe27a098aeb",
+   "translation": "記錄這充斥壓力與精疲力竭一年的研究與觀點，以及能提供協助的因應策略。",
+   "points": [
+    "mark a year of = 成為……一年的標誌／寫照",
+    "stress and exhaustion = 壓力與身心俱疲",
+    "strategies that can help = 能有所助益的策略"
+   ],
+   "category": "商用慣用語",
+   "difficulty": "中級",
+   "dictWord": "exhaustion",
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜につき",
+   "level": "N2",
+   "category": "文法",
+   "original": "本日は棚卸業務につき、誠に勝手ながら午後5時にて閉店とさせていただきます。",
+   "translation": "今日因進行盤點作業，本公司將於下午5點提早打烊，造成不便敬請見諒。",
+   "points": [
+    "【N2文法】接續為「名詞＋につき」，表示「因為……／由於……」的理由與原因，屬於莊重的書面用語。",
+    "【商用場景】廣泛用於公文、店面公告、官方網站通知等，向顧客或合作夥伴正式說明休假、營業時間變更、施工等客觀理由。",
+    "【例句對照】システムメンテナンス中につき、ただいま本サービスをご利用いただけません。（因系統維護中，目前暫時無法使用本服務。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "つき",
+   "id": "ja_c0d78b5b6078",
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "お／ご〜申し上げます",
+   "level": "N3",
+   "category": "敬語",
+   "original": "貴社のますますのご発展を心よりお祈り申し上げます。",
+   "translation": "衷心祝願貴公司業務蒸蒸日上、蓬勃發展。",
+   "points": [
+    "【N3敬語】接續為「お＋動詞ます形去ます／ご＋漢語名詞＋申し上げます」，為謙讓語句型，表示自己向對方做出某動作，語氣比「〜いたします」更為鄭重。",
+    "【商用場景】商務書信與 Email 的經典結尾問候、致謝或致歉，如「お礼申し上げます（致謝）」、「お詫び申し上げます（致歉）」。",
+    "【例句對照】この度の不手際につきまして、深くお詫び申し上げます。（關於此次的疏失，在此向您致上最深的歉意。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "申し上げる",
+   "id": "ja_d3583e45fdad",
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
   {
    "mod": "lang",
    "cat": "en",
