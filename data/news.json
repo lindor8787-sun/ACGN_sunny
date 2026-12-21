@@ -1,9 +1,357 @@
 {
  "meta": {
-  "last_updated": "2026-12-21T15:18+08:00",
+  "last_updated": "2026-12-22T05:04+08:00",
   "seed": false
  },
  "items": [
+  {
+   "id": "news_32cd1c76c70a",
+   "mod": "news",
+   "cat": "news",
+   "title": "被嗆「遊戲是靠名氣才紅」？國外 YouTuber 匿名開發《Megabonk》狂賣 400 萬套打臉嗆聲者 預告未來加入多人模式",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317232",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "3D動作生存遊戲《Megabonk》開發者Vedinad公開真實身分",
+    "創作者證實為擁有約379萬訂閱的知名開發YouTuber「Dani」",
+    "Dani藉由在頻道公開影片證明自身實力並打臉先前的嗆聲者",
+    "該款Roguelike作品已創下數百萬套的優異銷售成績"
+   ],
+   "summary": "3D動作生存遊戲《Megabonk》開發者Vedinad公開真實身分",
+   "pick": true,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "news_c139ec1e5251",
+   "mod": "news",
+   "cat": "news",
+   "title": "調查報告指出《俠盜獵車手 6》發售不到一個月收入達 48.4 億美元 遊戲產業受 AI 影響今年各平臺新作暴增",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317231",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "業界",
+   "points": [
+    "Sensor Tower發表2026年遊戲產業年度回顧報告",
+    "《俠盜獵車手6》上市未滿一個月預估賺進48.4億美元買斷收入",
+    "該作於PS5與Xbox雙平台推出並成為年度第二大首發作品",
+    "報告指出今年遊戲產業受AI影響導致各平台新作數量大幅暴增"
+   ],
+   "summary": "Sensor Tower發表2026年遊戲產業年度回顧報告",
+   "pick": true,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "news_9e27b7a08f6a",
+   "mod": "news",
+   "cat": "news",
+   "title": "MediaCreate 12 月 7 日～12 月 13 日一週銷售排行榜 新作《雷頓教授與蒸氣新世界》奪日榜冠亞軍",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317230",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "巴哈姆特與MediaCreate合作公布日台韓最新一週銷售榜單",
+    "調查區間為2026年12月7日至12月13日家用主機軟體",
+    "系列最新作品《雷頓教授與蒸氣新世界》強勢奪下日本榜冠亞軍"
+   ],
+   "summary": "巴哈姆特與MediaCreate合作公布日台韓最新一週銷售榜單",
+   "pick": false,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "news_7b9da21027a0",
+   "mod": "news",
+   "cat": "news",
+   "title": "倪暄領軍演出真人戀愛遊戲《最後一次心動》展開募資 與七位女主角相遇",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317229",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "台灣原創真人互動戀愛遊戲《最後一次心動》今日正式展開募資",
+    "作品結合AI陪伴體驗並預計於2027年9月登上Steam平台",
+    "遊戲由女星倪暄領軍夏蕾、衣宸與李婷婷等多位陣容共同演出"
+   ],
+   "summary": "台灣原創真人互動戀愛遊戲《最後一次心動》今日正式展開募資",
+   "pick": false,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "news_4001eabfe3b1",
+   "mod": "news",
+   "cat": "news",
+   "title": "【TiCA27】《末世孤雄 通往樂園的道路》《水族館不會跳舞》參展第 15 屆臺北國際動漫節",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317228",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "Frontier Works確定參展第15屆台北國際動漫節展覽",
+    "活動預計於2027年1月28日至2月1日在台北舉行",
+    "現場將展出《末世孤雄 通往樂園的道路》與《水族館不會跳舞》"
+   ],
+   "summary": "Frontier Works確定參展第15屆台北國際動漫節展覽",
+   "pick": false,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "news_849e02496efa",
+   "mod": "news",
+   "cat": "news",
+   "title": "討伐黃巾先從砍柴挖礦開始 東漢末年放置遊戲《三國軍功錄》釋出免費試玩版",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317227",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "東漢末年背景技能放置遊戲《三國軍功錄》釋出免費Demo",
+    "試玩版即日起在Steam開放下載且完整版預定2027年第1季推出",
+    "遊戲由Guangpop打造並交由Overpost發行"
+   ],
+   "summary": "東漢末年背景技能放置遊戲《三國軍功錄》釋出免費Demo",
+   "pick": false,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "news_60962d84ea16",
+   "mod": "news",
+   "cat": "news",
+   "title": "《追尋者聯盟：英雄之旅》冬季免費更新〈迷霧之王〉推出 來自迷霧彼端的新英雄「馬波諾斯」",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317226",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "赫米兔娛樂宣布於Steam冬季特賣推出免費更新〈迷霧之王〉",
+    "更新內容開放來自迷霧彼端的新英雄角色「馬波諾斯」",
+    "同步加入新卡片、新神器、新怪物等多項豐富挑戰內容"
+   ],
+   "summary": "赫米兔娛樂宣布於Steam冬季特賣推出免費更新〈迷霧之王〉",
+   "pick": false,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "news_3a3881565810",
+   "mod": "news",
+   "cat": "news",
+   "title": "迎接 10 週年《甲鐵城的卡巴內裡》改編遊戲《鋼之誓言》發表 釋出首支宣傳影片",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317225",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "TV動畫《甲鐵城的卡巴內里》迎接播出10週年推出改編遊戲",
+    "發行商CTW正式發表《鋼之誓言》並釋出首支宣傳影片",
+    "玩家將在遊戲中與經典角色生駒及無名一同迎擊來襲的卡巴內"
+   ],
+   "summary": "TV動畫《甲鐵城的卡巴內里》迎接播出10週年推出改編遊戲",
+   "pick": false,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "news_87abb4dd80d3",
+   "mod": "news",
+   "cat": "news",
+   "title": "才幹的若林參戰！《闇影詩章：凌越世界》限時活動「Shadowtwoos 的傳說 II」再次回歸",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317224",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "Cygames公開數位卡片遊戲《闇影詩章：凌越世界》最新宣傳廣告",
+    "官方邀請日本知名搞笑藝人組合「Audrey」參與廣告拍攝",
+    "遊戲內限時活動「Shadowtwoos 的傳說 II」宣布再次回歸"
+   ],
+   "summary": "Cygames公開數位卡片遊戲《闇影詩章：凌越世界》最新宣傳廣告",
+   "pick": false,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "news_b7f4eaf16221",
+   "mod": "news",
+   "cat": "news",
+   "title": "《你好，我是魔女，心上人要我做迷魂藥！》第12集心得",
+   "url": "https://www.animenewsnetwork.com/review/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion/episode-12/.245097",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "Hello, I am a Witch is in many ways a testament to making a twelve-episode anime series out of one novel."
+   ],
+   "summary": "Hello, I am a Witch is in many ways a testament to making a twelve-episode anime series out of one novel.",
+   "pick": false,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "news_cc38bbe8c61f",
+   "mod": "news",
+   "cat": "news",
+   "title": "Parrot Analytics：動漫於 2025 年為 Netflix 貢獻 50.4 億美元全球串流營收",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-21/parrot-analytics-anime-contributed-usd5.04-billion-in-global-streaming-revenue-to-netflix-in-2025/.245096",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "業界",
+   "points": [
+    "Parrot Analytics發布2025年全球動漫串流營收相關分析報告",
+    "全球10大受調串流服務的動漫總收入達81億美元",
+    "Netflix獨占50.4億美元並拿下高達62.1%的市場份額"
+   ],
+   "summary": "Parrot Analytics發布2025年全球動漫串流營收相關分析報告",
+   "pick": true,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "news_246ddb931170",
+   "mod": "news",
+   "cat": "news",
+   "title": "《來自遠方》第12集心得",
+   "url": "https://www.animenewsnetwork.com/review/from-far-away/episode-12/.245095",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "Rather than freeing the demon, the Awakening frees the person."
+   ],
+   "summary": "Rather than freeing the demon, the Awakening frees the person.",
+   "pick": false,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "news_fdb075acb43c",
+   "mod": "news",
+   "cat": "news",
+   "title": "《魔法禁書目錄外傳 某暗部的少女共處》第10集心得",
+   "url": "https://www.animenewsnetwork.com/review/a-certain-dark-item/episode-10/.245072",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "Why does everyone seem to underestimate Mugino?"
+   ],
+   "summary": "Why does everyone seem to underestimate Mugino?",
+   "pick": false,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "news_4792d18a402a",
+   "mod": "news",
+   "cat": "news",
+   "title": "池上遼一將推出全新漫畫作品",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-21/ryoichi-ikegami-launches-new-manga/.244873",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "漫畫",
+   "points": [
+    "Ryo! debuts in summer 2027"
+   ],
+   "summary": "Ryo! debuts in summer 2027",
+   "pick": false,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "news_175422511a43",
+   "mod": "news",
+   "cat": "news",
+   "title": "《亂馬1/2》第三季第12集心得",
+   "url": "https://www.animenewsnetwork.com/review/ranma-season-3/episode-12/.245074",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "Bringing Shampoo back into the mix only multiplies the insanity tenfold."
+   ],
+   "summary": "Bringing Shampoo back into the mix only multiplies the insanity tenfold.",
+   "pick": false,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "news_be2e464bd575",
+   "mod": "news",
+   "cat": "news",
+   "title": "日本遊戲一週銷量榜（12月7日～13日）",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-21/japan-video-game-rankings-december-7-13/.245046",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "業界",
+   "points": [
+    "最新一週日本市場主機遊戲銷售榜單統計數據出爐",
+    "《雷頓教授與蒸氣新世界》於雙平台強勢包辦排行榜冠亞軍",
+    "《進擊的巨人 3》Switch 2版本首度進榜奪得第8名成績"
+   ],
+   "summary": "最新一週日本市場主機遊戲銷售榜單統計數據出爐",
+   "pick": false,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "news_11e73ad9b871",
+   "mod": "news",
+   "cat": "news",
+   "title": "《無職轉生～到了異世界就拿出真本事～》第7至9卷輕小說書評",
+   "url": "https://www.animenewsnetwork.com/review/mushoku-tensei/jobless-reincarnation/volumes-7-9/.243824",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "小說",
+   "points": [
+    "I can’t think of any other isekai fantasy series that spends three entire novel volumes exploring the consequences of no"
+   ],
+   "summary": "I can’t think of any other isekai fantasy series that spends three entire novel volumes exploring the consequences of non-functional genitalia.",
+   "pick": false,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "news_df46683288c7",
+   "mod": "news",
+   "cat": "news",
+   "title": "《惡魔之冠》第8集心得",
+   "url": "https://www.animenewsnetwork.com/review/devils-crest/episode-8/.245071",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "From the moment our heroes were unable to log out, what was going on was pretty obvious."
+   ],
+   "summary": "From the moment our heroes were unable to log out, what was going on was pretty obvious.",
+   "pick": false,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
   {
    "id": "news_5e667c64abf8",
    "mod": "news",
@@ -1689,554 +2037,6 @@
    "pick": false,
    "added": "2026-12-16",
    "updated": "2026-12-16"
-  },
-  {
-   "id": "news_6f15419d1b04",
-   "mod": "news",
-   "cat": "news",
-   "title": "《無限大》公開「混厄」世界觀與角色介紹 塔菲、裡希、賽默、彌彌古登場",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316738",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "脈動數位發行、Naked Rain 製作的都市 RPG《無限大》釋出世界觀情報。",
-    "官方透過社群平台陸續揭露遊戲世界觀基礎設定與世界樣貌。",
-    "同步公開塔菲、里希、賽默與彌彌古等四名登場角色的詳細介紹。"
-   ],
-   "summary": "脈動數位發行、Naked Rain 製作的都市 RPG《無限大》釋出世界觀情報。",
-   "pick": false,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_c0db53245902",
-   "mod": "news",
-   "cat": "news",
-   "title": "《伏魔師祓清》宣佈改編動畫 改編視覺圖與原作者賀詞同步曝光 特報影片預定 19 日公開",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316735",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "臼井彰一創作的漫畫《伏魔師祓清》宣布將改編為電視動畫。",
-    "官方同步公開了改編主視覺圖，以及原作者臼井彰一的賀詞。",
-    "描述最強伏魔師祓清年僅 16 歲出任務，私下卻超級害怕又怕生。",
-    "動畫官方預計將於 12 月 19 日正式公開首部特報影片。"
-   ],
-   "summary": "臼井彰一創作的漫畫《伏魔師祓清》宣布將改編為電視動畫。",
-   "pick": false,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_119c32f26b3b",
-   "mod": "news",
-   "cat": "news",
-   "title": "Google Antigravity也變SSD殺手 10分鐘狂寫1TB、累積達210TB",
-   "url": "https://www.4gamers.com.tw/news/detail/83958/google-antigravity-ssd-overwrite",
-   "source": "4Gamers",
-   "origin": "TW",
-   "image": "https://img.4gamers.com.tw/news-image/8a4c80ea-9ce5-4b5c-a231-d8ade8254cb2.jpg",
-   "category": "業界",
-   "points": [
-    "Google AI 開發工具 Antigravity 被發現會對 SSD 進行異常過度寫入。",
-    "因採整檔覆寫機制更新日誌，十分鐘內即可產生高達 1 TB 的寫入量。",
-    "有開發者反映數月內累積寫入 210 TB，導致 SSD 健康度大跌 20%。",
-    "官方尚未修正，開發者可先避免掛機或運用 RAM Disk 將日誌轉移至記憶體。"
-   ],
-   "summary": "Google AI 開發工具 Antigravity 被發現會對 SSD 進行異常過度寫入。",
-   "pick": false,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_a8b04cf0f474",
-   "mod": "news",
-   "cat": "news",
-   "title": "《涼宮春日》信用卡攜手西宮市守護動漫聖地 粉絲消費回饋圖書館修繕",
-   "url": "https://www.4gamers.com.tw/news/detail/83957/suzumiya-haruhi-collaboration-project-supports-nishinomiya-library-preservation-anime-pilgrimage-site",
-   "source": "4Gamers",
-   "origin": "TW",
-   "image": "https://img.4gamers.com.tw/news-image/bd537b02-8d05-4c32-aa43-6a34775b4b08.jpg",
-   "category": "動漫",
-   "points": [
-    "日本推出《涼宮春日》聯名信用卡，刷卡消費金額 0.1% 將回饋地方基金。",
-    "捐款將提供兵庫縣西宮市圖書館振興基金，用於聖地市立圖書館維護修繕。",
-    "卡面由伊東雜音繪製，分為阿虛回頭看春日的全新構想與經典雜誌封面款。",
-    "為紀念發卡與原作百刷，丸井百貨將於東京及大阪舉辦快閃店販售周邊。"
-   ],
-   "summary": "日本推出《涼宮春日》聯名信用卡，刷卡消費金額 0.1% 將回饋地方基金。",
-   "pick": false,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_095285b81e79",
-   "mod": "news",
-   "cat": "news",
-   "title": "年末換機趁現在！捷元Intel雙12裝機促銷開跑，入手Core Ultra爽拿3A遊戲與創作軟體",
-   "url": "https://www.4gamers.com.tw/news/detail/83871/intel-dual-12-pc-upgrade-discounts-core-ultra-3a-games-creative-software-offers",
-   "source": "4Gamers",
-   "origin": "TW",
-   "image": "https://img.4gamers.com.tw/news-image/08184293-6eeb-4d65-87b0-8c551650a586.jpg",
-   "category": "業界",
-   "points": [
-    "捷元於 12 月 7 日至 26 日推出 Intel 雙 12 裝機促銷活動。",
-    "購買 Core Ultra 指定裝機方案，可享期間限定優惠與新世代 AI PC 運算。",
-    "入手捷元代理指定產品可獲刮刮卡，享限量熱門遊戲七選二及創作軟體。"
-   ],
-   "summary": "捷元於 12 月 7 日至 26 日推出 Intel 雙 12 裝機促銷活動。",
-   "pick": false,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_77d64c2f731f",
-   "mod": "news",
-   "cat": "news",
-   "title": "Steam 2026冬季特賣與大獎最終票選12/18登場 多款遊戲冬特前出現新史低",
-   "url": "https://www.4gamers.com.tw/news/detail/83955/steam-winter-sale-2026-start-date-time-steam-awards-10th-anniversary-voting",
-   "source": "4Gamers",
-   "origin": "TW",
-   "image": "https://img.4gamers.com.tw/news-image/4b7426f4-ced4-42f6-b05e-593eec4fa079.jpg",
-   "category": "遊戲",
-   "points": [
-    "Steam 冬季特賣將於台灣時間 12 月 18 日凌晨 2 點正式展開為期 18 天。",
-    "第 10 屆 Steam 大獎最終票選同步開放，並特別新增 10 週年限定名人堂獎。",
-    "萬代南夢宮等多家發行商已搶先祭出特惠，不少大作在冬特前已達歷史新低價。"
-   ],
-   "summary": "Steam 冬季特賣將於台灣時間 12 月 18 日凌晨 2 點正式展開為期 18 天。",
-   "pick": false,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_c1fa02973b5c",
-   "mod": "news",
-   "cat": "news",
-   "title": "《勇者鬥惡龍RPG》試玩：最像單機正傳的DQ手遊 而且好像不用課太多!?",
-   "url": "https://www.4gamers.com.tw/news/detail/83954/dragon-quest-rpg-review",
-   "source": "4Gamers",
-   "origin": "TW",
-   "image": "https://img.4gamers.com.tw/news-image/b596c2c9-78cd-4709-b33f-9224c201c739.jpg",
-   "category": "遊戲",
-   "points": [
-    "SE 推出新作《勇者鬥惡龍RPG》，主打最貼近單機正傳體驗的王道手遊。",
-    "玩法採 45 度俯視地圖與傳統回合制戰鬥，並加入角色合體技等策略機制。",
-    "技能點數需依時間自動生成或透過營地取得，防止玩家短時間狂刷成長。",
-    "遊戲具備完整主線冒險故事，但轉蛋若提早抽到主線夥伴可能會有暴雷感。"
-   ],
-   "summary": "SE 推出新作《勇者鬥惡龍RPG》，主打最貼近單機正傳體驗的王道手遊。",
-   "pick": false,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_e0bb607d4cc5",
-   "mod": "news",
-   "cat": "news",
-   "title": "動畫《稅金買的書》公開前導宣傳、聲優與製作團隊 預計 4 月開播",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-13/zeikin-de-katta-hon-anime-teaser-unveils-cast-staff-april-debut/.244747",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "漫畫改編電視動畫《稅金買的書》預計將於 2027 年 4 月正式播出。",
-    "作品是以圖書館員生活為主題的喜劇，官方已公開前導宣傳影片。",
-    "聲優陣容確定將由 KENN、茅野愛衣與小西克幸領銜主演。"
-   ],
-   "summary": "漫畫改編電視動畫《稅金買的書》預計將於 2027 年 4 月正式播出。",
-   "pick": false,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_3f2c35591f5d",
-   "mod": "news",
-   "cat": "news",
-   "title": "《青之蘆葦》完全合集版第 2 集英文版漫畫評論",
-   "url": "https://www.animenewsnetwork.com/review/aoashi-omnibus-volume-2/manga/.243885",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "漫畫",
-   "points": [
-    "海外媒體評測足球漫畫《青之蘆葦》完全合集版第 2 集英文版。",
-    "評論指出漫畫本身是非常精彩且令人享受的運動題材優秀之作。",
-    "該評論批評英文版出版品質表現慘烈，大幅削弱了優秀原作的魅力。"
-   ],
-   "summary": "海外媒體評測足球漫畫《青之蘆葦》完全合集版第 2 集英文版。",
-   "pick": false,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_1b64c55950e7",
-   "mod": "news",
-   "cat": "news",
-   "title": "《拉麵赤貓》動畫第二季追加聲優 速水獎與井澤詩織參演",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-13/red-cat-ramen-anime-season-2-casts-show-hayami-shiori-izawa/.244743",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "電視動畫《拉麵赤貓》第二季確定將於 1 月 10 日正式播映。",
-    "官方宣布聲優速水獎與井澤詩織將加入本作第二季配音陣容。",
-    "速水獎將飾演丑三丸，井澤詩織則負責為角色提特拉配音。"
-   ],
-   "summary": "電視動畫《拉麵赤貓》第二季確定將於 1 月 10 日正式播映。",
-   "pick": false,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_7e2d6da6228e",
-   "mod": "news",
-   "cat": "news",
-   "title": "臼井彰一漫畫作品《伏魔師祓清》宣佈改編電視動畫",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-13/shoichi-usui-ultimate-exorcist-kiyoshi-manga-gets-tv-anime/.244733",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "漫畫家臼井彰一的作品《伏魔師祓清》正式宣布將改編為電視動畫。",
-    "原作漫畫於 2024 年 6 月開始連載，故事圍繞史上最強伏魔師展開。",
-    "主角雖擁有頂尖伏魔能力，私底下卻非常害怕與惡魔戰鬥且極度怕生。"
-   ],
-   "summary": "漫畫家臼井彰一的作品《伏魔師祓清》正式宣布將改編為電視動畫。",
-   "pick": false,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_301f8557935f",
-   "mod": "news",
-   "cat": "news",
-   "title": "《生化奇兵》重製版公開致粉絲訊息影片 將實現所有 20 年前未能達成的要素",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316795",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "2K 於 12 月 12 日公開了暢談恐怖第一人稱射擊遊戲《生化奇兵》（BioShock）系列未來的影片「給生化奇兵粉絲的一則訊息（A message to BioShock fans.）」。 影片中登場的包括最新作的《生化奇兵：向死而生》"
-   ],
-   "summary": "2K 於 12 月 12 日公開了暢談恐怖第一人稱射擊遊戲《生化奇兵》（BioShock）系列未來的影片「給生化奇兵粉絲的一則訊息（A message to BioShock fans.）」。 影片中登場的包括最新作的《生化奇兵：向死而生》（BioShock Meme....",
-   "pick": true,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_ef9969b6b879",
-   "mod": "news",
-   "cat": "news",
-   "title": "奇幻料理新作《魔法食堂》2027 年 3 月上市 結合卡牌與奇幻餐廳經營、挑戰「秘其銀 3 星」",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316794",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "獨立遊戲開發團隊 Wonderbelly Games 週末宣布，旗下以奇幻美食烹飪為主題的 Roguelike 卡牌遊戲《魔法食堂》（Arcane Eats）將於明年 3 月 4 日在 Steam 平台上市。 研發團隊表示，《魔法食堂》是將"
-   ],
-   "summary": "獨立遊戲開發團隊 Wonderbelly Games 週末宣布，旗下以奇幻美食烹飪為主題的 Roguelike 卡牌遊戲《魔法食堂》（Arcane Eats）將於明年 3 月 4 日在 Steam 平台上市。 研發團隊表示，《魔法食堂》是將 Roguelike ....",
-   "pick": true,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_ee680b7d6177",
-   "mod": "news",
-   "cat": "news",
-   "title": "《金剛戰士：傳奇之戰》《金剛戰士：網絡之戰》開發工作室 nWay 宣布關閉",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316793",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "曾製作推出手機遊戲《金剛戰士：傳奇之戰》與對戰格鬥遊戲《金剛戰士：網絡之戰》的美國遊戲開發工作室 nWay，其執行長 Steve Kuroki 在領英（Linkedin）的貼文中，透露了工作室即將關閉的消息。 https://www.lin"
-   ],
-   "summary": "曾製作推出手機遊戲《金剛戰士：傳奇之戰》與對戰格鬥遊戲《金剛戰士：網絡之戰》的美國遊戲開發工作室 nWay，其執行長 Steve Kuroki 在領英（Linkedin）的貼文中，透露了工作室即將關閉的消息。 https://www.linkedin.com/posts/steve-....",
-   "pick": true,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_0c866c5f1b3d",
-   "mod": "news",
-   "cat": "news",
-   "title": "獨立動作 RPG《繁榮之書》參展韓國 Beaver Rocks 2026 攤位設會場限定計時挑戰",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316792",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "獨立遊戲開發者 SingKeys 宣布，旗下自製 2D 動作 RPG《繁榮之書》將參加韓國 Beaver Rocks 2026，玩家將可搶先體驗遊戲，並進行會場限定計時模式挑戰。 2D 動作 RPG《繁榮之書》舞台是一個充滿超現實氣氛的像素"
-   ],
-   "summary": "獨立遊戲開發者 SingKeys 宣布，旗下自製 2D 動作 RPG《繁榮之書》將參加韓國 Beaver Rocks 2026，玩家將可搶先體驗遊戲，並進行會場限定計時模式挑戰。 2D 動作 RPG《繁榮之書》舞台是一個充滿超現實氣氛的像素藝術世界，古老魔法滲入受香港啟發的現代街道與高樓之....",
-   "pick": false,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_a50c04d8c29c",
-   "mod": "news",
-   "cat": "news",
-   "title": "在數織 Roguelike 中征服九層地獄 《數織煉獄：666 個願望》免費試玩版今日上線",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316791",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "在數織 Roguelike 中征服九層地獄！獨立遊戲開發團隊 PURESO_STUDIO 宣布，旗下 Roguelike 解謎遊戲《數織煉獄：666 個願望（暫譯，原名：Picferno: 666 Wishes）》正式版將於 2027 年 "
-   ],
-   "summary": "在數織 Roguelike 中征服九層地獄！獨立遊戲開發團隊 PURESO_STUDIO 宣布，旗下 Roguelike 解謎遊戲《數織煉獄：666 個願望（暫譯，原名：Picferno: 666 Wishes）》正式版將於 2027 年 3 月 8 日在 Steam 平台發售。 《數織煉....",
-   "pick": false,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_e3f52778659d",
-   "mod": "news",
-   "cat": "news",
-   "title": "《逃離塔科夫》凌晨宣布維修原定 6 小時突改成「無限期延長」 原因未明引發玩家關注",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316790",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "Battlestate Games 今（14）日凌晨宣布，旗下 PC 撤離射擊遊戲《逃離塔科夫》將技術維修伺服器、預計維修時間需要 6 小時後，但之後又宣布伺服器維護時間將無限期延長，已經引發不少玩家討論與關心。 Battlestate G"
-   ],
-   "summary": "Battlestate Games 今（14）日凌晨宣布，旗下 PC 撤離射擊遊戲《逃離塔科夫》將技術維修伺服器、預計維修時間需要 6 小時後，但之後又宣布伺服器維護時間將無限期延長，已經引發不少玩家討論與關心。 Battlestate Games 今天凌晨 1....",
-   "pick": false,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_dc4fa1a077c4",
-   "mod": "news",
-   "cat": "news",
-   "title": "《伊莫》S2 賽季「鳴海拾音」登場 新傳說伊莫「鳴海螺」亮相",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316789",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "由 Pawprint Studio 開發的多人線上捉寵開放世界 RPG《伊莫》S2 賽季「鳴海拾音・上」登場，本次改版開放「潮音群島」四大全新區域及主線劇情、新增 69 隻伊莫與多種虹彩型態，而全新傳說伊莫「鳴海螺」也正式亮相。 【以下內容"
-   ],
-   "summary": "由 Pawprint Studio 開發的多人線上捉寵開放世界 RPG《伊莫》S2 賽季「鳴海拾音・上」登場，本次改版開放「潮音群島」四大全新區域及主線劇情、新增 69 隻伊莫與多種虹彩型態，而全新傳說伊莫「鳴海螺」也正式亮相。 【以下內容為廠商提供資料原文】 ....",
-   "pick": false,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_3e9adf6ee5bf",
-   "mod": "news",
-   "cat": "news",
-   "title": "《男性止步！美女公寓的秘密》《哦莫！美女們的閃婚修羅場》12 月 15 日起陸續發售",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316788",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "互動式劇情遊戲開發商 STORYTACO 宣布，旗下戀愛懸疑《男性止步！美女公寓的秘密》以及以海灘為舞台的《哦莫！美女們的閃婚修羅場》兩款真人互動影像（FMV）新遊戲將分別於 12 月 15 日、12 月 17 日上市。 真人互動影像戀愛驚"
-   ],
-   "summary": "互動式劇情遊戲開發商 STORYTACO 宣布，旗下戀愛懸疑《男性止步！美女公寓的秘密》以及以海灘為舞台的《哦莫！美女們的閃婚修羅場》兩款真人互動影像（FMV）新遊戲將分別於 12 月 15 日、12 月 17 日上市。 真人互動影像戀愛驚悚遊戲《男性止步！美女....",
-   "pick": false,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_458ef2eeeebf",
-   "mod": "news",
-   "cat": "news",
-   "title": "1-4 人合作盜寶遊戲《借光竊盜團》免費試玩版加入新關卡「冰冷爐膛」",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316787",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "由一人獨立遊戲開發工作室 Otter Outlaw 開發的 1-4 人合作 2D 橫向捲軸盜寶遊戲《借光竊盜團（暫譯，原名： Wicknick）》免費試玩版加入第四關「冰冷爐膛」。 《借光竊盜團》是一款 1-4 人合作盜寶遊戲，玩家將藉著一"
-   ],
-   "summary": "由一人獨立遊戲開發工作室 Otter Outlaw 開發的 1-4 人合作 2D 橫向捲軸盜寶遊戲《借光竊盜團（暫譯，原名： Wicknick）》免費試玩版加入第四關「冰冷爐膛」。 《借光竊盜團》是一款 1-4 人合作盜寶遊戲，玩家將藉著一盞提燈的光潛....",
-   "pick": false,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_d0ca1abb8cb0",
-   "mod": "news",
-   "cat": "news",
-   "title": "Japanese Animation TV Ranking, November 30-December 6",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-14/japanese-animation-tv-ranking-november-30-december-6/.244740",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "業界",
-   "points": [
-    "Demon Slayer: Kimetsu no Yaiba's rebroadcast earns 3.0% rating"
-   ],
-   "summary": "Demon Slayer: Kimetsu no Yaiba's rebroadcast earns 3.0% rating",
-   "pick": false,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_e2590011e113",
-   "mod": "news",
-   "cat": "news",
-   "title": "SPY×FAMILY Tops Oricon's Comic Ranking for November",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-14/spy-family-tops-oricon-comic-ranking-for-november/.244741",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "業界",
-   "points": [
-    "Kingdom volume 81 ranks at #2, Daemons of the Shadow Realm volume 14 ranks at #3"
-   ],
-   "summary": "Kingdom volume 81 ranks at #2, Daemons of the Shadow Realm volume 14 ranks at #3",
-   "pick": false,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_e0b8b8366943",
-   "mod": "news",
-   "cat": "news",
-   "title": "Sword Art Online Creator Reki Kawahara on Adapting Devils' Crest Into an Anime",
-   "url": "https://www.animenewsnetwork.com/interview/2026-12-14/sword-art-online-creator-reki-kawahara-on-adapting-devils-crest-into-an-anime/.243740",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "\"[Some authors] deeply treasure their original work and don't want to change anything due to outside influences. However"
-   ],
-   "summary": "\"[Some authors] deeply treasure their original work and don't want to change anything due to outside influences. However, I don't really care about that.\"",
-   "pick": false,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_e22a8099d143",
-   "mod": "news",
-   "cat": "news",
-   "title": "Witch on the Holy Night: Part 3 Novel Tops Oricon's Light Novel Ranking for November",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-14/witch-on-the-holy-night-part-3-novel-tops-oricon-light-novel-ranking-for-november/.244742",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "小說",
-   "points": [
-    "Sword Art Online: Progressive volume 10 ranks at #2, The Angel Next Door Spoils Me Rotten: Mahiru Shiina Side spinoff no"
-   ],
-   "summary": "Sword Art Online: Progressive volume 10 ranks at #2, The Angel Next Door Spoils Me Rotten: Mahiru Shiina Side spinoff novel ranks at #3",
-   "pick": false,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_58672e7319dd",
-   "mod": "news",
-   "cat": "news",
-   "title": "Korean TV Series Kidnap Game Gets Webtoon Adaptation",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-14/korean-tv-series-kidnap-game-gets-webtoon-adaptation/.244767",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "漫畫",
-   "points": [
-    "Thriller series centers on series of kidnappings occurring simultaneously across 7 Asian cities"
-   ],
-   "summary": "Thriller series centers on series of kidnappings occurring simultaneously across 7 Asian cities",
-   "pick": false,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_c8e2addb3333",
-   "mod": "news",
-   "cat": "news",
-   "title": "Magical Buffs Anime Casts Ryōta Takeuchi, Niina Nakabayashi",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-14/magical-buffs-anime-casts-ryota-takeuchi-niina-nakabayashi/.244772",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "Takeuchi voices Hans, Nakabayashi voices Bettina in January 4 anime"
-   ],
-   "summary": "Takeuchi voices Hans, Nakabayashi voices Bettina in January 4 anime",
-   "pick": false,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_9f793ce98204",
-   "mod": "news",
-   "cat": "news",
-   "title": "Oblivion Battery Manga Goes on Hiatus, to Return on March 4",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-14/oblivion-battery-manga-goes-on-hiatus-to-return-on-march-4/.244761",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "漫畫",
-   "points": [
-    "Baseball manga launched in 2018; English simulpub started in June 2025"
-   ],
-   "summary": "Baseball manga launched in 2018; English simulpub started in June 2025",
-   "pick": false,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_f52d1ad378f3",
-   "mod": "news",
-   "cat": "news",
-   "title": "BREAKERS Performs Detective Conan Anime's New Opening Song",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-14/breakers-performs-detective-conan-anime-new-opening-song/.244759",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "New opening \"Luv never die\" debuts on January 9"
-   ],
-   "summary": "New opening \"Luv never die\" debuts on January 9",
-   "pick": false,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
-  },
-  {
-   "id": "news_edf701ff6fa5",
-   "mod": "news",
-   "cat": "news",
-   "title": "Next 3 Starter Pokémon Meet All 28 Previous Starter Pokémon at Airport",
-   "url": "https://www.animenewsnetwork.com/interest/2026-12-13/next-3-starter-pokemon-meet-all-28-previous-starter-pokemon-at-airport/.244744",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "業界",
-   "points": [
-    "Pokémon Winds/Waves starter trio make 1st appearance at Noto Airport"
-   ],
-   "summary": "Pokémon Winds/Waves starter trio make 1st appearance at Noto Airport",
-   "pick": false,
-   "added": "2026-12-14",
-   "updated": "2026-12-14"
   }
  ]
 }
