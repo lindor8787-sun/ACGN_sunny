@@ -1,9 +1,115 @@
 {
  "meta": {
-  "last_updated": "2026-12-18T16:12+08:00",
+  "last_updated": "2026-12-21T16:51+08:00",
   "seed": false
  },
  "items": [
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "Making It Safe to Speak Up About AI",
+   "url": "https://hbr.org/2026/12/making-it-safe-to-speak-up-about-ai",
+   "source": "Harvard Business Review",
+   "original": "HBS professor Amy Edmondson on how to ensure that fear doesn’t undermine your transformation efforts.",
+   "id": "en_7b18b11f629b",
+   "translation": "哈佛商學院教授艾美·艾德蒙森說明如何確保恐懼不會削弱企業轉型的成效。",
+   "points": [
+    "ensure that = 確保；保證",
+    "undermine efforts = 削弱努力；破壞成效",
+    "transformation efforts = 轉型舉措；轉型推動工作"
+   ],
+   "category": "商業詞彙",
+   "difficulty": "中級",
+   "dictWord": "undermine",
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "3 M&A Earnout Traps that Can Result in Litigation",
+   "url": "https://hbr.org/2026/12/3-ma-earnout-traps-that-can-result-in-litigation",
+   "source": "Harvard Business Review",
+   "original": "Research shows that legal issues typically arise from the language of the earnout clauses and in the way they are structured.",
+   "id": "en_3ef152aae6ff",
+   "translation": "研究顯示，法律爭議通常源自於盈利結算條款的措辭及其結構設計方式。",
+   "points": [
+    "research shows that = 研究顯示；研究表明",
+    "arise from = 源自於；由……引起",
+    "earnout clause = 盈利結算條款；獲利能力給付條款"
+   ],
+   "category": "商業詞彙",
+   "difficulty": "高級",
+   "dictWord": "earnout",
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "Leading in Your Second Language",
+   "url": "https://hbr.org/2026/12/leading-in-your-second-language",
+   "source": "Harvard Business Review",
+   "original": "Even experienced leaders can doubt themselves. Here are four mindset shifts you can make.",
+   "id": "en_f848c89abc97",
+   "translation": "即便是經驗豐富的領導者也可能會自我懷疑。以下是您可以進行的四種思維模式轉變。",
+   "points": [
+    "doubt oneself = 自我懷疑；缺乏自信",
+    "mindset shift = 心態轉變；思維模式轉換",
+    "make a shift = 做出改變；進行轉變"
+   ],
+   "category": "簡報英文",
+   "difficulty": "初級",
+   "dictWord": "mindset shift",
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜に鑑みて（にかんがみて）",
+   "level": "N1",
+   "category": "文法",
+   "original": "昨今の急激な為替変動および原材料価格の高騰に鑑み、誠に不本意ではございますが、製品価格の改定を実施させていただく運びとなりました。",
+   "translation": "鑑於近來匯率劇烈變動及原材料價格飆漲，敝司深感無奈，但仍不得不著手實施產品價格調整。",
+   "points": [
+    "【N1文法】接續為「名詞＋に鑑み（て）」，表示「考慮到～」、「鑑於～」的情況，多作為做出某項重大判斷或方針變更的前提依據，語氣極為莊重正式。",
+    "【商用場景】多用於官方公文、股東大會報告或向合作夥伴發布調漲價格、縮小業務規模、變更方針等重要決策時，說明其背後不得已的客觀因素。",
+    "【例句對照】市場環境の変化に鑑み、新規事業への投資計画を一旦見直すことといたしました。（鑑於市場環境的變化，我們決定暫時重新檢視新事業的投資計畫。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "鑑みる",
+   "id": "ja_34e434dd8634",
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜を機に（して）",
+   "level": "N2",
+   "category": "文法",
+   "original": "弊社はこのたび創立30周年を迎えることとなりました。これを機に、ロゴマークおよびコーポレートサイトを一新いたしましたので、ご案内申し上げます。",
+   "translation": "敝司於日前迎來創立30週年。藉此契機，我們全面更新了企業識別標誌（Logo）與官方網站，特此向各位報告。",
+   "points": [
+    "【N2文法】接續為「名詞／動詞辭書形＋の＋を機に（して）」，表示「以～為契機」、「趁著～的機會」，藉由前述事件促成後續新的發展、變革或具體行動。",
+    "【商用場景】廣泛應用於辦公室搬遷、公司週年紀念、人事交接或組織重組等商務書信中，向客戶傳達以此轉折點邁向新階段的積極態度。",
+    "【例句對照】オフィス移転を機に、ペーパーレス化を一層推進し、業務効率の向上を図る所存でございます。（藉由本次辦公室搬遷的契機，我們期許進一步推動無紙化作業，力求提升業務效率。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "機",
+   "id": "ja_52b1ec9898aa",
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
   {
    "mod": "lang",
    "cat": "en",
@@ -599,218 +705,6 @@
    "id": "ja_66aaaf8385a4",
    "added": "2026-12-15",
    "updated": "2026-12-15"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "Which Risks Deserve Your Attention?",
-   "url": "https://hbr.org/2026/12/which-risks-deserve-your-attention",
-   "source": "Harvard Business Review",
-   "original": "Too often companies shift their attention to uncertainties they can’t do much about, at the expense of core risk-management concerns.",
-   "id": "en_a56bca6dc889",
-   "translation": "企業往往過度將注意力轉移到自身無能為力的不確定性上，卻犧牲了核心的風險管理要務。",
-   "points": [
-    "shift attention to = 將注意力轉移至",
-    "at the expense of = 以……為代價；犧牲……",
-    "risk-management concerns = 風險管理關注事項／考量"
-   ],
-   "category": "報告撰寫",
-   "difficulty": "高級",
-   "dictWord": "at the expense of",
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "Use “Forensic Referencing” to Hire the Right Leader",
-   "url": "https://hbr.org/2026/12/use-forensic-referencing-to-hire-the-right-leader",
-   "source": "Harvard Business Review",
-   "original": "As AI makes soft skills both more important and more difficult to judge, this technique can help you assess how executives will actually lead under pressure.",
-   "id": "en_490e1f384e91",
-   "translation": "隨著人工智慧讓軟實力變得更重要也更難以評估，這項技巧能協助你評估高階主管在壓力下將如何實際領導。",
-   "points": [
-    "soft skills = 軟實力；非技術性能力",
-    "assess how = 評估……如何",
-    "under pressure = 在壓力之下"
-   ],
-   "category": "商業詞彙",
-   "difficulty": "中級",
-   "dictWord": "assess",
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "Why Aren’t Activist Investors Targeting Nvidia?",
-   "url": "https://hbr.org/2026/12/why-arent-activist-investors-targeting-nvidia",
-   "source": "Harvard Business Review",
-   "original": "Lessons for boards on when activist investors choose to apply pressure—and when they don’t.",
-   "id": "en_beeaa9b85c46",
-   "translation": "提供董事會的借鑑：積極型投資人何時會選擇施加壓力，又在何時不會。",
-   "points": [
-    "activist investors = 積極型投資人；行動主義投資人",
-    "apply pressure = 施加壓力",
-    "lessons for = 給……的經驗借鑑／教訓"
-   ],
-   "category": "商業詞彙",
-   "difficulty": "中級",
-   "dictWord": "activist investors",
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "4 Mistakes to Avoid When Launching a Breakthrough Product",
-   "url": "https://hbr.org/2026/12/4-mistakes-to-avoid-when-launching-a-breakthrough-product",
-   "source": "Harvard Business Review",
-   "original": "First, don’t confuse early adopters with the broader market.",
-   "id": "en_37b54e76e89d",
-   "translation": "首先，切勿將早期採用者與更廣泛的整體市場混為一談。",
-   "points": [
-    "confuse A with B = 把A與B混淆／混為一談",
-    "early adopters = 早期採用者；先期採用者",
-    "broader market = 更廣大的市場；整體市場"
-   ],
-   "category": "簡報英文",
-   "difficulty": "初級",
-   "dictWord": "early adopters",
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜相まって",
-   "level": "N1",
-   "category": "ビジネス",
-   "original": "徹底したコスト削減と海外市場での需要拡大が相まって、当期の営業利益は過去最高を記録いたしました。",
-   "translation": "徹底的成本削減再加上海外市場需求的擴大，本期營業利益創下了歷史新高。",
-   "points": [
-    "【N1文法】前接名詞，以「AとBとが相まって」或「AがBと相まって」的形式，表示多個因素相互結合、加乘影響，產生了更顯著的正面或負面結果。",
-    "【商用場景】常用於財報會議、業績報告或市場分析簡報中，向主管、客戶或股東客觀且具說服力地說明達成成果或營運變化的多元驅動因素。",
-    "【例句對照】円安の追い風とインバウンド需要の回復が相まって、ホテル事業の収益が大幅に改善いたしました。（日圓貶值的順風加上訪日觀光需求回溫，飯店事業的收益大幅改善。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "相まる",
-   "id": "ja_ec9491b16e10",
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜折（に）",
-   "level": "N2",
-   "category": "ビジネス",
-   "original": "ご多忙の折、大変恐縮ではございますが、添付の契約書をご確認いただけますと幸いに存じます。",
-   "translation": "百忙之中十分冒昧，若您能撥冗確認隨信附上的合約書，將不勝感激。",
-   "points": [
-    "【N2文法】前接名詞＋「の」、動詞連體形或形容詞，意思為「……之際」或「……的時候」，相較於口語的「〜とき」，語氣更為正式且具商務書面感。",
-    "【商用場景】極常出現在商務 Email 或公文的開頭與結尾，多搭配「ご多忙の折（百忙之中）」、「寒冷の折（寒冬之際）」等體恤對方的客套話與請託事項。",
-    "【例句對照】東京へお越しの折には、ぜひ弊社オフィスにもお立ち寄りください。（您來到東京之際，請務必順道造訪弊公司辦公室。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "折",
-   "id": "ja_6d19dfc4ef4c",
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "Innovation Summit 2026: IDEO’s Mike Peng on How to Lead Innovation",
-   "url": "https://hbr.org/podcast/2026/12/innovation-summit-2026-ideos-mike-peng-on-how-to-lead-innovation",
-   "source": "Harvard Business Review",
-   "original": "A conversation with the leader of a global design consultancy on how to empower experimentation and create the conditions for success.",
-   "id": "en_08f1f06d321d",
-   "translation": "與全球設計顧問公司領導人的對談，探討如何賦予團隊嘗試創新的權限，並打造邁向成功的有利條件。",
-   "points": [
-    "empower experimentation = 授權團隊大膽嘗試與創新",
-    "create the conditions for = 為…創造有利條件/奠定基礎",
-    "design consultancy = 設計顧問諮詢公司"
-   ],
-   "category": "商業詞彙",
-   "difficulty": "中級",
-   "dictWord": "empower",
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "The future of Vietnam’s coffee",
-   "url": "http://www.bbc.co.uk/programmes/p0psgn8p",
-   "source": "BBC Learning English",
-   "original": "Climate change is having an effect on all coffee growers, including those in Vietnam, and it may end up changing the type of coffee beans we make our coffee from.",
-   "id": "en_615fa4bd5f8d",
-   "translation": "氣候變遷正對所有咖啡種植者帶來衝擊，包括越南的農戶，且最終可能改變我們製作咖啡所使用的咖啡豆品種。",
-   "points": [
-    "have an effect on = 對…產生影響/帶來衝擊",
-    "end up doing = 最終演變成…/結果落得…",
-    "coffee growers = 咖啡種植業者/農戶"
-   ],
-   "category": "報告撰寫",
-   "difficulty": "中級",
-   "dictWord": "end up",
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜ていただければ幸いです",
-   "level": "N2",
-   "category": "ビジネス",
-   "original": "ご多忙のところ大変恐縮ですが、添付の企画書をご確認いただければ幸いです。",
-   "translation": "百忙之中冒昧打擾，若您能撥冗確認隨信附上的企劃書，將不勝感激。",
-   "points": [
-    "【N2文法】接續動詞「て形」，是「〜てもらえると嬉しい」的高級商務敬語表現，用於委婉向對方提出請求或表達期待。",
-    "【商用場景】撰寫商務 Email 時極為常用，向客戶或長官委託確認資料、回信或提供回饋時使用，語氣謙遜有禮且不帶強迫感。",
-    "【例句對照】日程のご都合がつかない場合は、明日までにご連絡いただければ幸いです。（若您的行程有所不便，還請於明日之前與我們聯絡。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "幸い",
-   "id": "ja_bedf4966105a",
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜の上で",
-   "level": "N2",
-   "category": "文法",
-   "original": "社内で慎重に検討いたしました上で、来週月曜日までに正式な回答を差し上げます。",
-   "translation": "在公司內部審慎研議之後，我們將於下週一之前給予正式回覆。",
-   "points": [
-    "【N2文法】接於「動詞た形」或「名詞＋の」之後，表示「在完成前述動作或既定程序的前提下，再進行後續動作」。",
-    "【商用場景】商務溝通、合約簽署或重大決策流程中，向客戶說明後續步驟時必備，強調並非草率決定，而是經過嚴謹評估或確認。",
-    "【例句對照】契約書の内容を十分にご確認の上、ご署名とご捺印をお願い申し上げます。（請您在充分確認合約內容後，再予以簽名並蓋章。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "上",
-   "id": "ja_86d5f1769028",
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
   }
  ]
 }
