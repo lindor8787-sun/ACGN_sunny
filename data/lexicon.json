@@ -1,9 +1,39 @@
 {
  "updated": {
-  "fam": "2026-12-17",
-  "jlpt": "2026-12-17"
+  "fam": "2026-12-23",
+  "jlpt": "2026-12-23"
  },
  "fam": [
+  {
+   "r": [
+    "mitigate",
+    "mitigation",
+    "mitigated",
+    "—",
+    "mitigate risk 降低風險"
+   ],
+   "added": "2026-12-23"
+  },
+  {
+   "r": [
+    "cultivate",
+    "cultivation",
+    "cultivated",
+    "—",
+    "cultivate relationships 培養關係"
+   ],
+   "added": "2026-12-23"
+  },
+  {
+   "r": [
+    "benchmark",
+    "benchmark/benchmarking",
+    "benchmarked",
+    "—",
+    "industry benchmark 行業基準"
+   ],
+   "added": "2026-12-23"
+  },
   {
    "r": [
     "promote",
@@ -663,6 +693,12 @@
    }
   ],
   "N2": [
+   {
+    "g": "〜ざるを得ない",
+    "m": "不得不……，只好……",
+    "ex": "予算が限られているため、今回の計画は変更せざるを得ません。",
+    "added": "2026-12-23"
+   },
    {
     "g": "〜に先立って",
     "m": "在……之前、預先",

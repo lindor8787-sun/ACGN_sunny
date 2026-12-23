@@ -1,9 +1,112 @@
 {
  "meta": {
-  "last_updated": "2026-12-22T16:54+08:00",
+  "last_updated": "2026-12-23T17:05+08:00",
   "seed": false
  },
  "items": [
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "Losing the Career You Love",
+   "url": "https://hbr.org/2026/12/losing-the-career-you-love",
+   "source": "Harvard Business Review",
+   "original": "It brings a particularly desolate feeling of grief.",
+   "id": "en_2ba5a547c0f0",
+   "translation": "這帶來了一種格外淒涼的悲痛感。",
+   "points": [
+    "bring a feeling of = 帶來...的感覺",
+    "particularly desolate = 格外淒涼、極度孤寂",
+    "feeling of grief = 悲痛感、深沉的悲傷"
+   ],
+   "category": "商業詞彙",
+   "difficulty": "高級",
+   "dictWord": "desolate",
+   "added": "2026-12-23",
+   "updated": "2026-12-23"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "Think Scientifically. Act with Confidence.",
+   "url": "https://hbr.org/2026/12/think-scientifically-act-with-confidence",
+   "source": "Harvard Business Review",
+   "original": "An HBR Executive Masterclass with HBS professor Stefan Thomke.",
+   "id": "en_5cdd6ba4ccfa",
+   "translation": "一場由哈佛商學院教授 Stefan Thomke 主講的《哈佛商業評論》高階主管大師班。",
+   "points": [
+    "executive masterclass = 高階主管大師班",
+    "with professor = 由...教授主講",
+    "business school = 商學院"
+   ],
+   "category": "商業詞彙",
+   "difficulty": "初級",
+   "dictWord": "masterclass",
+   "added": "2026-12-23",
+   "updated": "2026-12-23"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "What Does AI Really Mean for SaaS Companies?",
+   "url": "https://hbr.org/2026/12/what-does-ai-really-mean-for-saas-companies",
+   "source": "Harvard Business Review",
+   "original": "Research on where legacy firms still have an advantage—and where they don’t.",
+   "id": "en_e494b13685c1",
+   "translation": "針對傳統企業在哪些面向仍具備優勢、又在哪些面向處於劣勢的相關研究。",
+   "points": [
+    "research on = 針對...的研究",
+    "legacy firms = 傳統企業、老牌公司",
+    "have an advantage = 擁有優勢、具備優勢"
+   ],
+   "category": "商業詞彙",
+   "difficulty": "中級",
+   "dictWord": "legacy firms",
+   "added": "2026-12-23",
+   "updated": "2026-12-23"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "How a Family Business Passed the Torch to Its First Non-Family CEO",
+   "url": "https://hbr.org/podcast/2026/12/how-a-family-business-passed-the-torch-to-its-first-non-family-ceo",
+   "source": "Harvard Business Review",
+   "original": "A look into how Egyptian rugmaker Oriental Weavers navigated succession, global crises, and appointing its first outside CEO.",
+   "id": "en_f54a7c598386",
+   "translation": "深入探討埃及地毯製造商 Oriental Weavers 如何因應接班傳承、全球危機，並任命其首位外部執行長。",
+   "points": [
+    "a look into = 深入探討、檢視",
+    "navigate succession = 妥善因應接班傳承",
+    "appoint an outside CEO = 任命外部執行長"
+   ],
+   "category": "商業詞彙",
+   "difficulty": "高級",
+   "dictWord": "succession",
+   "added": "2026-12-23",
+   "updated": "2026-12-23"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜にほかならない",
+   "level": "N1",
+   "category": "文法",
+   "original": "今回のプロジェクト成功は、チーム全員の努力の賜物にほかならない。",
+   "translation": "這次專案的成功，正是全體團隊努力的結晶。",
+   "points": [
+    "【N1文法】表示「正是……」、「無非是……」，強烈斷定某事是唯一的理由或本質。",
+    "【商用場景】適用於年終致詞、專案結案報告或對合作夥伴表達謝意時，強調關鍵因素或核心價值。",
+    "【例句對照】この決定は会社全体の将来を見据えた判断にほかならない。（這項決定正是著眼於公司全體未來的判斷。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "にほかならない",
+   "id": "ja_883d41b4d2ac",
+   "added": "2026-12-23",
+   "updated": "2026-12-23"
+  },
   {
    "mod": "lang",
    "cat": "en",
@@ -662,178 +765,6 @@
    "id": "ja_69a6458b7974",
    "added": "2026-12-16",
    "updated": "2026-12-16"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "Is Fear Undermining Your AI Transformation?",
-   "url": "https://hbr.org/2026/12/is-fear-undermining-your-ai-transformation",
-   "source": "Harvard Business Review",
-   "original": "An HBR Executive Live conversation with HBS professor Amy C. Edmondson.",
-   "id": "en_fb12be47fef7",
-   "translation": "與哈佛商學院艾美·艾德蒙森（Amy C. Edmondson）教授進行的一場《哈佛商業評論》高階主管現場對談。",
-   "points": [
-    "executive live = 高階主管現場直播活動",
-    "conversation with = 與…進行對話或專訪",
-    "HBR / HBS = 哈佛商業評論／哈佛商學院（商業常見簡稱）"
-   ],
-   "category": "會議英文",
-   "difficulty": "初級",
-   "dictWord": "executive",
-   "added": "2026-12-15",
-   "updated": "2026-12-15"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "AI Is the Wrong Tool for Parsing Employee Feedback",
-   "url": "https://hbr.org/2026/12/ai-is-the-wrong-tool-for-parsing-employee-feedback",
-   "source": "Harvard Business Review",
-   "original": "Asking AI to summarize employee concerns sets HR leaders up to misinterpret important data.",
-   "id": "en_112a0c09d299",
-   "translation": "要求人工智慧摘要員工的顧慮，會讓人力資源主管面臨誤判重要數據的風險。",
-   "points": [
-    "set someone up to = 使某人陷入…的處境（常指不利情況）",
-    "summarize concerns = 彙整／摘要各項顧慮或意見",
-    "misinterpret data = 誤判／曲解數據"
-   ],
-   "category": "商業詞彙",
-   "difficulty": "中級",
-   "dictWord": "misinterpret",
-   "added": "2026-12-15",
-   "updated": "2026-12-15"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "How CEOs Can Tell They’re Losing the Board’s Confidence",
-   "url": "https://hbr.org/2026/12/how-ceos-can-tell-theyre-losing-the-boards-confidence",
-   "source": "Harvard Business Review",
-   "original": "Boards rarely turn against a leader overnight. Understanding how directors’ confidence erodes can help leaders recognize the warning signs.",
-   "id": "en_75bab13e0fa1",
-   "translation": "董事會鮮少會在一夜之間背棄領導者。了解董事們的信任是如何逐漸流失，有助於領導者及早察覺警訊。",
-   "points": [
-    "turn against = 轉而反對／背棄",
-    "confidence erodes = 信任／信心逐漸瓦解或流失",
-    "warning signs = 警訊／徵兆"
-   ],
-   "category": "商用慣用語",
-   "difficulty": "高級",
-   "dictWord": "erode",
-   "added": "2026-12-15",
-   "updated": "2026-12-15"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜かたがた",
-   "level": "N1",
-   "category": "ビジネス",
-   "original": "新任のご挨拶かたがた、貴社へお伺いしたく存じます。",
-   "translation": "想藉由向您進行新任到職問候的機會，順道拜訪貴公司。",
-   "points": [
-    "【N1文法】接續為「名詞＋かたがた」，表示在進行某個主要行為的同時順便兼顧另一件事，語氣極為正式典雅。",
-    "【商用場景】常用於拜訪客戶或正式書信往來中，特別適用於「致意兼拜訪」、「致謝兼報告」等公務交際場合。",
-    "【例句對照】先日のお礼かたがた、プロジェクトの進捗報告にお伺いいたしました。（藉由前些日子向您道謝的機會，順道前來報告專案進度。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "かたがた",
-   "id": "ja_8be210425be6",
-   "added": "2026-12-15",
-   "updated": "2026-12-15"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜いただきたく存じます",
-   "level": "N2",
-   "category": "敬語",
-   "original": "添付の提案書をご確認いただき、ご検討いただきたく存じます。",
-   "translation": "請您確認隨信附上的提案書，並懇請惠予研議。",
-   "points": [
-    "【N2文法】由「動詞て形＋いただく（謙讓語）＋たく存じます（思います的丁重語）」構成，委婉且客氣地請求對方採取某行動。",
-    "【商用場景】商務電子郵件中提出重要委託、文件審閱或請求協助時的必備句型，能避免直接命令感並展現高度敬意。",
-    "【例句對照】本件のスケジュールに関しまして、何卒ご理解とご協力をいただきたく存じます。（關於本案的時程安排，懇請務必理解並惠予協助。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "いただく",
-   "id": "ja_9457a3bfebb0",
-   "added": "2026-12-15",
-   "updated": "2026-12-15"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "When AI Is (and Isn’t) the Right Tool for Understanding Employee Feedback",
-   "url": "https://hbr.org/2026/12/when-ai-is-and-isnt-the-right-tool-for-understanding-employee-feedback",
-   "source": "Harvard Business Review",
-   "original": "Asking AI to summarize employee concerns sets HR leaders up to misinterpret important data.",
-   "id": "en_739315aa1d4c",
-   "translation": "要求人工智慧統整員工關切的議題，會使人資主管面臨誤讀重要數據的風險。",
-   "points": [
-    "set someone up to = 使某人容易陷入（特定處境）",
-    "employee concerns = 員工關切的議題／員工心聲",
-    "misinterpret data = 誤判數據／曲解資料"
-   ],
-   "category": "報告撰寫",
-   "difficulty": "中級",
-   "dictWord": "misinterpret",
-   "added": "2026-12-15",
-   "updated": "2026-12-15"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜を踏まえ（て）",
-   "level": "N2",
-   "category": "ビジネス",
-   "original": "先日のミーティングでのご指摘を踏まえ、企画書の内容を一部修正いたしました。",
-   "translation": "根據日前會議中的指教，我們已修正了企劃書的部分內容。",
-   "points": [
-    "【N2文法】接在名詞後，表示「以……為依據、基礎或參考」來進行後續動作，多帶有經過深思熟慮後採納該要素的語感。",
-    "【商用場景】向上司或客戶回報進度時極為常用，用來強調自己充分考量了先前的建議、客戶意見或市場調查數據後所做的改善。",
-    "【例句對照】アンケート結果を踏まえまして、新商品のプロモーション戦略を見直す予定です。（我們預計將根據問卷調查的結果，重新檢討新產品的行銷推廣策略。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "踏まえる",
-   "id": "ja_31f338cc9481",
-   "added": "2026-12-15",
-   "updated": "2026-12-15"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "お／ご〜願えますでしょうか",
-   "level": "N3",
-   "category": "敬語",
-   "original": "お忙しいところ大変恐縮ですが、添付の書類をご確認願えますでしょうか。",
-   "translation": "百忙之中非常不好意思，能否請您確認隨信附上的文件呢？",
-   "points": [
-    "【N3文法】句型為「お＋和語動詞ます形」或「ご＋漢語名詞」搭配「願えますでしょうか」，是商業日文中委婉請求對方的經典句型，比「てください」更加客氣且尊重對方的排程。",
-    "【商用場景】撰寫商務電子郵件時請求對方審閱、回覆或提供協助的必備金句，能營造出替對方著想、不強加壓力的專業專業形象。",
-    "【例句對照】恐れ入りますが、明日の正午までにご返信願えますでしょうか。（非常不好意思，能否請您在明天中午前給予回覆呢？）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "願う",
-   "id": "ja_66aaaf8385a4",
-   "added": "2026-12-15",
-   "updated": "2026-12-15"
   }
  ]
 }
