@@ -1,9 +1,115 @@
 {
  "meta": {
-  "last_updated": "2026-12-23T17:05+08:00",
+  "last_updated": "2026-12-24T00:40+08:00",
   "seed": false
  },
  "items": [
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "The B2B Acquisition Tactics Fraying Customer Trust",
+   "url": "https://hbr.org/2026/12/the-b2b-acquisition-tactics-fraying-customer-trust",
+   "source": "Harvard Business Review",
+   "original": "Stop sending sales pitches to existing customers. Start helping them solve their post-purchase challenges instead.",
+   "id": "en_95b4afa1e693",
+   "translation": "停止向現有客戶發送業務推銷話術。相反地，開始協助他們解決購買後所面臨的難題。",
+   "points": [
+    "sales pitch = 業務推銷、推銷說詞",
+    "existing customers = 既有客戶、現有顧客",
+    "post-purchase challenges = 售後挑戰、售後遇到的難題"
+   ],
+   "category": "商業詞彙",
+   "difficulty": "中級",
+   "dictWord": "sales pitch",
+   "added": "2026-12-24",
+   "updated": "2026-12-24"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "Our Favorite Management Tips of 2026",
+   "url": "https://hbr.org/2026/12/our-favorite-management-tips-of-2026",
+   "source": "Harvard Business Review",
+   "original": "Ten picks from one of HBR’s most popular newsletters.",
+   "id": "en_01b4281689fc",
+   "translation": "精選自《哈佛商業評論》最受歡迎電子報之一的十項建議。",
+   "points": [
+    "picks = 精選項目、挑選出的推薦",
+    "popular newsletters = 熱門電子報、受歡迎的產業通訊",
+    "one of = ……之中其一"
+   ],
+   "category": "報告撰寫",
+   "difficulty": "初級",
+   "dictWord": "newsletter",
+   "added": "2026-12-24",
+   "updated": "2026-12-24"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "Best of IdeaCast: The Right Way to Form New Habits",
+   "url": "https://hbr.org/podcast/2026/12/best-of-ideacast-the-right-way-to-form-new-habits",
+   "source": "Harvard Business Review",
+   "original": "Entrepreneur and author James Clear talks about how big, impressive, achievements are made with a series of small steps.",
+   "id": "en_ed72908b4139",
+   "translation": "創業家兼作家詹姆斯・克利爾探討如何透過一連串循序漸進的微小步驟，累積出令人驚豔的重大成就。",
+   "points": [
+    "impressive achievements = 令人矚目的成就、卓越表現",
+    "a series of = 一連串的、一系列的",
+    "small steps = 微小步驟、漸進的作為"
+   ],
+   "category": "商用慣用語",
+   "difficulty": "中級",
+   "dictWord": "impressive",
+   "added": "2026-12-24",
+   "updated": "2026-12-24"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜を踏まえて（〜をふまえて）",
+   "level": "N2",
+   "category": "ビジネス",
+   "original": "先日の打ち合わせでいただいたご意見を踏まえ、企画書の修正案を作成いたしましたので、ご確認いただけますでしょうか。",
+   "translation": "考量到前幾天會議中各位所提出的意見，我們已製作了企劃書的修改方案，是否能請您確認一下呢？",
+   "points": [
+    "【N2文法】接在名詞後方，表示「以～為依據或前提」來思考、判斷或採取後續行動。語氣客觀且具邏輯性。",
+    "【商用場景】極常用於會議記錄後的跟進（Follow-up）或彙整客戶回饋後調整提案時，能展現出團隊重視對方意見並迅速應對的專業態度。",
+    "【例句對照】今回の市場調査の結果を踏まえ、ターゲット層の見直しを進めてまいります。（我們將根據這次市場調查的結果，著手重新評估目標客群。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "踏まえる",
+   "id": "ja_08ec8e97a7b5",
+   "added": "2026-12-24",
+   "updated": "2026-12-24"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜にあたり／〜にあたって",
+   "level": "N2",
+   "category": "文法",
+   "original": "新システムの導入にあたり、各部門の担当者様向けに操作説明会を実施いたします。",
+   "translation": "在導入新系統之際，我們將針對各部門負責人舉辦操作說明會。",
+   "points": [
+    "【N2文法】接續動詞辭書形或名詞，表示「在面臨～的重要時刻、準備進行～之際」，具有正式且積極迎接該事件的鄭用語氣。",
+    "【商用場景】多用於重大專案啟動、新制度上路、簽約儀式或致詞演講等正式商務場合，用以帶出該階段所需進行的準備或注意事項。",
+    "【例句對照】新規事業の立ち上げにあたっては、関係部署間の緊密な連携が不可欠です。（在開拓新事業之際，跨部門之間的緊密協作是不可或缺的。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "あたる",
+   "id": "ja_b03c52f96ee3",
+   "added": "2026-12-24",
+   "updated": "2026-12-24"
+  },
   {
    "mod": "lang",
    "cat": "en",
@@ -639,132 +745,6 @@
    "id": "ja_6e263b8688ab",
    "added": "2026-12-17",
    "updated": "2026-12-17"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "How “Identity Intelligence” Can Solve a Perennial Data Problem",
-   "url": "https://hbr.org/2026/12/how-identity-intelligence-can-solve-a-perennial-data-problem",
-   "source": "Harvard Business Review",
-   "original": "Here’s how to build a system that can find out.",
-   "id": "en_eb7460b8ba3f",
-   "translation": "以下說明如何建立一個能夠查明真相的系統。",
-   "points": [
-    "Here’s how to = 以下說明如何……（簡報或報告開場常用語）",
-    "build a system = 建立系統或機制",
-    "find out = 查明、找出答案"
-   ],
-   "category": "簡報英文",
-   "difficulty": "初級",
-   "dictWord": "find out",
-   "added": "2026-12-16",
-   "updated": "2026-12-16"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "Buried in “Time Confetti”",
-   "url": "https://hbr.org/2026/12/buried-in-time-confetti",
-   "source": "Harvard Business Review",
-   "original": "New research shows that workers switch between apps an average of 940 times a day.",
-   "id": "en_4239f8b729fd",
-   "translation": "最新研究顯示，上班族平均每天在應用程式之間切換高達 940 次。",
-   "points": [
-    "research shows that = 研究顯示（商務報告引述數據常用句型）",
-    "switch between = 在……之間切換",
-    "an average of = 平均達到……"
-   ],
-   "category": "報告撰寫",
-   "difficulty": "中級",
-   "dictWord": "switch between",
-   "added": "2026-12-16",
-   "updated": "2026-12-16"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "Grieving a Career You No Longer Have",
-   "url": "https://hbr.org/2026/12/grieving-a-career-you-no-longer-have",
-   "source": "Harvard Business Review",
-   "original": "Seven questions to help you make sense of the past and figure out what’s next.",
-   "id": "en_7fb79fa6471f",
-   "translation": "七個問題幫助您釐清過去的脈絡，並規劃下一步的方向。",
-   "points": [
-    "make sense of = 釐清、理解（複雜情勢）",
-    "figure out = 想出、弄清楚",
-    "what’s next = 接續的下一步、未來的規劃"
-   ],
-   "category": "商用慣用語",
-   "difficulty": "中級",
-   "dictWord": "make sense of",
-   "added": "2026-12-16",
-   "updated": "2026-12-16"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "How Chatbots Can Build Brand Loyalty—or Break It",
-   "url": "https://hbr.org/podcast/2026/12/how-chatbots-can-build-brand-loyalty-or-break-it",
-   "source": "Harvard Business Review",
-   "original": "A conversation with Harvard Business School’s Julian De Freitas about how companies can build better AI companions for customers.",
-   "id": "en_df066f73c123",
-   "translation": "專訪哈佛商學院的朱利安．德弗雷塔斯，深入探討企業如何為客戶打造更優質的 AI 互動工具。",
-   "points": [
-    "a conversation with = 與……的深度訪談或對話",
-    "build for = 為……打造或建立",
-    "AI companions = 人工智慧虛擬夥伴或互動助手"
-   ],
-   "category": "商業詞彙",
-   "difficulty": "高級",
-   "dictWord": "companions",
-   "added": "2026-12-16",
-   "updated": "2026-12-16"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜を皮切りに（して）／〜を皮切りとして",
-   "level": "N1",
-   "category": "ビジネス",
-   "original": "東京本社での発表会を皮切りに、全国の支社を回る新製品のプロモーションツアーを開始いたします。",
-   "translation": "以東京總公司的發表會為開端，我們將展開巡迴全國分公司的新產品宣傳之旅。",
-   "points": [
-    "【N1文法】表示以某個事件為起點，隨後類似或相關的行動接連不斷地展開。通常用於大規模的活動或計畫。",
-    "【商用場景】常用於企業的新產品發表、巡迴展覽、業務擴展或系列專案的正式啟動宣告。",
-    "【例句對照】今回のプロジェクトの成功を皮切りに、海外市場への進出を本格化させる方針だ。"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "皮切り",
-   "id": "ja_88adde093bd8",
-   "added": "2026-12-16",
-   "updated": "2026-12-16"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜を免れない",
-   "level": "N1",
-   "category": "文法",
-   "original": "今回のシステム障害により、顧客からの信頼低下は免れない状況となっております。",
-   "translation": "由於這次的系統故障，客戶信任度下滑的情況是無法避免的。",
-   "points": [
-    "【N1文法】表示無論如何都逃避不了、無法避免某種不好的結果或責任。",
-    "【商用場景】常用於向上司、客戶或董事會報告負面狀況、經營危機或承認失誤時，客觀且嚴肅地表達無可避免的損失與影響。",
-    "【例句對照】このままでは、今期の減益は免れない見通しです。"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "免れる",
-   "id": "ja_69a6458b7974",
-   "added": "2026-12-16",
-   "updated": "2026-12-16"
   }
  ]
 }
