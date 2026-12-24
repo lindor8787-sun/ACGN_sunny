@@ -1,9 +1,115 @@
 {
  "meta": {
-  "last_updated": "2026-12-24T16:49+08:00",
+  "last_updated": "2026-12-25T00:25+08:00",
   "seed": false
  },
  "items": [
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "When Hedging Makes Marketing Language More Persuasive",
+   "url": "https://hbr.org/2026/12/when-hedging-makes-marketing-language-more-persuasive",
+   "source": "Harvard Business Review",
+   "original": "Based on an analysis of 4.7 million Amazon reviews.",
+   "id": "en_4c65400e50ae",
+   "translation": "根據對 470 萬則亞馬遜評論的分析。",
+   "points": [
+    "based on = 根據／基於",
+    "an analysis of = 對……的分析",
+    "customer reviews = 顧客評論／評價"
+   ],
+   "category": "報告撰寫",
+   "difficulty": "中級",
+   "dictWord": "analysis",
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "The 10 Most Popular HBR Articles of 2026",
+   "url": "https://hbr.org/2026/12/the-10-most-popular-hbr-articles-of-2026",
+   "source": "Harvard Business Review",
+   "original": "A look back at what mattered most to business leaders this year.",
+   "id": "en_266a0b5104fb",
+   "translation": "回顧今年對企業領袖而言最至關重要的事情。",
+   "points": [
+    "a look back at = 回顧／檢視過去",
+    "matter most = 最至關重要／最關鍵",
+    "business leaders = 企業領袖／商業決策者"
+   ],
+   "category": "報告撰寫",
+   "difficulty": "中級",
+   "dictWord": "matter",
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "What makes a good gift?",
+   "url": "http://www.bbc.co.uk/programmes/p0pvfs6d",
+   "source": "BBC Learning English",
+   "original": "Do you prefer to get a present you've asked for, or a surprise?",
+   "id": "en_b4345b391eb7",
+   "translation": "你比較偏好收到自己指名想要的禮物，還是驚喜？",
+   "points": [
+    "prefer to = 偏好／比較喜歡",
+    "ask for = 要求／指名要",
+    "receive a gift = 收到禮物"
+   ],
+   "category": "人脈拓展",
+   "difficulty": "初級",
+   "dictWord": "prefer",
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜た上で／〜の上（で）",
+   "level": "N2",
+   "category": "文法",
+   "original": "社内で慎重に検討いたしました上で、来週初めにあらためてご連絡申し上げます。",
+   "translation": "我們在公司內部審慎評估之後，將於下週初再次向您聯絡。",
+   "points": [
+    "【N2文法】接續動詞過去式（た形）或「名詞＋の」，表示「先做好前項的準備或確認後，才進行後項動作」。強調前項是後續行為不可或缺的前提。",
+    "【商用場景】商務溝通中極常出現，用於向客戶或主管表達「需要內部商議、確認資料或請示主管後才能給出正式答覆」，展現嚴謹且專業的工作態度。",
+    "【例句對照】添付の契約書案をご確認の上、修正点などがございましたらご指示いただけますでしょうか。（請您確認附件的合約草案後，若有需要修改之處，還請不吝指示。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "上（うえ）",
+   "id": "ja_1e776674aefe",
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜ていただけますと幸いです",
+   "level": "N3",
+   "category": "敬語",
+   "original": "お忙しいところ大変恐縮ですが、今週金曜日までにご返答いただけますと幸いです。",
+   "translation": "在您百忙之中冒昧打擾，若能於本週五前收到您的回覆，將不勝感激。",
+   "points": [
+    "【N3文法】由謙讓表達「〜ていただく（請對方做某事）」加上假設條件「と」與「幸いです（我很榮幸／深感高興）」結合而成，屬於委婉提出委託或請求的敬語形式。",
+    "【商用場景】商務電子郵件中使用頻率極高的結尾請託句。相較於指示意味濃厚的「〜てください」，此句型能給予對方思考與安排的空間，禮貌且不失尊重。",
+    "【例句對照】修正済みの企画書を添付いたしましたので、ご査収いただけますと幸いです。（已隨信附上修改後的企劃書，敬請查收。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "幸い（さいわい）",
+   "id": "ja_a50efaa4f93a",
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
+  },
   {
    "mod": "lang",
    "cat": "en",
@@ -559,238 +665,6 @@
    "id": "ja_9d33bb14a01b",
    "added": "2026-12-18",
    "updated": "2026-12-18"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "Research: Feedback Can Backfire When It’s Too Specific",
-   "url": "https://hbr.org/2026/12/research-feedback-can-backfire-when-its-too-specific",
-   "source": "Harvard Business Review",
-   "original": "A study of 1,718 white-collar workers found that being too detailed about employees’ weaknesses can hinder their development.",
-   "id": "en_35ea0c8845f9",
-   "translation": "一項針對 1,718 名白領員工的研究發現，過於詳細指責員工的缺點反而會阻礙他們的發展。",
-   "points": [
-    "white-collar workers = 白領上班族／內勤工作者",
-    "hinder one's development = 阻礙某人的發展",
-    "be detailed about = 對……描述得非常詳盡"
-   ],
-   "category": "商業詞彙",
-   "difficulty": "中級",
-   "dictWord": "hinder",
-   "added": "2026-12-17",
-   "updated": "2026-12-17"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "Companies Can’t Just Adopt AI. They Need to Rethink How They’re Organized.",
-   "url": "https://hbr.org/2026/12/companies-cant-just-adopt-ai-they-need-to-rethink-how-theyre-organized",
-   "source": "Harvard Business Review",
-   "original": "Apple, Haier, and Bayer offer three different models.",
-   "id": "en_6aae180595db",
-   "translation": "蘋果、海爾與拜耳提供了三種截然不同的運作模式。",
-   "points": [
-    "offer a model = 提供典範／展現經營模式",
-    "different models = 不同的架構／多元的模式",
-    "role model = 模範／榜樣"
-   ],
-   "category": "簡報英文",
-   "difficulty": "初級",
-   "dictWord": "model",
-   "added": "2026-12-17",
-   "updated": "2026-12-17"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "The Comments on Your Social Media Ads Are Costing You Money",
-   "url": "https://hbr.org/2026/12/the-comments-on-your-social-media-ads-are-costing-you-money",
-   "source": "Harvard Business Review",
-   "original": "Treat comment moderation as part of paid media performance.",
-   "id": "en_9ad482091e4a",
-   "translation": "請將社群留言管理視為付費媒體成效的一環。",
-   "points": [
-    "treat A as B = 將 A 視為 B",
-    "comment moderation = 留言管理／評論審核",
-    "paid media performance = 付費廣告效益／付費媒體表現"
-   ],
-   "category": "商業詞彙",
-   "difficulty": "中級",
-   "dictWord": "moderation",
-   "added": "2026-12-17",
-   "updated": "2026-12-17"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜かねます",
-   "level": "N2",
-   "category": "ビジネス",
-   "original": "誠に恐れ入りますが、弊社の規定上、個別の契約条件の変更には応じかねます。",
-   "translation": "非常抱歉，礙於敝司的規定，我們難以配合個別合約條件的變更。",
-   "points": [
-    "【N2文法】接在動詞連用形（去ます形）之後，表示「在立場上或心理上難以做到」。商務上用來委婉拒絕對方的要求，避免直接使用「できません」而顯得生硬失禮。",
-    "【商用場景】常用於商務書信、合約談判或客服應對中，當必須婉拒對方的殺價、交期縮短或特例申請時，是日本職場必備的柔性拒絕表達。",
-    "【例句對照】個人情報保護の観点から、現時点では詳細な情報をお答えいたしかねます。（基於個人資料保護的考量，現階段我們難以提供詳細資訊。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "かねる",
-   "id": "ja_58987d3fe3db",
-   "added": "2026-12-17",
-   "updated": "2026-12-17"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜あっての",
-   "level": "N1",
-   "category": "文法",
-   "original": "弊社が創立50周年を迎えられましたのも、ひとえにお客様のご愛顧あってのことでございます。",
-   "translation": "敝公司能夠迎來創立50週年，完全是仰賴各位客戶長久以來的愛護與支持。",
-   "points": [
-    "【N1文法】接續為「名詞＋あっての＋名詞」，表示「正因為有了A的存在，B才得以成立」，強調前項是後項不可或缺的根本前提或決定性關鍵。",
-    "【商用場景】極常出現在公司週年慶、各類慶祝典禮的致詞，以及年節賀詞或致謝信函中，用以向客戶、合作夥伴或全體員工表達謙遜與由衷的感激。",
-    "【例句對照】どのような事業戦略も、現場の従業員の健康と安全あってのものです。（無論何種事業戰略，都是以現場員工的健康與安全為根本前提。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "ある",
-   "id": "ja_53645c67adc4",
-   "added": "2026-12-17",
-   "updated": "2026-12-17"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "Nvidia’s Governance Crisis Is a Warning for Boards",
-   "url": "https://hbr.org/2026/12/nvidias-governance-crisis-is-a-warning-for-boards",
-   "source": "Harvard Business Review",
-   "original": "Are you sure that your board would have done anything differently?",
-   "id": "en_d3637fb9fcf1",
-   "translation": "您確定貴公司的董事會當初會做出任何不同的決策嗎？",
-   "points": [
-    "board of directors = 董事會（商務中常簡稱為 board）",
-    "would have done = 與過去事實相反的假設語氣（當初可能會做...）",
-    "do something differently = 採取不同的應對方式或策略"
-   ],
-   "category": "談判協商",
-   "difficulty": "中級",
-   "dictWord": "board",
-   "added": "2026-12-17",
-   "updated": "2026-12-17"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "AI Is Rewriting the Economics of Fraud",
-   "url": "https://hbr.org/2026/12/ai-is-rewriting-the-economics-of-fraud",
-   "source": "Harvard Business Review",
-   "original": "What leaders need to know about how fraud is changing and how they can protect their organizations.",
-   "id": "en_3aebf1d23ef2",
-   "translation": "領導者必須了解詐欺手法正如何演變，以及該如何保護自身組織的安全。",
-   "points": [
-    "need to know = 必須掌握或了解的關鍵資訊",
-    "protect one's organization = 防護／保護自身企業或機構",
-    "corporate fraud = 企業詐欺或商業舞弊"
-   ],
-   "category": "報告撰寫",
-   "difficulty": "中級",
-   "dictWord": "fraud",
-   "added": "2026-12-17",
-   "updated": "2026-12-17"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "Innovation Summit 2026: Lumen Technologies’ Kate Johnson on Reinventing Infrastructure for the AI Era",
-   "url": "https://hbr.org/podcast/2026/12/innovation-summit-2026-lumen-technologies-kate-johnson-on-reinventing-infrastructure-for-the-ai-era",
-   "source": "Harvard Business Review",
-   "original": "A conversation with the global communications services CEO about accelerating transformation by putting people first.",
-   "id": "en_047d6d4b95c1",
-   "translation": "與全球通訊服務執行長深度對話，探討如何透過以人為本加速推動數位轉型。",
-   "points": [
-    "accelerate transformation = 加速（企業或數位）轉型進程",
-    "put people first = 以人為本／將員工與客戶放在首位",
-    "global communications services = 全球通訊服務"
-   ],
-   "category": "報告撰寫",
-   "difficulty": "高級",
-   "dictWord": "transformation",
-   "added": "2026-12-17",
-   "updated": "2026-12-17"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "How to enjoy winter",
-   "url": "http://www.bbc.co.uk/programmes/p0ptq39n",
-   "source": "BBC Learning English",
-   "original": "Many people in the UK find the winter months hard, as they don't get as much sunlight as they do in the summer, but there are things we can do to cheer ourselves up.",
-   "id": "en_8c351f42c131",
-   "translation": "英國有許多人覺得冬天的日子特別難熬，因為日照不像夏天那樣充足，但我們還是有些方法可以讓自己打起精神。",
-   "points": [
-    "cheer someone up = 讓某人打起精神、使心情好轉（社交破冰常用）",
-    "find something hard = 覺得某事很難熬或不易應付",
-    "winter months = 冬季期間（寒暄談論季節時適用）"
-   ],
-   "category": "人脈拓展",
-   "difficulty": "初級",
-   "dictWord": "cheer up",
-   "added": "2026-12-17",
-   "updated": "2026-12-17"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜次第（しだい）",
-   "level": "N2",
-   "category": "ビジネス",
-   "original": "詳細な日程が決まり次第、改めてメールにてご連絡差し上げます。",
-   "translation": "詳細日程一旦確定，將會立即以電子郵件再次向您聯絡。",
-   "points": [
-    "【N2文法】接續為「動詞連用形（ます形去ます）＋次第」，表示「前項事情一實現或告一段落，立刻進行後續動作」，後方多接表達意志、請求或行動的句型。",
-    "【商用場景】極為經典的商業書信與會話金句，常用於向客戶或主管承諾後續追蹤回覆，展現迅速且積極負責的商務態度。",
-    "【例句對照】資料の確認が取れ次第、速やかにご返信いたします。（資料一旦確認完畢，我會盡速給您回覆。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "次第",
-   "id": "ja_57a1583061c4",
-   "added": "2026-12-17",
-   "updated": "2026-12-17"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜に伴い／〜に伴って",
-   "level": "N2",
-   "category": "文法",
-   "original": "オフィスの移転に伴い、来月より電話番号およびFAX番号が変更となります。",
-   "translation": "隨著辦公室搬遷，下個月起電話及傳真號碼將會有所變更。",
-   "points": [
-    "【N2文法】接續為「名詞＋に伴い」或「動詞辭書形＋のに伴い」，表示「伴隨著前項重大事件或變化，後項也隨之產生相對應的變動或措施」。",
-    "【商用場景】常見於對外的「正式通知信件」、「官方公告」或內部「重大營運決策宣告」，語氣客觀而正式，極具專業公信力。",
-    "【例句對照】新システムへの移行に伴って、来週末に一時的なサーバーメンテナンスを実施いたします。（伴隨新系統的移轉，下週末將進行暫時性的伺服器維護。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "伴う",
-   "id": "ja_6e263b8688ab",
-   "added": "2026-12-17",
-   "updated": "2026-12-17"
   }
  ]
 }
