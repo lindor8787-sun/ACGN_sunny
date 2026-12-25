@@ -1,9 +1,374 @@
 {
  "meta": {
-  "last_updated": "2026-12-22T05:04+08:00",
+  "last_updated": "2026-12-25T16:00+08:00",
   "seed": false
  },
  "items": [
+  {
+   "id": "news_52907e349af0",
+   "mod": "news",
+   "cat": "news",
+   "title": "穿梭時空力挽狂瀾！ 《仁王 3》DLC 第二彈「天草大亂」製作人柴田剛平訪問報導",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317483",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "由 KOEI TECMO Games 製作的黑暗戰國動作角色扮演遊戲《仁王 3》正式推出 DLC 第二彈「天草大亂」。",
+    "製作人柴田剛平接受巴哈姆特 GNN 書面專訪。",
+    "在專訪中分享了本次 DLC 的製作理念與相關開發細節。"
+   ],
+   "summary": "由 KOEI TECMO Games 製作的黑暗戰國動作角色扮演遊戲《仁王 3》正式推出 DLC 第二彈「天草大亂」。",
+   "pick": true,
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "news_b6d672cd8d0e",
+   "mod": "news",
+   "cat": "news",
+   "title": "《瑪奇英雄傳：反抗命運》總監獨家專訪 分享回歸純粹操作技術、伊菲研發中與時裝尺度等遊戲開發想法",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317482",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "動作 RPG 新作《瑪奇英雄傳：反抗命運》將於台灣時間明年 1 月 7 日展開全球公測。",
+    "首席總監吳東錫接受巴哈姆特 GNN 獨家專訪，分享開發想法。",
+    "團隊在訪談中直言大膽捨棄了原作極快的動作節奏。",
+    "分享了回歸純粹操作技術、伊菲研發中以及時裝尺度等相關開發概念。"
+   ],
+   "summary": "動作 RPG 新作《瑪奇英雄傳：反抗命運》將於台灣時間明年 1 月 7 日展開全球公測。",
+   "pick": true,
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "news_e865af86092f",
+   "mod": "news",
+   "cat": "news",
+   "title": "線上人數減少引發玩家擔憂！XLGAMES 執行長承諾《上古世紀 編年史》將持續營運與開發",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317481",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "針對玩家人數下滑與內部組織變動引發的社群疑慮作出回應。",
+    "開發商 XLGAMES 執行長 Martin Kwanho Choi 發表公開信給玩家。",
+    "明確承諾《上古世紀 編年史》將會持續營運並繼續推進開發作業。"
+   ],
+   "summary": "針對玩家人數下滑與內部組織變動引發的社群疑慮作出回應。",
+   "pick": false,
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "news_246efe9d4a5c",
+   "mod": "news",
+   "cat": "news",
+   "title": "隨手畫線就能作曲！派對遊戲《塗鴉作曲家》預定明年 1 月初上市",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317479",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "由日本個人遊戲開發者 MONO 開發的作曲派對遊戲。",
+    "預定於 2027 年 1 月 8 日在 Steam 平台正式推出。",
+    "是一款支援 2 到 8 人同樂、隨手畫線就能作曲的線上派對遊戲。",
+    "線條的高低即代表著音高變化。"
+   ],
+   "summary": "由日本個人遊戲開發者 MONO 開發的作曲派對遊戲。",
+   "pick": false,
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "news_3fe4fb14c96a",
+   "mod": "news",
+   "cat": "news",
+   "title": "【TiCA26】臺灣角川公開「2027 臺北國際動漫節」首賣新書陣容",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317478",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "台灣角川公開 2027 台北國際動漫節的超強首賣新書陣容。",
+    "輕小說將帶來《不時輕聲地以俄語遮羞的勇者艾莉同學》等作品。",
+    "同時也包含《魔法偵探時崎狂三死亡證明》與《玩玩的戀愛關係》（3）。",
+    "漫畫方面則將發售《靈靈總總拍不到》（7）以及《灰仭巫覡》（8）等作。"
+   ],
+   "summary": "台灣角川公開 2027 台北國際動漫節的超強首賣新書陣容。",
+   "pick": false,
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "news_efb17eedd535",
+   "mod": "news",
+   "cat": "news",
+   "title": "換上城市運動潮裝《名偵探柯南》主題 Café 即日起北中南開跑",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317477",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "《名偵探柯南》最新主題 Café 自即日起正式開跑。",
+    "地點包含台北三創生活園區與高雄夢時代購物中心，台中 LaLaport 則同步開設飲品外帶專門店。",
+    "本次特別使用海外專屬全新視覺，讓角色換上城市運動風格裝扮。",
+    "現場除了展現率性日常魅力，也帶來多款精心設計的主題餐點與周邊。"
+   ],
+   "summary": "《名偵探柯南》最新主題 Café 自即日起正式開跑。",
+   "pick": false,
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "news_2acc94f9441f",
+   "mod": "news",
+   "cat": "news",
+   "title": "成就一代法老傳奇！《戰意》新古埃及賽季上線 破格檔重盾兵團登場",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317476",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "寧意科技宣布《戰意》全新古埃及賽季「法老．巨像永立」正式上線。",
+    "玩家將能重返古老尼羅河畔，親自率領大軍征戰偉大文明。",
+    "賽季中同步推出具備破格檔能力的重盾兵團等全新內容。"
+   ],
+   "summary": "寧意科技宣布《戰意》全新古埃及賽季「法老．巨像永立」正式上線。",
+   "pick": false,
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "news_03fcd9992cb3",
+   "mod": "news",
+   "cat": "news",
+   "title": "白金工作室證實原由神谷英樹領軍打造的《Project G.G.》已暫停開發",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317475",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "業界",
+   "points": [
+    "白金工作室於官方網站公開公司主要成員的座談會內容。",
+    "社長稻葉敦志在會中證實全新原創作品《Project G.G.》已處於開發休止狀態。",
+    "該作原先是由知名遊戲創作者神谷英樹領軍打造，於 2020 年首次發表。"
+   ],
+   "summary": "白金工作室於官方網站公開公司主要成員的座談會內容。",
+   "pick": true,
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "news_48212c03533e",
+   "mod": "news",
+   "cat": "news",
+   "title": "《Lost Order 落世循跡》開發團隊專訪 談營運型 RPG 新挑戰並透露會評估家用主機版可能性",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317474",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "電影級 RPG《LOST ORDER 落世循跡》於 TGA 2026 頒獎典禮公開最新宣傳影片。",
+    "宣布將於 2027 年在 Steam、iOS 及 Android 平台以基本免費遊玩形式推出。",
+    "由 Cygames 與旗下子公司 CyDesignation 共同開發。",
+    "開發團隊在專訪中談論營運型 RPG 的新挑戰，並透露未來將會評估家用主機版的可能性。"
+   ],
+   "summary": "電影級 RPG《LOST ORDER 落世循跡》於 TGA 2026 頒獎典禮公開最新宣傳影片。",
+   "pick": false,
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "news_4a89e8ed8e39",
+   "mod": "news",
+   "cat": "news",
+   "title": "《Booty Royale: Never Go Down Without a Fight!》電視動畫釋出主題曲預告片",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-25/booty-royale-never-go-down-without-a-fight-anime-video-previews-theme-song/.245218",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "改編自高遠るい漫畫作品的電視動畫官方網站公開最新影片。",
+    "本次釋出的預告片中搶先預覽了動畫的主題曲。",
+    "動畫版將完整呈現原作充滿張力與獨特風格的內容。"
+   ],
+   "summary": "改編自高遠るい漫畫作品的電視動畫官方網站公開最新影片。",
+   "pick": false,
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "news_adefdd6c58aa",
+   "mod": "news",
+   "cat": "news",
+   "title": "來自全球動漫世界的 2026 聖誕快樂第一彈",
+   "url": "https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-i/.245207",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "匯集多部知名作品一同慶祝 2026 年聖誕節。",
+    "參與作品包含《全修》、《死神》、《肌肉魔法使-MASHLE-》等多部人氣作。",
+    "同時也涵蓋《Solo Leveling》、《女神異聞錄》、《快打旋風》以及 SEGA 等相關內容。"
+   ],
+   "summary": "匯集多部知名作品一同慶祝 2026 年聖誕節。",
+   "pick": false,
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "news_ab190c4a1197",
+   "mod": "news",
+   "cat": "news",
+   "title": "動畫《Promise Me the Spotlight》公開首支宣傳影片",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-24/promise-me-the-spotlight-anime-streams-1st-promo-video/.245196",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "動畫《Promise Me the Spotlight》正式公開第一支宣傳影片。",
+    "本作由動畫工作室 Team TillDawn 製作。",
+    "聲優陣容包含春名風花、木村太飛、菅野真衣以及安齋由香里等人參與演出。"
+   ],
+   "summary": "動畫《Promise Me the Spotlight》正式公開第一支宣傳影片。",
+   "pick": false,
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "news_78a88c7a7d41",
+   "mod": "news",
+   "cat": "news",
+   "title": "動畫《Otaku Vampire's Love Bite》宣佈市之瀨加那將參與配音演出",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-24/otaku-vampire-love-bite-anime-casts-kana-ichinose/.245210",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "動畫《Otaku Vampire's Love Bite》公布最新聲優陣容。",
+    "人氣聲優市之瀨加那將參與本作演出。",
+    "市之瀨加那將在動畫中負責替主角有加戶雛（Hina Arukado）配音。"
+   ],
+   "summary": "動畫《Otaku Vampire's Love Bite》公布最新聲優陣容。",
+   "pick": false,
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "news_e700a5b33d6a",
+   "mod": "news",
+   "cat": "news",
+   "title": "漫畫《A Lullaby from Hell》深度評論",
+   "url": "https://www.animenewsnetwork.com/review/lullabies-from-hell/manga/.243926",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "漫畫",
+   "points": [
+    "針對漫畫《A Lullaby from Hell》進行內容評論與解析。",
+    "作品本身包含大量血腥與令人感到不適的畫面表現。",
+    "讀者在閱讀前需要做好心理準備，作品並不適合所有人。"
+   ],
+   "summary": "針對漫畫《A Lullaby from Hell》進行內容評論與解析。",
+   "pick": false,
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "news_805f4859b948",
+   "mod": "news",
+   "cat": "news",
+   "title": "本週動漫評論：過往動漫幽靈的第二章",
+   "url": "https://www.animenewsnetwork.com/this-week-in-anime/2026-12-24/.245160",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "本週專欄繼續探討動漫歷史與相關經典作品的幽靈。",
+    "透過獨特視角帶領讀者回顧過去的動漫回憶與內容。",
+    "文章融合了文學經典元素來進行趣味性的評論。"
+   ],
+   "summary": "本週專欄繼續探討動漫歷史與相關經典作品的幽靈。",
+   "pick": false,
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "news_2ac3ab23e1c4",
+   "mod": "news",
+   "cat": "news",
+   "title": "《辣妹還沒發現她感興趣的男生其實根本不是男生》動畫化挑戰與音樂宅對話",
+   "url": "https://www.animenewsnetwork.com/feature/2026-12-24/the-gyaru-has-yet-to-discover-the-guy-she-was-interested-in-wasnt-a-guy-at-all/.245197",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "探討高度與特定色彩強烈連結的作品動畫化可能性。",
+    "探討如何在不引發版權爭議的情況下呈現音樂宅之間的真實浪漫對話。",
+    "聚焦於原作獨特的角色設定與情感交流轉譯為動畫的過程。"
+   ],
+   "summary": "探討高度與特定色彩強烈連結的作品動畫化可能性。",
+   "pick": false,
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "news_f239856ddc91",
+   "mod": "news",
+   "cat": "news",
+   "title": "《最強魔女的漫長初戀》第 12 集動畫評論與解析",
+   "url": "https://www.animenewsnetwork.com/review/the-world-strongest-witch/episode-12/.245188",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "本集為《最強魔女的漫長初戀》本季的最終回。",
+    "雖然本季缺乏完整的敘事解決方案，但整體結尾依然相當可愛且有趣。",
+    "集結了所有讓觀眾持續收看該部作品的原因與魅力。"
+   ],
+   "summary": "本集為《最強魔女的漫長初戀》本季的最終回。",
+   "pick": false,
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "news_99b17888943f",
+   "mod": "news",
+   "cat": "news",
+   "title": "《創彩少女庭園》電視動畫釋出主要宣傳影片並公開主題曲情報",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-24/arcanadea-tv-anime-main-promotional-video-previews-theme-songs/.245202",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "以 Kotobukiya 旗下組裝模型為基礎的《創彩少女庭園》電視動畫公開主要宣傳影片。",
+    "片頭曲確定將由 Sou 負責演唱，曲名為〈Dear You〉。",
+    "片尾曲則由 SILENT SIREN 演唱，曲名為〈Aimuchi〉。"
+   ],
+   "summary": "以 Kotobukiya 旗下組裝模型為基礎的《創彩少女庭園》電視動畫公開主要宣傳影片。",
+   "pick": false,
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
+  },
   {
    "id": "news_32cd1c76c70a",
    "mod": "news",
@@ -1677,366 +2042,6 @@
    "pick": false,
    "added": "2026-12-18",
    "updated": "2026-12-18"
-  },
-  {
-   "id": "news_acd3c6dda981",
-   "mod": "news",
-   "cat": "news",
-   "title": "《仙境傳說計畫》確認採買斷制無內購！研發團隊公開問答影片說明戰鬥機制",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316961",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "韓國Gravity公開新作《仙境傳說計畫》最新開發問答影片",
-    "官方確認本作採買斷制且暫時不支援多人連線功能",
-    "影片說明了卡片改寫技能形態與戰鬥無高低差判定等機制"
-   ],
-   "summary": "韓國Gravity公開新作《仙境傳說計畫》最新開發問答影片",
-   "pick": true,
-   "added": "2026-12-16",
-   "updated": "2026-12-16"
-  },
-  {
-   "id": "news_0db2353cbc12",
-   "mod": "news",
-   "cat": "news",
-   "title": "療癒模擬遊戲《餅乾與緞帶》試玩版推出 親手設計一盒餅乾禮盒",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316960",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "獨立團隊製作的休閒模擬遊戲《餅乾與緞帶》釋出體驗版",
-    "遊戲主打擺放餅乾禮盒，預計於2027年1月正式上市",
-    "玩家將在窗邊經營甜點工作室並親手設計各式餅乾禮盒"
-   ],
-   "summary": "獨立團隊製作的休閒模擬遊戲《餅乾與緞帶》釋出體驗版",
-   "pick": false,
-   "added": "2026-12-16",
-   "updated": "2026-12-16"
-  },
-  {
-   "id": "news_90ba596f56a4",
-   "mod": "news",
-   "cat": "news",
-   "title": "軍事 RTS《戰壕陣線 Defilade》搶先體驗開跑！強調高度擬真 AI 單兵戰術與醫療救援系統",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316959",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "軍事即時戰略新作《戰壕陣線》於Steam展開搶先體驗",
-    "遊戲涵蓋戰壕戰與巷戰等地形，設有三大陣營供玩家選擇",
-    "主打AI士兵能自主尋找掩護並執行高度擬真的單兵戰術"
-   ],
-   "summary": "軍事即時戰略新作《戰壕陣線》於Steam展開搶先體驗",
-   "pick": false,
-   "added": "2026-12-16",
-   "updated": "2026-12-16"
-  },
-  {
-   "id": "news_a1e261044a28",
-   "mod": "news",
-   "cat": "news",
-   "title": "《女神異聞錄 4 Revival》公開首部服裝展示影片 同步釋出中文版遊戲截圖",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316958",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "SEGA公開預定2027年2月發售的《女神異聞錄 4 Revival》新影片",
-    "首部服裝展示影片呈現主角一行人換上多樣服裝戰鬥的模樣",
-    "官方同步釋出主角在稻羽市邂逅各角色的繁體中文版遊戲截圖"
-   ],
-   "summary": "SEGA公開預定2027年2月發售的《女神異聞錄 4 Revival》新影片",
-   "pick": true,
-   "added": "2026-12-16",
-   "updated": "2026-12-16"
-  },
-  {
-   "id": "news_35773d87d3ba",
-   "mod": "news",
-   "cat": "news",
-   "title": "《勝利女神：妮姬》上市 4 年累計營收突破 15 億美元 創下韓國二次元遊戲最高營收紀錄",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316957",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "業界",
-   "points": [
-    "《勝利女神：妮姬》迎來上市4週年，累計營收突破15億美元",
-    "創下韓國二次元遊戲歷史上最高的累計營收紀錄",
-    "數據顯示日本市場以47.2%的佔比位居各國營收第一名"
-   ],
-   "summary": "《勝利女神：妮姬》迎來上市4週年，累計營收突破15億美元",
-   "pick": true,
-   "added": "2026-12-16",
-   "updated": "2026-12-16"
-  },
-  {
-   "id": "news_484d20895ed7",
-   "mod": "news",
-   "cat": "news",
-   "title": "《朧村正怪奇譚》公開「鬼助傳」兩支實機遊玩影片",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316956",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "和風動作RPG《朧村正怪奇譚》預計2027年2月多平台發售",
-    "官方今日公開「鬼助傳」以及「經典模式」共兩支實機遊玩影片",
-    "遊戲將登上Switch 2、Switch、PS5與Steam等平台"
-   ],
-   "summary": "和風動作RPG《朧村正怪奇譚》預計2027年2月多平台發售",
-   "pick": false,
-   "added": "2026-12-16",
-   "updated": "2026-12-16"
-  },
-  {
-   "id": "news_43bc7217b0fe",
-   "mod": "news",
-   "cat": "news",
-   "title": "揮動手機操作角色！體感派對遊戲《SHAKE ME ALICE!》今日發售",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316955",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "體感線上派對遊戲《SHAKE ME ALICE!》於Steam平台正式發售",
-    "以《愛麗絲夢遊仙境》為背景，支援1至4人線上同樂",
-    "玩家需透過揮動與傾斜手中的智慧型手機來進行體感操作"
-   ],
-   "summary": "體感線上派對遊戲《SHAKE ME ALICE!》於Steam平台正式發售",
-   "pick": false,
-   "added": "2026-12-16",
-   "updated": "2026-12-16"
-  },
-  {
-   "id": "news_aea4dc2f186e",
-   "mod": "news",
-   "cat": "news",
-   "title": "《索尼克賽車 交叉世界》將於 12 月 18 日舉辦「蓓優妮塔祭典」",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316954",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "《索尼克賽車 交叉世界》宣布12月18日舉辦合作賽事",
-    "本次期間限定特別活動為紀念《蓓優妮塔》展開的合作祭典",
-    "玩家在活動期間累積祭典點數即可兌換特別的遊戲道具"
-   ],
-   "summary": "《索尼克賽車 交叉世界》宣布12月18日舉辦合作賽事",
-   "pick": false,
-   "added": "2026-12-16",
-   "updated": "2026-12-16"
-  },
-  {
-   "id": "news_9eb721762106",
-   "mod": "news",
-   "cat": "news",
-   "title": "《怪獸公主》系列同世界觀番外作《怪獸公主：集結！超超超生存大戰略》12/17 上市",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316953",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "芒果派對宣布同世界觀番外新作將於12月17日正式發售",
-    "本作由胖鸚鵡工作室與硬猿団聯手開發並登陸Steam平台",
-    "遊戲類型為結合倖存者玩法的Roguelike冒險作品"
-   ],
-   "summary": "芒果派對宣布同世界觀番外新作將於12月17日正式發售",
-   "pick": false,
-   "added": "2026-12-16",
-   "updated": "2026-12-16"
-  },
-  {
-   "id": "news_73335784e1c0",
-   "mod": "news",
-   "cat": "news",
-   "title": "《Code Geass 奪還的亞修》全新動畫釋出前導預告、追加聲優與上映日",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-16/new-code-geass-star-chaser-aspal-anime-reveals-teaser-trailer-more-cast-premiere-dates/.244824",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "全新動畫作品公開前導預告片並釋出更多參與演出的聲優",
-    "官方宣布日本地區將分為四個章節陸續在電影院上映",
-    "上映日期依序排定於3月5日、4月2日、4月30日與5月28日"
-   ],
-   "summary": "全新動畫作品公開前導預告片並釋出更多參與演出的聲優",
-   "pick": false,
-   "added": "2026-12-16",
-   "updated": "2026-12-16"
-  },
-  {
-   "id": "news_d338d7a397a0",
-   "mod": "news",
-   "cat": "news",
-   "title": "米津玄師公開《藥師少女的獨語》劇場版主題曲音樂錄影帶",
-   "url": "https://www.animenewsnetwork.com/interest/2026-12-15/kenshi-yonezu-posts-music-video-for-apothecary-diaries-film-theme/.244811",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "歌手米津玄師正式釋出為動畫電影量身打造的主題曲MV",
-    "音樂錄影帶中收錄了劇場版《藥師少女的獨語》的精彩剪輯畫面",
-    "畫面展示了劇場版相關的最新影像內容吸引粉絲關注"
-   ],
-   "summary": "歌手米津玄師正式釋出為動畫電影量身打造的主題曲MV",
-   "pick": false,
-   "added": "2026-12-16",
-   "updated": "2026-12-16"
-  },
-  {
-   "id": "news_cd8a05a0f957",
-   "mod": "news",
-   "cat": "news",
-   "title": "Ado 自爆「結婚了」？原來是在任天堂 DSi 便條紙軟體中達成",
-   "url": "https://www.animenewsnetwork.com/interest/2026-12-15/ado-reveals-she-married/.244809",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "業界",
-   "points": [
-    "人氣歌手Ado透露自己「某種程度上」已經結婚的消息",
-    "隨後澄清這其實是在任天堂DSi軟體《うごメモ》中所發生的趣事",
-    "趣味的發言內容在社群上引發了眾多歌迷的熱烈討論"
-   ],
-   "summary": "人氣歌手Ado透露自己「某種程度上」已經結婚的消息",
-   "pick": false,
-   "added": "2026-12-16",
-   "updated": "2026-12-16"
-  },
-  {
-   "id": "news_1d11ae6b4b54",
-   "mod": "news",
-   "cat": "news",
-   "title": "《數碼寶貝物語 時空異客》公開 DLC「英雄永恆遺產」故事宣傳影片",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-15/digimon-story-time-stranger-game-posts-story-trailer-for-a-hero-eternal-legacy-dlc-expansion/.244826",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "官方公開大型DLC「英雄永恆遺產」的故事預告宣傳影片",
-    "該大型擴充內容預計於2027年正式發布供玩家下載",
-    "DLC將帶來劇情時間跨越3年的設定並追加超過50隻數碼寶貝"
-   ],
-   "summary": "官方公開大型DLC「英雄永恆遺產」的故事預告宣傳影片",
-   "pick": false,
-   "added": "2026-12-16",
-   "updated": "2026-12-16"
-  },
-  {
-   "id": "news_24b724bfec26",
-   "mod": "news",
-   "cat": "news",
-   "title": "FUNA 輕小說作品《靠著藥草在異世界活下去！》第 14 卷迎來完結",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-15/funa-i-shall-survive-using-potions-light-novels-to-end-in-14th-volume/.244847",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "小說",
-   "points": [
-    "由輕小說作家FUNA創作的熱門小說作品即將正式劃下句點",
-    "官方確認故事將在第14卷完結，預計於12月25日發售",
-    "喜愛本作的讀者將迎來主角異世界冒險的最終完結篇章"
-   ],
-   "summary": "由輕小說作家FUNA創作的熱門小說作品即將正式劃下句點",
-   "pick": false,
-   "added": "2026-12-16",
-   "updated": "2026-12-16"
-  },
-  {
-   "id": "news_1d9533196fcb",
-   "mod": "news",
-   "cat": "news",
-   "title": "漫畫《Make a Girl》正式完結，最終單行本第 3 卷僅推數位版",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-15/make-a-girl-manga-ends-with-final-volume-offered-digital-only/.244844",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "漫畫",
-   "points": [
-    "漫畫作品《Make a Girl》已於9月25日正式迎來完結",
-    "官方宣布最終單行本第3卷將於12月24日發售",
-    "值得注意的是最終卷將僅提供數位電子版本供讀者購買"
-   ],
-   "summary": "漫畫作品《Make a Girl》已於9月25日正式迎來完結",
-   "pick": false,
-   "added": "2026-12-16",
-   "updated": "2026-12-16"
-  },
-  {
-   "id": "news_306de038ef8b",
-   "mod": "news",
-   "cat": "news",
-   "title": "真人版《這段戀愛不是認真的》公開主視覺海報與追加演員陣容",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-15/not-a-serious-relationship-live-action-series-reveals-main-visual-additional-cast/.244804",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "漫改真人日劇《這段戀愛不是認真的》公開了最新主視覺宣傳海報",
-    "官方宣布真凜、長野凌大、淵上泰史等多位新卡司加入演出",
-    "該真人改編劇集預計於明年1月6日正式開播"
-   ],
-   "summary": "漫改真人日劇《這段戀愛不是認真的》公開了最新主視覺宣傳海報",
-   "pick": false,
-   "added": "2026-12-16",
-   "updated": "2026-12-16"
-  },
-  {
-   "id": "news_c8023694fafa",
-   "mod": "news",
-   "cat": "news",
-   "title": "休刊 6 個月後！漫畫《日本三國》宣佈正式恢復連載",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-15/nippon-sangoku-manga-resumes-after-6-month-hiatus/.244843",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "漫畫",
-   "points": [
-    "人氣連載漫畫《日本三國》在歷經半年的休刊後宣布重啟連載",
-    "漫畫作者松木いっか先前因類固醇戒斷症候群而休養治療",
-    "隨著作者身體狀況恢復健康，作品終於得以重回讀者視野"
-   ],
-   "summary": "人氣連載漫畫《日本三國》在歷經半年的休刊後宣布重啟連載",
-   "pick": false,
-   "added": "2026-12-16",
-   "updated": "2026-12-16"
-  },
-  {
-   "id": "news_2990c3f8e4ef",
-   "mod": "news",
-   "cat": "news",
-   "title": "BL 漫畫《Crow Hill: Don't Be Shy》真人化日劇預計明年 2 月開播",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-15/crow-hill-dont-be-shy-bl-manga-gets-live-action-series-in-february/.244791",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "人氣BL漫畫作品正式宣布改編為真人版日劇作品",
-    "官方宣布電視劇由優賀與倉須滉兩人領銜共同主演",
-    "該真人改編作品預定將於明年2月正式開播上映"
-   ],
-   "summary": "人氣BL漫畫作品正式宣布改編為真人版日劇作品",
-   "pick": false,
-   "added": "2026-12-16",
-   "updated": "2026-12-16"
   }
  ]
 }
