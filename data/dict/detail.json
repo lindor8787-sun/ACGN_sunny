@@ -1326,5 +1326,245 @@
   "syn": "advance, elevate, advertise, foster, encourage",
   "ant": "demote, hinder, discourage",
   "confuse": "用於職位晉升時，當事人常以被動語態表示，如「be promoted to + 職稱」，其反義詞為 demote（降職）；用於產品推廣時，名詞形為 promotion，常引申為折價促銷活動。"
+ },
+ "analysis": {
+  "lang": "en",
+  "ph": "/əˈnæl.ə.sɪs/",
+  "level": "B1",
+  "forms": "複數: analyses; 動詞: analyze; 形容詞: analytical",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "分析、剖析",
+    "def": "The detailed examination of the elements or structure of something.",
+    "ex": "The financial analysis revealed several viable options for cutting operational costs.",
+    "exZh": "該財務分析顯示了數個降低營運成本的可行方案。",
+    "scene": "財務審核或營運規劃"
+   },
+   {
+    "pos": "n.",
+    "zh": "分析報告、研究結論",
+    "def": "A report presenting the results of a detailed study or evaluation.",
+    "ex": "Our research team published an in-depth market analysis on clean energy trends.",
+    "exZh": "我們的研究團隊針對清潔能源趨勢發表了一份深度市場分析報告。",
+    "scene": "市場研究成果發布"
+   }
+  ],
+  "syn": "examination, assessment, evaluation",
+  "ant": "synthesis",
+  "confuse": "複數形為 analyses（字尾唸法為 /-siːz/），容易與單數或動詞 analyze 混淆。"
+ },
+ "matter": {
+  "lang": "en",
+  "ph": "/ˈmæt̬.ɚ/",
+  "level": "A2",
+  "forms": "動詞變化: matters, mattered, mattering",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "事項、問題、事件",
+    "def": "A subject or situation under consideration or requiring action.",
+    "ex": "We need to address this confidential personnel matter before the end of the day.",
+    "exZh": "我們必須在今天結束前處理好這件保密的人事問題。",
+    "scene": "主管或人資內部溝通"
+   },
+   {
+    "pos": "v.",
+    "zh": "要緊、有重大影響",
+    "def": "To be significant, important, or of consequence.",
+    "ex": "Meeting customer expectations consistently matters more than brief publicity spikes.",
+    "exZh": "持續滿足客戶期待，遠比短暫的宣傳曝光更為重要。",
+    "scene": "企業策略與價值觀討論"
+   },
+   {
+    "pos": "n.",
+    "zh": "物質",
+    "def": "Physical substance in general, as distinct from mind or spirit.",
+    "ex": "The laboratory is analyzing hazardous matter detected in the manufacturing runoff.",
+    "exZh": "實驗室正在分析製造排放水中驗出的有害物質。",
+    "scene": "製造業品管或環衛檢驗"
+   }
+  ],
+  "syn": "issue, affair, topic; count, signify",
+  "ant": "—",
+  "confuse": "指「問題」時與 issue 類似，但 issue 多帶有爭議或棘手性質；matter 較中性，泛指所有待辦事物或議題。"
+ },
+ "prefer": {
+  "lang": "en",
+  "ph": "/prɪˈfɝː/",
+  "level": "A2",
+  "forms": "動詞變化: prefers, preferred, preferring; 名詞: preference",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "較喜歡、偏好",
+    "def": "To like one thing or person better than another.",
+    "ex": "Many corporate clients prefer communicating via encrypted email rather than phone calls.",
+    "exZh": "許多企業客戶偏好透過加密電子郵件而非電話溝通。",
+    "scene": "洽談合作流程或客戶服務"
+   },
+   {
+    "pos": "v.",
+    "zh": "提出（控告、檢舉）",
+    "def": "To bring a charge or accusation officially against someone in authority.",
+    "ex": "The legal department decided to prefer charges against the vendor for patent infringement.",
+    "exZh": "法務部門決定針對該供應商的專利侵權行為提起指控。",
+    "scene": "企業法務訴訟流程"
+   }
+  ],
+  "syn": "favor, opt for, choose",
+  "ant": "dislike, reject",
+  "confuse": "兩者比較時介系詞固定接 to（例如 prefer A to B），切勿誤用 than。"
+ },
+ "上（うえ）": {
+  "lang": "ja",
+  "ph": "うえ",
+  "level": "N4",
+  "forms": "相關詞: 上に、上で、上の、上は",
+  "senses": [
+   {
+    "pos": "名",
+    "zh": "上面、表面",
+    "def": "物の高い部分や表面。",
+    "ex": "提出用の書類は会議室のテーブルの上に揃えてあります。",
+    "exZh": "要提交的文件已經整齊擺放在會議室的桌上了。",
+    "scene": "日常辦公室環境指引"
+   },
+   {
+    "pos": "名",
+    "zh": "職位較高者、主管、上層",
+    "def": "地位・身分・役職などが上位であること。また、その人。",
+    "ex": "この案件は予算規模が大きいため、上の許可を取る必要があります。",
+    "exZh": "這項專案預算規模較大，必須取得主管層級的核准。",
+    "scene": "公司內部簽核流程"
+   },
+   {
+    "pos": "形式名詞",
+    "zh": "在…之後、在…基礎上（〜上で）",
+    "def": "ある行為をした後で、またはある条件に基づいて。",
+    "ex": "契約書の内容を十分に精査した上で、署名・捺印をお願い申し上げます。",
+    "exZh": "請在充分審閱契約書內容之後，再予以簽名蓋章。",
+    "scene": "商務簽約與合約覆核"
+   },
+   {
+    "pos": "接尾 / 形式名詞",
+    "zh": "在…方面、在…名義上（〜上）",
+    "def": "その方面・立場・観点に関すること。",
+    "ex": "業務上の機密情報は、退職後であっても漏洩してはならない。",
+    "exZh": "業務上的機密資訊，即使離職後亦不得洩漏。",
+    "scene": "合約規範與保密協議"
+   },
+   {
+    "pos": "接尾 / 接続詞的",
+    "zh": "不僅…而且…、再加上（〜上に）",
+    "def": "それに加えて、さらに。",
+    "ex": "今回の新製品はデザインが優れている上、コストパフォーマンスも極めて高い。",
+    "exZh": "這次的新產品不僅設計優秀，性價比也極高。",
+    "scene": "產品發表或企劃提案"
+   }
+  ],
+  "syn": "上位、表面、加えて",
+  "ant": "下（した）",
+  "confuse": "「〜上で」表示「…之後再做」或「在…方面」，而「〜上に」表示「再加上…」，兩者文法接續與語義完全不同。"
+ },
+ "幸い（さいわい）": {
+  "lang": "ja",
+  "ph": "さいわい",
+  "level": "N2",
+  "forms": "形容動詞: 幸いだ; 副詞: 幸い（に）; 敬語句型: 〜幸いです、〜幸甚に存じます",
+  "senses": [
+   {
+    "pos": "名 / な形",
+    "zh": "若能…則深感榮幸、萬分感激",
+    "def": "都合がよくてありがたいこと。相手への婉曲な依頼を表す。",
+    "ex": "修正した企画案を添付いたしましたので、ご査収いただければ幸いです。",
+    "exZh": "已隨信附上修正後的企劃案，若蒙查收指教將深感榮幸。",
+    "scene": "商務電子郵件請託"
+   },
+   {
+    "pos": "副",
+    "zh": "幸好、所幸",
+    "def": "運よく。都合のよいことに。",
+    "ex": "幸いにも、今回のシステム障害によるデータ破損は一件も確認されませんでした。",
+    "exZh": "所幸這次的系統故障並未造成任何資料毀損。",
+    "scene": "事故調查與檢討報告"
+   }
+  ],
+  "syn": "幸福、幸運、有難い",
+  "ant": "災い（わざわい）、不幸（ふこう）",
+  "confuse": "在向極高級長官或客戶提出請求時，「〜幸いです」有時被認為敬意不足，更鄭重的商務書面常用「〜幸甚（こうじん）に存じます」。"
+ },
+ "を以て": {
+  "lang": "ja",
+  "ph": "をもって",
+  "level": "商用書面",
+  "forms": "常體接續: 〜を以て; 敬體形式: 〜を以て／をもちまして",
+  "senses": [
+   {
+    "pos": "連語",
+    "zh": "到…為止、以…為期（時間終止點）",
+    "def": "ある時期・期限を区切り・終了として。",
+    "ex": "本日の営業を以て、当支店は近隣の丸の内支店へ統合されます。",
+    "exZh": "以今日營業結束為期，本分行將併入鄰近的丸之內分行。",
+    "scene": "官方公告、門市停業或改組通知"
+   },
+   {
+    "pos": "連語",
+    "zh": "以…、用…（手段、方法、態度）",
+    "def": "手段・方法・態度を明確にしてある行為を行う。",
+    "ex": "我々は誠意を以てクライアントの要望に応え、信頼関係を再構築すべきだ。",
+    "exZh": "我們應該以誠意回應客戶的需求，重新建立信任關係。",
+    "scene": "經營方針佈達或危機處理會議"
+   }
+  ],
+  "syn": "を限りに、により、で",
+  "ant": "—",
+  "confuse": "屬於高度正式的書面語或官方口頭公告，日常會話中不使用；表示時間截止時常以謙遜敬體「〜をもちまして」呈現。"
+ },
+ "sales pitch": {
+  "lang": "en",
+  "ph": "/ˈseɪlz ˌpɪtʃ/",
+  "level": "商用書面",
+  "forms": "複數: sales pitches; 常搭配動詞: give, deliver, make",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "推銷說詞、業務簡報",
+    "def": "A persuasive presentation or argument used by a salesperson to convince a potential customer to make a purchase.",
+    "ex": "The team refined their sales pitch before presenting the software solution to the enterprise client.",
+    "exZh": "在向企業客戶展示軟體解決方案前，團隊再次調整了他們的推銷簡報說詞。",
+    "scene": "業務提案與客戶開發"
+   }
+  ],
+  "syn": "pitch, sales presentation, sales talk",
+  "ant": "—",
+  "confuse": "pitch 可廣義指任何商業提案（如爭取創投的 elevator pitch），而 sales pitch 則專注於促成產品或服務的銷售買賣。"
+ },
+ "newsletter": {
+  "lang": "en",
+  "ph": "/ˈnuːzˌlet̬.ɚ/",
+  "level": "B1",
+  "forms": "複數: newsletters",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "電子報、定期通訊刊物",
+    "def": "A regularly distributed publication, usually sent via email, focusing on a specific topic or business updates for subscribers.",
+    "ex": "Our monthly newsletter delivers curated industry trends to over fifty thousand subscribers.",
+    "exZh": "我們的每月電子報為五萬多名訂閱者提供精選的產業趨勢。",
+    "scene": "內容行銷與顧客關係經營"
+   },
+   {
+    "pos": "n.",
+    "zh": "內部通訊、企業公報",
+    "def": "An in-house report issued periodically to employees containing news and announcements about the organization.",
+    "ex": "The internal newsletter announced the appointment of the new Vice President of Operations.",
+    "exZh": "公司內部通訊公佈了新任營運副總裁的任命消息。",
+    "scene": "企業內部員工公關（Internal Comms）"
+   }
+  ],
+  "syn": "bulletin, circular, digest",
+  "ant": "—",
+  "confuse": "不同於面向大眾的 newspaper（報紙），newsletter 是針對特定會員、訂閱戶或員工發送的專門資訊通訊。"
  }
 }
