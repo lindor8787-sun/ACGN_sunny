@@ -1,9 +1,251 @@
 {
  "meta": {
-  "last_updated": "2026-12-25T16:00+08:00",
+  "last_updated": "2026-12-26T02:48+08:00",
   "seed": false
  },
  "items": [
+  {
+   "id": "news_ce638ea392c8",
+   "mod": "news",
+   "cat": "news",
+   "title": "《傳說對決》AIC 2026 GCS 最後希望 ANK 賽前訪談 分享團隊磨合轉變與迎戰強敵備戰狀態",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317488",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "AIC 2026 四強賽事於泰國曼谷 IMPACT Arena 展開",
+    "ANK 是 GCS 賽區唯一挺進四強的隊伍",
+    "ANK 在瑞士輪以 7 比 0 零失局全勝戰績強勢晉級",
+    "淘汰賽階段先後擊敗 TEN 與 BOOM 等強敵"
+   ],
+   "summary": "AIC 2026 四強賽事於泰國曼谷 IMPACT Arena 展開",
+   "pick": false,
+   "added": "2026-12-26",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "news_325f5b8f5857",
+   "mod": "news",
+   "cat": "news",
+   "title": "《傳說對決》AIC 2026 主播、賽評解析四強看點與戰局預測 期待 ANK 穩住節奏迎戰強敵",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317487",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "AIC 2026 四強賽將於泰國曼谷熱烈開打",
+    "GCS 夏季賽冠軍 ANK 是該賽區唯一晉級四強隊伍",
+    "ANK 將於勝部決賽迎戰越南賽區代表 FPL",
+    "勝部決賽採七戰四勝制，獲勝者將直接晉級總決賽"
+   ],
+   "summary": "AIC 2026 四強賽將於泰國曼谷熱烈開打",
+   "pick": false,
+   "added": "2026-12-26",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "news_d16ba991c9e7",
+   "mod": "news",
+   "cat": "news",
+   "title": "歡慶佳節！2026 年家用主機遊戲廠商耶誕賀圖大搜羅",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317486",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "2026 年尾聲全球遊戲廠商紛紛公開精心繪製的耶誕賀圖",
+    "各大遊戲角色換上充滿節慶氣息的裝扮向玩家獻上祝福",
+    "巴哈姆特 GNN 編輯部特別為玩家彙整各廠商的賀圖內容"
+   ],
+   "summary": "2026 年尾聲全球遊戲廠商紛紛公開精心繪製的耶誕賀圖",
+   "pick": false,
+   "added": "2026-12-26",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "news_85710ea103ba",
+   "mod": "news",
+   "cat": "news",
+   "title": "【電玩瘋】837 集 2027 年 37 款期待遊戲整理《FFVII 啟示》《惡靈古堡：維若妮卡》等遊戲",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317484",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "巴哈姆特電玩瘋回顧 2026 年並整理 2027 年期待遊戲陣容",
+    "涵蓋 PS5、XBOX、PC 與 Switch 2 等平台的預定發售作品",
+    "名單包含《FFVII》重製三部曲最終章《FFVII 啟示》",
+    "人中之龍工作室新作《異於天堂》與網易新作品亦名列其中"
+   ],
+   "summary": "巴哈姆特電玩瘋回顧 2026 年並整理 2027 年期待遊戲陣容",
+   "pick": true,
+   "added": "2026-12-26",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "news_545b80061e20",
+   "mod": "news",
+   "cat": "news",
+   "title": "來自全球動漫界的 2026 聖誕祝福 第四彈",
+   "url": "https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-iv/.245227",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "彙整多家知名動漫作品與創作者發布的 2026 聖誕賀圖",
+    "收錄《Re:從零開始的異世界生活》與《Dr. STONE》等作品",
+    "《瑠璃龍龍》、《初音未來》與《青豬》系列亦共襄盛舉",
+    "包含《櫻桃小丸子》與《齊木楠雄的災難》等經典動漫祝福"
+   ],
+   "summary": "彙整多家知名動漫作品與創作者發布的 2026 聖誕賀圖",
+   "pick": false,
+   "added": "2026-12-26",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "news_68fdc163e857",
+   "mod": "news",
+   "cat": "news",
+   "title": "來自全球動漫界的 2026 聖誕祝福 第三彈",
+   "url": "https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-iii/.245225",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "精選全球動漫作品與相關創作者帶來的聖誕節祝賀內容",
+    "涵蓋《我推的孩子》、《名偵探柯南》與《出租女友》",
+    "收錄《哆啦A夢》以及知名聲優梶裕貴發布的節慶賀圖",
+    "《不時輕聲地以俄語遮羞的鄰座艾莉同學》等作品亦參與"
+   ],
+   "summary": "精選全球動漫作品與相關創作者帶來的聖誕節祝賀內容",
+   "pick": false,
+   "added": "2026-12-26",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "news_4dd38049fdf5",
+   "mod": "news",
+   "cat": "news",
+   "title": "動畫電影《不知火》影評",
+   "url": "https://www.animenewsnetwork.com/review/shiranui/anime-movie/.244218",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "Shiranui absolutely doesn’t shrink from the ugly, painful emotions around abusive families, and this makes it a particul"
+   ],
+   "summary": "Shiranui absolutely doesn’t shrink from the ugly, painful emotions around abusive families, and this makes it a particularly difficult watch at times.",
+   "pick": false,
+   "added": "2026-12-26",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "news_a1e999557c07",
+   "mod": "news",
+   "cat": "news",
+   "title": "來自全球動漫界的 2026 聖誕祝福 第二彈",
+   "url": "https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-ii/.245224",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "彙整各界動漫作品與知名插畫家於 2026 年獻上的聖誕祝福",
+    "包含《葬送的芙莉蓮》、《我的英雄學院》與《寶可夢》",
+    "知名手遊《蔚藍檔案》與經典作《機動新世紀鋼彈X》亦在列",
+    "漫畫家岡野剛、大和田秀樹與柴田亞美等人亦公開賀圖"
+   ],
+   "summary": "彙整各界動漫作品與知名插畫家於 2026 年獻上的聖誕祝福",
+   "pick": false,
+   "added": "2026-12-26",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "news_57fa185b4bca",
+   "mod": "news",
+   "cat": "news",
+   "title": "《魔法禁書目錄》外傳《科學超電磁砲》第四季新預告揭曉副標題",
+   "url": "https://www.animenewsnetwork.com/daily-briefs/2026-12-25/a-certain-scientific-railgun-season-4-new-teaser-announces-title/.245230",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "改編自鎌池和馬輕小說《魔法禁書目錄》系列的官方頻道釋出新影片",
+    "《科學超電磁砲》第四季公開全新前導宣傳預告",
+    "官方透過最新釋出的宣傳影片正式宣布本季完整標題"
+   ],
+   "summary": "改編自鎌池和馬輕小說《魔法禁書目錄》系列的官方頻道釋出新影片",
+   "pick": true,
+   "added": "2026-12-26",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "news_193f8e2d0a21",
+   "mod": "news",
+   "cat": "news",
+   "title": "《被剝奪冒險者執照》動畫新預告公開 由 Mono no Aware 演唱片尾曲",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-25/i-lost-my-adventurer-license-anime-new-video-unveils-mono-no-aware-ending-song/.245229",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "動畫《被剝奪冒險者執照》公開最新宣傳預告片",
+    "官方宣布動畫片尾曲由樂團 Mono no Aware 負責演唱",
+    "該部改編電視動畫預計於 1 月 7 日正式首播"
+   ],
+   "summary": "動畫《被剝奪冒險者執照》公開最新宣傳預告片",
+   "pick": false,
+   "added": "2026-12-26",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "news_2d7607735bce",
+   "mod": "news",
+   "cat": "news",
+   "title": "《螢火蟲之婚》動畫第二季確定於 2027 年推出",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-25/firefly-wedding-anime-gets-2nd-season-in-2027/.245204",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "Takahiro Kamei returns to direct 2nd season"
+   ],
+   "summary": "Takahiro Kamei returns to direct 2nd season",
+   "pick": true,
+   "added": "2026-12-26",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "news_978e797a2c0a",
+   "mod": "news",
+   "cat": "news",
+   "title": "2027 年冬季最受期待動畫精選",
+   "url": "https://www.animenewsnetwork.com/seasonal/2027/winter/.244126",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "報導整理即將在 1 月開播的受矚目新番動畫陣容名單",
+    "導演上野壯大將執導經典少女漫畫改編作《電擊黛西》",
+    "noitaminA 時段將播映作畫精緻的動畫新作《Bless》"
+   ],
+   "summary": "報導整理即將在 1 月開播的受矚目新番動畫陣容名單",
+   "pick": false,
+   "added": "2026-12-26",
+   "updated": "2026-12-26"
+  },
   {
    "id": "news_52907e349af0",
    "mod": "news",
@@ -1718,330 +1960,6 @@
    "pick": false,
    "added": "2026-12-20",
    "updated": "2026-12-20"
-  },
-  {
-   "id": "news_41dd0d532cb5",
-   "mod": "news",
-   "cat": "news",
-   "title": "月面聖杯戰爭再次開打！ 《Fate/EXTRA Record》體驗版試玩報導",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=317042",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "業界",
-   "points": [
-    "距離 PSP 原作推出整整 16 年，期間經歷了更換開發商等諸多風波的《Fate/EXTRA》重製版《Fate/EXTRA Record》，終於也在最近釋出了媒體試玩版了。 這部完全重製版不只是繼承了原作的故事，從畫面表現、玩法、系統等方面"
-   ],
-   "summary": "距離 PSP 原作推出整整 16 年，期間經歷了更換開發商等諸多風波的《Fate/EXTRA》重製版《Fate/EXTRA Record》，終於也在最近釋出了媒體試玩版了。 這部完全重製版不只是繼承了原作的故事，從畫面表現、玩法、系統等方面也都迎來了全面的強化。這次我們也幸運的獲得搶先遊玩體....",
-   "pick": true,
-   "added": "2026-12-18",
-   "updated": "2026-12-18"
-  },
-  {
-   "id": "news_edc78972fdfd",
-   "mod": "news",
-   "cat": "news",
-   "title": "《ROBLOX》熱門射擊遊戲《RIVALS》入選 2027 電競國家盃",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=317041",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "電競基金會（the Esports Foundation）今日宣布與《ROBLOX》合作，將《ROBLOX》平台上射擊遊戲《RIVALS》納入 2027 年電競國家盃（Esports Nations Cup，ENC）的比賽項目。 官方指出，"
-   ],
-   "summary": "電競基金會（the Esports Foundation）今日宣布與《ROBLOX》合作，將《ROBLOX》平台上射擊遊戲《RIVALS》納入 2027 年電競國家盃（Esports Nations Cup，ENC）的比賽項目。 官方指出，《RIVALS》將與其....",
-   "pick": true,
-   "added": "2026-12-18",
-   "updated": "2026-12-18"
-  },
-  {
-   "id": "news_1ac722e89e24",
-   "mod": "news",
-   "cat": "news",
-   "title": "直擊《魔獸世界》20 週年音樂會在高雄 獨家專訪自稱狂粉的幕後靈魂人物、一封長信催生世界巡演",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=317040",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "業界",
-   "points": [
-    "《魔獸世界》20 週年音樂會（World of Warcraft：20 Years of Music）自瑞士洛桑首演後展開世界巡演、週末正式在高雄登場，吸引眾多《魔獸世界》粉絲到場聆聽。巴哈姆特 GNN 除現場直擊音樂會盛況外，也獨家專訪到"
-   ],
-   "summary": "《魔獸世界》20 週年音樂會（World of Warcraft：20 Years of Music）自瑞士洛桑首演後展開世界巡演、週末正式在高雄登場，吸引眾多《魔獸世界》粉絲到場聆聽。巴哈姆特 GNN 除現場直擊音樂會盛況外，也獨家專訪到音樂會幕後靈魂人物、Helvepic 執行長暨藝術總監 Alexandr....",
-   "pick": true,
-   "added": "2026-12-18",
-   "updated": "2026-12-18"
-  },
-  {
-   "id": "news_4a137bfcbdb5",
-   "mod": "news",
-   "cat": "news",
-   "title": "《突擊風暴：零點》全新「吸血鬼模式」登場 僅限狙擊的團隊死鬥地圖同步登場",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=317039",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "業界",
-   "points": [
-    "NEXON 今（17）日宣布，旗下經典戰術 FPS 《突擊風暴》重製版《突擊風暴：零點》推出全新「吸血鬼模式」，由獵人與吸血鬼兩大陣營展開對決。本次更新同時新增僅限狙擊的團隊死鬥（TDM）地圖「十字反擊（經典）」，以及可自由瀏覽並選擇加入對"
-   ],
-   "summary": "NEXON 今（17）日宣布，旗下經典戰術 FPS 《突擊風暴》重製版《突擊風暴：零點》推出全新「吸血鬼模式」，由獵人與吸血鬼兩大陣營展開對決。本次更新同時新增僅限狙擊的團隊死鬥（TDM）地圖「十字反擊（經典）」，以及可自由瀏覽並選擇加入對戰的自訂房間列表。此外，即日起至 12 月 31 日止，玩家可透過三項限....",
-   "pick": false,
-   "added": "2026-12-18",
-   "updated": "2026-12-18"
-  },
-  {
-   "id": "news_accc61bd3b90",
-   "mod": "news",
-   "cat": "news",
-   "title": "美國民俗恐怖驚悚遊戲《血色鹿影》公布發售日 試玩版可初步體驗調查玩法",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=317038",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "發行商 Daedalic Entertainment 與開發商 One O One Games 今（17）日宣布民俗恐怖驚悚遊戲《血色鹿影》發售日期為 2027 年 1 月 19 日，並同步開放遊戲預購。在此之前，玩家可透過今日推出的 PC"
-   ],
-   "summary": "發行商 Daedalic Entertainment 與開發商 One O One Games 今（17）日宣布民俗恐怖驚悚遊戲《血色鹿影》發售日期為 2027 年 1 月 19 日，並同步開放遊戲預購。在此之前，玩家可透過今日推出的 PC 試玩版搶先體驗遊戲內容。 《血色鹿影》是一款以敘....",
-   "pick": false,
-   "added": "2026-12-18",
-   "updated": "2026-12-18"
-  },
-  {
-   "id": "news_f43712e4ef3b",
-   "mod": "news",
-   "cat": "news",
-   "title": "迎戰深淵君主 《失落的方舟》卡札羅斯襲擊戰「第 4 幕」與「終幕」正式開放",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=317037",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "樂意傳播旗下線上遊戲《失落的方舟：LOST ARK》今（17）日重大版本更新，直指故事核心，卡札羅斯襲擊戰「第 4 幕」與「終幕」同步登場。玩家將深入深淵之城，與深淵君主卡札羅斯展開決定世界秩序的最終交鋒。伴隨改版推出，混沌守護者「克拉提奧"
-   ],
-   "summary": "樂意傳播旗下線上遊戲《失落的方舟：LOST ARK》今（17）日重大版本更新，直指故事核心，卡札羅斯襲擊戰「第 4 幕」與「終幕」同步登場。玩家將深入深淵之城，與深淵君主卡札羅斯展開決定世界秩序的最終交鋒。伴隨改版推出，混沌守護者「克拉提奧斯」討伐戰、充滿節慶氣息「冬夜造型禮包」等同步上線。 ....",
-   "pick": false,
-   "added": "2026-12-18",
-   "updated": "2026-12-18"
-  },
-  {
-   "id": "news_3216a5a0db72",
-   "mod": "news",
-   "cat": "news",
-   "title": "《DJMAX RESPECT V》新原創 DLC 系列「V STAGE」上線 以偶像競演為主題",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=317036",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "韓國遊戲公司 NEOWIZ 今（17）日宣布，旗下音樂節奏遊戲《DJMAX RESPECT V》正式推出全新原創 DLC 系列「V STAGE」首款內容包，將以「偶像競演」為主題，結合全新樂曲、角色劇情及精彩背景影像，期望為全球玩家帶來耳目"
-   ],
-   "summary": "韓國遊戲公司 NEOWIZ 今（17）日宣布，旗下音樂節奏遊戲《DJMAX RESPECT V》正式推出全新原創 DLC 系列「V STAGE」首款內容包，將以「偶像競演」為主題，結合全新樂曲、角色劇情及精彩背景影像，期望為全球玩家帶來耳目一新的音樂遊戲體驗。 全新....",
-   "pick": false,
-   "added": "2026-12-18",
-   "updated": "2026-12-18"
-  },
-  {
-   "id": "news_34b032009392",
-   "mod": "news",
-   "cat": "news",
-   "title": "《警察模擬》公開費爾蒙特市風貌預告片 以美國東海岸主要城市為藍本",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=317035",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "遊戲發行商 astragon Entertainment 與開發團隊 GRIP Studios 釋出《警察模擬》新預告影片，帶領玩家一探遊戲中這座費爾蒙特市的風貌。 《警察模擬》是一款以警察為題材的模擬遊戲，玩家將可建立起自己的職涯，承接超"
-   ],
-   "summary": "遊戲發行商 astragon Entertainment 與開發團隊 GRIP Studios 釋出《警察模擬》新預告影片，帶領玩家一探遊戲中這座費爾蒙特市的風貌。 《警察模擬》是一款以警察為題材的模擬遊戲，玩家將可建立起自己的職涯，承接超過 50 項任務和臨時任務、與 K9 夥伴一起巡邏....",
-   "pick": false,
-   "added": "2026-12-18",
-   "updated": "2026-12-18"
-  },
-  {
-   "id": "news_1a55cd46ca37",
-   "mod": "news",
-   "cat": "news",
-   "title": "《新楓之谷：經典版》新改版「薪火」上線 殘暴炎魔、原創任務「昏暗坑道」齊開",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=317034",
-   "source": "巴哈姆特 GNN",
-   "origin": "TW",
-   "image": "",
-   "category": "遊戲",
-   "points": [
-    "遊戲橘子旗下，由韓國遊戲公司 Nexon 打造《新楓之谷：經典版》今（17）日推出年度改版「薪火」，象徵傳承經典熱血與點燃新篇章。本次不僅開放等級上限至 Lv. 150、解鎖傳奇首領「殘暴炎魔」與 30 人大型遠征隊系統，更祭出原創組隊任務"
-   ],
-   "summary": "遊戲橘子旗下，由韓國遊戲公司 Nexon 打造《新楓之谷：經典版》今（17）日推出年度改版「薪火」，象徵傳承經典熱血與點燃新篇章。本次不僅開放等級上限至 Lv. 150、解鎖傳奇首領「殘暴炎魔」與 30 人大型遠征隊系統，更祭出原創組隊任務「昏暗坑道」。 《新楓之谷：經典版》年度最大改....",
-   "pick": false,
-   "added": "2026-12-18",
-   "updated": "2026-12-18"
-  },
-  {
-   "id": "news_8abf0ecdef04",
-   "mod": "news",
-   "cat": "news",
-   "title": "Grand Blue Dreaming Season 3 Anime Series Review",
-   "url": "https://www.animenewsnetwork.com/review/grand-blue-dreaming-season-3/anime-series/.243617",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "If you thought this show was stupid and crass before, then, well, it still is. And, more or less, you’ve seen it twice o"
-   ],
-   "summary": "If you thought this show was stupid and crass before, then, well, it still is. And, more or less, you’ve seen it twice over by now.",
-   "pick": false,
-   "added": "2026-12-18",
-   "updated": "2026-12-18"
-  },
-  {
-   "id": "news_9eb39844c8fc",
-   "mod": "news",
-   "cat": "news",
-   "title": "Giant Ojosama Anime Reveals Cast Member, Ending Theme Song",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-17/giant-ojosama-anime-reveals-cast-member-ending-theme-song/.244926",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "Hiroki Tōchi plays Orihito Fujido in January 11 anime"
-   ],
-   "summary": "Hiroki Tōchi plays Orihito Fujido in January 11 anime",
-   "pick": false,
-   "added": "2026-12-18",
-   "updated": "2026-12-18"
-  },
-  {
-   "id": "news_0b6dbbafcc8a",
-   "mod": "news",
-   "cat": "news",
-   "title": "The Fable Season 2 Anime's 2nd Promo Video Reveals Ending Theme Song",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-17/the-fable-season-2-anime-2nd-promo-video-reveals-ending-theme-song/.244929",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "OKAMOTO'S perform ending theme song \"DIAMOND\""
-   ],
-   "summary": "OKAMOTO'S perform ending theme song \"DIAMOND\"",
-   "pick": false,
-   "added": "2026-12-18",
-   "updated": "2026-12-18"
-  },
-  {
-   "id": "news_b42287c50590",
-   "mod": "news",
-   "cat": "news",
-   "title": "This Week in Anime - Wizards 'n' Shit",
-   "url": "https://www.animenewsnetwork.com/this-week-in-anime/2026-12-17/.244858",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "Why watch that one boy wizard with the scar when you could watch anime?"
-   ],
-   "summary": "Why watch that one boy wizard with the scar when you could watch anime?",
-   "pick": false,
-   "added": "2026-12-18",
-   "updated": "2026-12-18"
-  },
-  {
-   "id": "news_1c5bd9931749",
-   "mod": "news",
-   "cat": "news",
-   "title": "Molotov Announces Dragon Ball Daima in French, Live and on Replay Through Gulli",
-   "url": "https://www.animenewsnetwork.com/press-release/2026-12-17/molotov-announces-dragon-ball-daima-in-french-live-and-on-replay-through-gulli/.244448",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "業界",
-   "points": [
-    "FOR IMMEDIATE RELEASEMolotov Announces Dragon Ball Daima in French, Live and on Replay Through GulliThe first French dub"
-   ],
-   "summary": "FOR IMMEDIATE RELEASEMolotov Announces Dragon Ball Daima in French, Live and on Replay Through GulliThe first French dub of the 20-episode Toei Animation...",
-   "pick": false,
-   "added": "2026-12-18",
-   "updated": "2026-12-18"
-  },
-  {
-   "id": "news_c126496ab3a6",
-   "mod": "news",
-   "cat": "news",
-   "title": "Getting The Dub Cast Back Together For Gundam Seed FREEDOM ZERO",
-   "url": "https://www.animenewsnetwork.com/convention/2026/all-the-news-and-reviews-from-new-york-comic-con/getting-the-dub-cast-back-together-for-gundam-seed-freedom-zero/.243537",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "The newest Gundam installment, Gundam Seed FREEDOM ZERO , will bring back Matt Hill, Samuel Vincent, and Matthew Erickso"
-   ],
-   "summary": "The newest Gundam installment, Gundam Seed FREEDOM ZERO , will bring back Matt Hill, Samuel Vincent, and Matthew Erickson. At NYCC, Anime News Network sat down ",
-   "pick": false,
-   "added": "2026-12-18",
-   "updated": "2026-12-18"
-  },
-  {
-   "id": "news_c31cdfb55872",
-   "mod": "news",
-   "cat": "news",
-   "title": "The World's Strongest Witch ‒ Episode 11",
-   "url": "https://www.animenewsnetwork.com/review/the-world-strongest-witch/episode-11/.244912",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "The last thing I expected from a LitRPG anime in 2026 is an actually funny bikini armor joke that doesn’t just play into"
-   ],
-   "summary": "The last thing I expected from a LitRPG anime in 2026 is an actually funny bikini armor joke that doesn’t just play into the sexism it’s claiming to critique.",
-   "pick": false,
-   "added": "2026-12-18",
-   "updated": "2026-12-18"
-  },
-  {
-   "id": "news_03004ff311c6",
-   "mod": "news",
-   "cat": "news",
-   "title": "Reincarnated as a Sword Season 2 ‒ Episode 12",
-   "url": "https://www.animenewsnetwork.com/review/reincarnated-as-a-sword-season-2/episode-12/.244911",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "In the end, the various visible growing pains in this anime and its story still make clear that it was, in fact, growing"
-   ],
-   "summary": "In the end, the various visible growing pains in this anime and its story still make clear that it was, in fact, growing.",
-   "pick": false,
-   "added": "2026-12-18",
-   "updated": "2026-12-18"
-  },
-  {
-   "id": "news_c699a6a4ef67",
-   "mod": "news",
-   "cat": "news",
-   "title": "BanG Dream! It's MyGo!!!!! // Ave Mujica Anime Reveals Main Trailer",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-17/bang-dream-its-mygo-ave-mujica-anime-reveals-main-trailer/.244924",
-   "source": "Anime News Network",
-   "origin": "INTL",
-   "image": "",
-   "category": "動漫",
-   "points": [
-    "Trailer previews both opening theme songs"
-   ],
-   "summary": "Trailer previews both opening theme songs",
-   "pick": false,
-   "added": "2026-12-18",
-   "updated": "2026-12-18"
   }
  ]
 }
