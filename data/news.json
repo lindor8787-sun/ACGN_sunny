@@ -1,9 +1,294 @@
 {
  "meta": {
-  "last_updated": "2026-12-26T02:48+08:00",
+  "last_updated": "2026-12-27T01:56+08:00",
   "seed": false
  },
  "items": [
+  {
+   "id": "news_ff7cc783e1d6",
+   "mod": "news",
+   "cat": "news",
+   "title": "《傳說對決》AIC 2026 四強賽上演泰國 RPL 賽區內戰、TEN 4：1 逆轉 BRU 明日敗部決賽迎戰 FPL",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317492",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "AIC 2026 四強賽事於泰國曼谷熱烈開打",
+    "敗部對決上演泰國賽區內戰由 TEN 迎戰 BRU",
+    "TEN 以 4 比 1 逆轉擊敗冬季賽冠軍 BRU 成功晉級",
+    "BRU 吞敗後確定以本次賽事殿軍作收",
+    "獲勝的 TEN 明日將在敗部決賽正面迎戰越南隊伍 FPL"
+   ],
+   "summary": "AIC 2026 四強賽事於泰國曼谷熱烈開打",
+   "pick": false,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "news_fda60a2f37c7",
+   "mod": "news",
+   "cat": "news",
+   "title": "【電玩瘋】手機週報《怪物必須死》、《雨過天晴少女》與《異人之下》等遊戲",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317491",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "巴哈姆特電玩瘋本週彙整並介紹 10 款手機遊戲作品",
+    "收錄回合制桌遊移植作《龍焰魔法鎮》等多樣作品",
+    "介紹像素類倖存者風格的《晶靈小隊 Shard Squad》",
+    "包含無厘頭物理動作遊戲《喵喵雪崩！》等多元類型"
+   ],
+   "summary": "巴哈姆特電玩瘋本週彙整並介紹 10 款手機遊戲作品",
+   "pick": false,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "news_e5ec6b5a1708",
+   "mod": "news",
+   "cat": "news",
+   "title": "《傳說對決》AIC 2026 四強賽 GCS 最後希望 ANK 4：3 力退 FPL 成功晉級總決賽",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317490",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "AIC 2026 四強勝部決賽於泰國曼谷展開激烈交鋒",
+    "GCS 唯一挺進四強的隊伍 ANK 與越南隊伍 FPL 鏖戰",
+    "ANK 在七局大戰中以 4 比 3 險勝 FPL",
+    "ANK 成功取得勝利並強勢挺進最終的總決賽"
+   ],
+   "summary": "AIC 2026 四強勝部決賽於泰國曼谷展開激烈交鋒",
+   "pick": false,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "news_44314bba38b5",
+   "mod": "news",
+   "cat": "news",
+   "title": "《傳說對決》公開 2027 年賽事規劃 將舉辦全新賽事並參加東南亞運動會、邀請《王者榮耀》國際版戰隊同臺競技",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317489",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "官方於 AIC 曼谷總決賽開幕日正式揭曉 2027 電競藍圖",
+    "接續十週年活動為《傳說對決》電競展開全新篇章",
+    "預告將舉辦全新賽事並確認參與東南亞運動會",
+    "規劃邀請《王者榮耀》國際版戰隊同台展開競技交流"
+   ],
+   "summary": "官方於 AIC 曼谷總決賽開幕日正式揭曉 2027 電競藍圖",
+   "pick": false,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "news_51b76783ddb1",
+   "mod": "news",
+   "cat": "news",
+   "title": "EGS一日限免《UNBEATABLE》好評節奏冒險24小時限時免費 在音樂違法的世界盡情叛逆",
+   "url": "https://www.4gamers.com.tw/news/detail/84215/unbeatable-is-free-to-keep-on-egs-for-24hr",
+   "source": "4Gamers",
+   "origin": "TW",
+   "image": "https://img.4gamers.com.tw/news-image/f84f8f9a-15be-4c7f-99b6-3d6e0577855e.jpg",
+   "category": "遊戲",
+   "points": [
+    "EGS 聖誕節慶每日限免送出節奏冒險遊戲《UNBEATABLE》",
+    "活動限時 24 小時至台灣時間 12 月 28 日凌晨截止",
+    "故事描述在全面禁止音樂的世界中組成地下樂團展開反抗",
+    "採雙鍵打擊節奏玩法並收錄超過 70 首多風格原創曲目"
+   ],
+   "summary": "EGS 聖誕節慶每日限免送出節奏冒險遊戲《UNBEATABLE》",
+   "pick": true,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "news_2321d6516cda",
+   "mod": "news",
+   "cat": "news",
+   "title": "《兇亂令孃奈亞·利斯頓》輕小說第 9 至 11 集書評",
+   "url": "https://www.animenewsnetwork.com/review/nia-liston/the-merciless-maiden/volumes-9-11/.244799",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "小說",
+   "points": [
+    "本篇專文評析輕小說第 9 至 11 集的故事發展",
+    "主角奈亞在阿爾托爾王國已達成所有能做到的成就",
+    "為了尋求更巨大的挑戰她決定離開家鄉挑戰整個國家"
+   ],
+   "summary": "本篇專文評析輕小說第 9 至 11 集的故事發展",
+   "pick": false,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "news_5f53958a2794",
+   "mod": "news",
+   "cat": "news",
+   "title": "來自全球動漫界的 2026 聖誕祝福 第八彈",
+   "url": "https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-viii/.245240",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "收錄來自全球各大動漫相關官方與團隊的聖誕賀圖",
+    "本期包含《我的英雄學院》與《魔導少年》等知名作品",
+    "《BEASTARS》、《青之驅魔師》與《夏目友人帳》亦在其中",
+    "匯集 Visual Arts/Key 及 NHK 等業界單位的祝賀內容"
+   ],
+   "summary": "收錄來自全球各大動漫相關官方與團隊的聖誕賀圖",
+   "pick": false,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "news_324a04905a08",
+   "mod": "news",
+   "cat": "news",
+   "title": "來自全球動漫界的 2026 聖誕祝福 第七彈",
+   "url": "https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-vii/.245239",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "精選多部知名動漫與遊戲作品發布的聖誕祝賀消息",
+    "包含《鬼滅之刃》、《怪獸 8 號》與《香格里拉·開拓異境》",
+    "知名遊戲《魔物獵人 荒野》也名列本次特輯名單中",
+    "亦涵蓋《夜櫻家大作戰》與《我獨自升級》等熱門話題之作"
+   ],
+   "summary": "精選多部知名動漫與遊戲作品發布的聖誕祝賀消息",
+   "pick": false,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "news_b7cc3ffaa14b",
+   "mod": "news",
+   "cat": "news",
+   "title": "動畫《黑色五葉草》宣佈製作「最終季」",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-26/black-clover-anime-gets-final-season/.245241",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "Announced after season 2's finale"
+   ],
+   "summary": "Announced after season 2's finale",
+   "pick": true,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "news_f69aaa93341b",
+   "mod": "news",
+   "cat": "news",
+   "title": "來自全球動漫界的 2026 聖誕祝福 第六彈",
+   "url": "https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-vi/.245235",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "特輯網羅動漫界名家與人氣作品發布的聖誕節慶祝賀",
+    "收錄押井守、《鏈鋸人》以及《葬送的芙莉蓮》等相關內容",
+    "涵蓋《庫洛魔法使》、《Girls Band Cry》與索尼 PlayStation",
+    "講談社、TMS Entertainment 及漫畫家 ONE 亦參與祝福"
+   ],
+   "summary": "特輯網羅動漫界名家與人氣作品發布的聖誕節慶祝賀",
+   "pick": false,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "news_8202a55ba29a",
+   "mod": "news",
+   "cat": "news",
+   "title": "《身為隱藏聖女的我》動畫確定製作第二季",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-26/a-tale-of-the-secret-saint-anime-gets-2nd-season/.245238",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "Event also announced for July 11"
+   ],
+   "summary": "Event also announced for July 11",
+   "pick": false,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "news_ca6488972171",
+   "mod": "news",
+   "cat": "news",
+   "title": "《宇宙公主輝夜！》電影衍生美食搞笑漫畫確定改編動畫",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-26/cosmic-princess-kaguya-film-spinoff-manga-gets-anime/.245237",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "劇場版動畫《宇宙公主輝夜！》的衍生外傳漫畫宣布動畫化",
+    "故事定位為發生在電影事件 10 年後的美食喜劇作品",
+    "原班製作團隊將再次集結參與這部改編新作的製作"
+   ],
+   "summary": "劇場版動畫《宇宙公主輝夜！》的衍生外傳漫畫宣布動畫化",
+   "pick": false,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "news_0f8747af202f",
+   "mod": "news",
+   "cat": "news",
+   "title": "《鋼彈 RG XARX-ZERO》動畫最新預告公開更多聲優與機體情報",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-26/gundam-rg-xarx-zero-anime-new-trailer-unveils-more-cast-mobile-suits/.245213",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "官方釋出全新動畫預告並揭曉更多登場的全新機體",
+    "知名聲優中村悠一、佐倉綾音及石川由依宣布加入配音陣容",
+    "明年一月的鋼彈大型活動將提供 3 場英文現場直播串流"
+   ],
+   "summary": "官方釋出全新動畫預告並揭曉更多登場的全新機體",
+   "pick": true,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "news_2cb2de3db80d",
+   "mod": "news",
+   "cat": "news",
+   "title": "七海娛樂取得《大兔子看上我了？！》等 18 部漫畫作品代理權",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-25/seven-seas-licenses-a-big-rabbit-has-taken-a-liking-to-me-manga-17-more-titles/.244636",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "漫畫",
+   "points": [
+    "海外出版社七海娛樂一次性取得共 18 部作品的版權",
+    "重點代理陣容包含漫畫《大兔子看上我了？！》等作品",
+    "官方宣布第一卷漫畫單行本預計將於 2027 年 11 月發行"
+   ],
+   "summary": "海外出版社七海娛樂一次性取得共 18 部作品的版權",
+   "pick": false,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
   {
    "id": "news_ce638ea392c8",
    "mod": "news",
