@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_updated": "2026-12-27T01:56+08:00",
+  "last_updated": "2026-12-27T15:20+08:00",
   "seed": false
  },
  "items": [
@@ -106,7 +106,7 @@
     "採雙鍵打擊節奏玩法並收錄超過 70 首多風格原創曲目"
    ],
    "summary": "EGS 聖誕節慶每日限免送出節奏冒險遊戲《UNBEATABLE》",
-   "pick": true,
+   "pick": false,
    "added": "2026-12-27",
    "updated": "2026-12-27"
   },
@@ -186,7 +186,7 @@
     "Announced after season 2's finale"
    ],
    "summary": "Announced after season 2's finale",
-   "pick": true,
+   "pick": false,
    "added": "2026-12-27",
    "updated": "2026-12-27"
   },
@@ -265,7 +265,7 @@
     "明年一月的鋼彈大型活動將提供 3 場英文現場直播串流"
    ],
    "summary": "官方釋出全新動畫預告並揭曉更多登場的全新機體",
-   "pick": true,
+   "pick": false,
    "added": "2026-12-27",
    "updated": "2026-12-27"
   },
@@ -286,6 +286,148 @@
    ],
    "summary": "海外出版社七海娛樂一次性取得共 18 部作品的版權",
    "pick": false,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "news_25cdc672057d",
+   "mod": "news",
+   "cat": "news",
+   "title": "《勝利女神：妮姬》PC 版啟動器出現部分功能使用網域異常情形 官方已展開資安檢查",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317494",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "官方針對 PC 版啟動器部分功能所使用的網域發布公告，指出經確認其中一個網域目前不在官方管理範圍內。",
+    "開發團隊已針對此異常情形展開進一步的資安檢查。",
+    "官方目前已採取相關措施，成功阻止 PC 版啟動器繼續連線至該異常網域。"
+   ],
+   "summary": "官方針對 PC 版啟動器部分功能所使用的網域發布公告，指出經確認其中一個網域目前不在官方管理範圍內。",
+   "pick": true,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "news_d6e4b9dbf4cf",
+   "mod": "news",
+   "cat": "news",
+   "title": "《傳說對決》AIC 2026 FPL 與 TEN 決戰爭奪總決賽門票、GCS 隊伍 ANK 將於晚間迎戰勝隊",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=317493",
+   "source": "巴哈姆特 GNN",
+   "origin": "TW",
+   "image": "",
+   "category": "遊戲",
+   "points": [
+    "《Garena 傳說對決》AIC 2026 國際錦標賽於泰國曼谷 IMPACT Arena 迎來最終決戰。",
+    "在昨日的勝部決賽中，GCS 最後希望 ANK Gaming 以 4比3 驚險擊敗 FPT Polytechnic。",
+    "ANK Gaming 藉由勝利率先晉級總決賽，而 FPL 將與 TEN 爭奪另一張總決賽門票。"
+   ],
+   "summary": "《Garena 傳說對決》AIC 2026 國際錦標賽於泰國曼谷 IMPACT Arena 迎來最終決戰。",
+   "pick": false,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "news_cbb0a2083e28",
+   "mod": "news",
+   "cat": "news",
+   "title": "Intel Core Ultra 9 4950K 再曝 Geekbench 6，多核贏對手旗艦、緊追 Core Ultra 7 270K Plus",
+   "url": "https://www.4gamers.com.tw/news/detail/84216/intel-core-ultra-9-4950k-at-5-4-ghz-trades-blows-with-core-ultra-7-270k-plus-in-geekbench-leak",
+   "source": "4Gamers",
+   "origin": "TW",
+   "image": "https://img.4gamers.com.tw/news-image/636e4692-5329-4322-8015-e634e9cce900.jpg",
+   "category": "業界",
+   "points": [
+    "Intel 次世代 Nova Lake-S 平台桌上型處理器 Core Ultra 9 4950K 的 Geekbench 6 性能成績曝光。",
+    "該處理器採用 28 核心配置，具備 36MB L3 快取，基礎時脈 3.4 GHz 且 Boost 最高達 5.4 GHz。",
+    "單核測試成績贏過對手 AMD Ryzen 7 9850X3D 與 Ryzen 9 9950X3D。",
+    "多核成績略遜於自家前代旗艦，但仍能穩定領先對手當前旗艦處理器。"
+   ],
+   "summary": "Intel 次世代 Nova Lake-S 平台桌上型處理器 Core Ultra 9 4950K 的 Geekbench 6 性能成績曝光。",
+   "pick": false,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "news_ab2b3665cebe",
+   "mod": "news",
+   "cat": "news",
+   "title": "《機動戰士鋼彈RG XARX-ZERO》睽違 27 年重返富士電視臺 追加薩克傑尼斯等新機體",
+   "url": "https://www.4gamers.com.tw/news/detail/84218/gundam-rg-xarx-zero-fuji-tv-2027-three-new-characters-mobile-suits",
+   "source": "4Gamers",
+   "origin": "TW",
+   "image": "https://img.4gamers.com.tw/news-image/c006969c-e93a-4863-a4f6-9d6dc04f7ab7.jpg",
+   "category": "動漫",
+   "points": [
+    "《機動戰士鋼彈 RG XARX-ZERO》宣布 2027 年 4 月於日本富士電視台聯播網播出，是相隔 27 年再度播出鋼彈系列電視動畫。",
+    "萬代南夢宮同步公開第二支宣傳影片，並宣布中村悠一、佐倉綾音與石川由依加入配音陣容。",
+    "本作隸屬跨媒體企劃「RG Project」，與 2027 年 3 月推出的動作遊戲《GUNDAM 異軌征途》共享世界觀。",
+    "動畫由神山健治擔任導演與劇本統籌，圓城塔負責科幻設定，清水榮一設計鋼彈，SOLA ANIMATION 負責製作。"
+   ],
+   "summary": "《機動戰士鋼彈 RG XARX-ZERO》宣布 2027 年 4 月於日本富士電視台聯播網播出，是相隔 27 年再度播出鋼彈系列電視動畫。",
+   "pick": true,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "news_7c2813e197cd",
+   "mod": "news",
+   "cat": "news",
+   "title": "來自動漫世界的 2026 耶誕快樂，第十部分",
+   "url": "https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-x/.245245",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "本篇報導帶來多部知名作品與人物的 2026 年耶誕節祝福與相關內容。",
+    "內容涵蓋作品包含《巫師帽atelier》、《DAN DA DAN》、《Pragmata》、《王者天下》、《勇者鬥惡龍》等。",
+    "同時也收錄藤卷忠俊、中田讓治、新手媽媽與殺手生活等相關創作者與作品資訊。"
+   ],
+   "summary": "本篇報導帶來多部知名作品與人物的 2026 年耶誕節祝福與相關內容。",
+   "pick": false,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "news_a5a359c17cee",
+   "mod": "news",
+   "cat": "news",
+   "title": "來自動漫世界的 2026 耶誕快樂，第九部分",
+   "url": "https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-ix/.245242",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "動漫",
+   "points": [
+    "報導匯集了多項動漫與遊戲作品在 2026 年耶誕節期間的相關慶祝與介紹內容。",
+    "包含《七龍珠》、《火影忍者》、《數碼寶貝》、《地城邂逅》、《洛克人》等經典作品。",
+    "同步提及小倉唯、飯田光等聲優以及多部漫畫與遊戲新作的相關資訊。"
+   ],
+   "summary": "報導匯集了多項動漫與遊戲作品在 2026 年耶誕節期間的相關慶祝與介紹內容。",
+   "pick": false,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "news_424b83859d8b",
+   "mod": "news",
+   "cat": "news",
+   "title": "恐怖漫畫家日野日出志逝世，享壽 80 歲",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-26/horror-manga-creator-hideshi-hino-dies-at-80/.245246",
+   "source": "Anime News Network",
+   "origin": "INTL",
+   "image": "",
+   "category": "漫畫",
+   "points": [
+    "日本知名恐怖漫畫家日野日出志不幸逝世，享壽 80 歲。",
+    "其生前曾創作《地獄變》、《蛇娘》、《豬玀街》等多部經典恐怖漫畫作品。",
+    "逝世前曾被診斷出罹患胰臟癌。"
+   ],
+   "summary": "日本知名恐怖漫畫家日野日出志不幸逝世，享壽 80 歲。",
+   "pick": true,
    "added": "2026-12-27",
    "updated": "2026-12-27"
   },

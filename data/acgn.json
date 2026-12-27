@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_updated": "2026-12-27T01:55+08:00",
+  "last_updated": "2026-12-27T15:17+08:00",
   "seed": false,
   "counts": {
    "anime": 20,
@@ -648,12 +648,12 @@
    "release": "即將推出：2026 年 12 月 27 日",
    "genre": "休閒、獨立製作",
    "price": "未定價",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/7f1cc8bdc808d6a6a79427e64f3ed4f9d48f25fc/header.jpg?t=1798234270",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/7f1cc8bdc808d6a6a79427e64f3ed4f9d48f25fc/header.jpg?t=1798315531",
    "imageSrc": "Steam",
    "screenshots": [
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/075daebe180e10ff2e2fa0f0107c9555e6524785/ss_075daebe180e10ff2e2fa0f0107c9555e6524785.600x338.jpg?t=1798234270",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/eecc4ef40617aa12b42786ccfe6e4f2e4b01cb78/ss_eecc4ef40617aa12b42786ccfe6e4f2e4b01cb78.600x338.jpg?t=1798234270",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/426ce9348a74325488e8b5e328d70f5ad45acad2/ss_426ce9348a74325488e8b5e328d70f5ad45acad2.600x338.jpg?t=1798234270"
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/075daebe180e10ff2e2fa0f0107c9555e6524785/ss_075daebe180e10ff2e2fa0f0107c9555e6524785.600x338.jpg?t=1798315531",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/eecc4ef40617aa12b42786ccfe6e4f2e4b01cb78/ss_eecc4ef40617aa12b42786ccfe6e4f2e4b01cb78.600x338.jpg?t=1798315531",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/426ce9348a74325488e8b5e328d70f5ad45acad2/ss_426ce9348a74325488e8b5e328d70f5ad45acad2.600x338.jpg?t=1798315531"
    ],
    "watch": [
     {
@@ -767,6 +767,600 @@
     "甜寵"
    ],
    "_ai": true,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "cat": "comic",
+   "origin": "日漫",
+   "title_orig": "ONE PIECE",
+   "author": "尾田栄一郎",
+   "status": "連載中",
+   "latest": "",
+   "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30013-BeslEMqiPhlk.jpg",
+   "imageSrc": "AniList",
+   "watch": [
+    {
+     "name": "MANGA Plus",
+     "url": "https://mangaplus.shueisha.co.jp/titles/100020"
+    },
+    {
+     "name": "Shonen Jump",
+     "url": "https://www.shonenjump.com/j/rensai/onepiece.html"
+    },
+    {
+     "name": "MANGA Plus",
+     "url": "https://mangaplus.shueisha.co.jp/titles/100079"
+    }
+   ],
+   "mod": "acgn",
+   "id": "comic_5a31fa5cf51c",
+   "title": "航海王 ONE PIECE",
+   "synopsis": "魯夫自幼憧憬當海賊，誤食橡膠果實獲得伸長能力，代價是終生無法游泳。多年後他獨自乘小船出海，誓言成為海賊王並尋找終極寶藏。",
+   "hook": "揚帆啟航的大冒險！看橡膠少年追逐傳說秘寶「ONE PIECE」。",
+   "tags": [
+    "冒險",
+    "熱血動作",
+    "奇幻世界"
+   ],
+   "_ai": true,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "cat": "comic",
+   "origin": "日漫",
+   "title_orig": "おそらくカノジョは俺の兄貴を狙ってる",
+   "author": "伊瀬まるの",
+   "status": "連載中",
+   "latest": "",
+   "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx191203-WKfUJ9rlqz7A.jpg",
+   "imageSrc": "AniList",
+   "watch": [
+    {
+     "name": "Manga Park",
+     "url": "https://manga-park.com/title/90915"
+    },
+    {
+     "name": "Hana to Yume+",
+     "url": "https://hanayume.com/series/7918b4de0a0ac"
+    },
+    {
+     "name": "Nico Nico Seiga",
+     "url": "https://manga.nicovideo.jp/comic/80752"
+    }
+   ],
+   "mod": "acgn",
+   "id": "comic_5eb535cdc306",
+   "title": "她八成是看上我哥了吧",
+   "synopsis": "高中生主角因多次被想接近帥哥哥哥的女生欺騙，決心不再相信女性。然而班上的漂亮美眉卻突然頻繁找他搭話，究竟是有何企圖？",
+   "hook": "不再相信女人的弟弟遇上主動美少女，是真心還是另有所圖？",
+   "tags": [
+    "校園戀愛",
+    "搞笑喜劇",
+    "戀愛喜劇"
+   ],
+   "_ai": true,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "cat": "comic",
+   "origin": "日漫",
+   "title_orig": "男女比1：5の世界でも普通に生きられると思った？　～激重感情な彼女たちが無自覚男子に翻弄されたら～",
+   "author": "桃季憂",
+   "status": "連載中",
+   "latest": "",
+   "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx183545-N4ZHuRjL6h9z.jpg",
+   "imageSrc": "AniList",
+   "watch": [
+    {
+     "name": "Kadocomi",
+     "url": "https://comic-walker.com/detail/KC_006077_S"
+    },
+    {
+     "name": "Nico Nico Seiga",
+     "url": "https://manga.nicovideo.jp/comic/70656"
+    }
+   ],
+   "mod": "acgn",
+   "id": "comic_a22f4713a794",
+   "title": "男女比1：5的世界也能平凡生活嗎？～沉重愛意的她們被無自覺男子耍得團團轉～",
+   "synopsis": "翔人來到男女比例一比五的異世界，本想維持前世的平凡生活低調度日，卻在無意間俘獲眾多女性芳心，讓她們產生極為沉重深厚的情感。",
+   "hook": "無自覺男主在男女失衡的世界裡，引發女性們沉重而熱烈的愛意！",
+   "tags": [
+    "異世界",
+    "戀愛喜劇",
+    "後宮"
+   ],
+   "_ai": true,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "cat": "comic",
+   "origin": "日漫",
+   "title_orig": "転生ストリーマー",
+   "author": "넥스트레벨스튜디오",
+   "status": "連載中",
+   "latest": "",
+   "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx203593-L46M3wKxLkc2.jpg",
+   "imageSrc": "AniList",
+   "watch": [
+    {
+     "name": "Piccoma",
+     "url": "https://piccoma.com/web/product/175783?etype=episode"
+    },
+    {
+     "name": "KakaoPage",
+     "url": "https://page.kakao.com/content/68258823"
+    },
+    {
+     "name": "Kakao Webtoon",
+     "url": "https://webtoon.kakao.com/content/환생자의-스트리밍/4735"
+    }
+   ],
+   "mod": "acgn",
+   "id": "comic_ab4e1984df84",
+   "title": "轉生者直播爬塔",
+   "synopsis": "傳奇玩家李秀赫遭信任的好友背叛殺害，轉生到虛弱軀體重回一級。缺乏資源的他靠直播重啟爬塔，隨著觀看數飆升獲得力量，展開復仇。",
+   "hook": "遭背叛的傳奇玩家強勢回歸，邊直播邊爬塔走向復仇巔峰！",
+   "tags": [
+    "轉生復仇",
+    "動作冒險",
+    "奇幻爬塔"
+   ],
+   "_ai": true,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "cat": "comic",
+   "origin": "日漫",
+   "title_orig": "治癒魔法の間違った使い方 ~戦場を駆ける回復要員~",
+   "author": "碧門たかね",
+   "status": "連載中",
+   "latest": "",
+   "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx99775-yhhkMTIQufME.png",
+   "imageSrc": "AniList",
+   "watch": [
+    {
+     "name": "Kadocomi",
+     "url": "https://comic-walker.com/contents/detail/KDCW_KS04000032010000_68"
+    }
+   ],
+   "mod": "acgn",
+   "id": "comic_40069bd2d960",
+   "title": "治癒魔法的錯誤使用法～奔赴戰場的回復人員～",
+   "synopsis": "高中生兔里放學時被捲入傳送陣來到異世界，意外具備極為罕見的治癒魔法資質。他被迫加入救難隊，接受嚴苛的地獄訓練，學會顛覆常理的戰鬥方式。",
+   "hook": "被捲入召喚的平凡高中生，在地獄特訓中學會超硬派治癒魔法！",
+   "tags": [
+    "異世界召喚",
+    "奇幻冒險",
+    "動作喜劇"
+   ],
+   "_ai": true,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "cat": "comic",
+   "origin": "日漫",
+   "title_orig": "カグラバチ",
+   "author": "外薗健",
+   "status": "連載中",
+   "latest": "",
+   "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx169355-5pqzh1Wb4NOQ.png",
+   "imageSrc": "AniList",
+   "watch": [
+    {
+     "name": "VIZ",
+     "url": "https://www.viz.com/shonenjump/chapters/kagurabachi"
+    },
+    {
+     "name": "MANGA Plus",
+     "url": "https://mangaplus.shueisha.co.jp/titles/100274"
+    },
+    {
+     "name": "Shonen Jump",
+     "url": "https://www.shonenjump.com/j/rensai/kagurabachi.html"
+    }
+   ],
+   "mod": "acgn",
+   "id": "comic_6358f2bf4301",
+   "title": "神樂鉢",
+   "synopsis": "少年千紘跟隨名刀匠父親修行，嚮往成為出色刀匠。然而血腥的悲劇突然降臨，奪走了平靜的生活，千紘帶著復仇的利刃，踏上染血之路。",
+   "hook": "平靜日常遭血洗，少年攜刀踏上復仇修羅之道，得獎話題作！",
+   "tags": [
+    "黑暗奇幻",
+    "熱血動作",
+    "復仇劇"
+   ],
+   "_ai": true,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "cat": "comic",
+   "origin": "韓漫",
+   "title_orig": "세상에 나쁜 영애는 없다",
+   "author": "신희빈",
+   "status": "連載中",
+   "latest": "",
+   "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx206766-W5A0TIH5RM0a.jpg",
+   "imageSrc": "AniList",
+   "watch": [
+    {
+     "name": "Naver Webtoon",
+     "url": "https://comic.naver.com/webtoon/list?titleId=846779"
+    },
+    {
+     "name": "Naver Series",
+     "url": "https://series.naver.com/comic/detail.series?productNo=13634266"
+    },
+    {
+     "name": "WEBTOON",
+     "url": "https://www.webtoons.com/fr/action/theres-no-such-thing-as-a-bad-lady/list?title_no=9914"
+    }
+   ],
+   "mod": "acgn",
+   "id": "comic_b3416451a6bb",
+   "title": "世上沒有壞千金",
+   "synopsis": "貧民窟出身的二階法師兼傭兵德瑞克，受命擔任貴族千金迪艾拉的魔法家庭教師。面對不會魔法且脾氣暴躁的千金，兩人衝突不斷，攜手面對即將被流放的命運。",
+   "hook": "底層傭兵法師槓上傲慢貴族千金，一段證明自我的魔法冒險！",
+   "tags": [
+    "奇幻",
+    "師徒關係",
+    "貴族魔法"
+   ],
+   "_ai": true,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "cat": "games",
+   "title": "Conveni",
+   "developer": "Hongcha Studio",
+   "platform": "Indie",
+   "platforms": [
+    "PC/Steam"
+   ],
+   "release": "2026 年 12 月 26 日",
+   "genre": "休閒、獨立製作、模擬",
+   "price": "NT$ 128",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614050/d569e7f8c915ced68c28c91e237a27e371c68237/header.jpg?t=1798339550",
+   "imageSrc": "Steam",
+   "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614050/c744153b5fc08766857133dae659e0f4998f36cd/ss_c744153b5fc08766857133dae659e0f4998f36cd.600x338.jpg?t=1798339550",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614050/7ac9b54558c72f14f3dea44a2ef0d394cbd4d7f0/ss_7ac9b54558c72f14f3dea44a2ef0d394cbd4d7f0.600x338.jpg?t=1798339550",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614050/0494c788e636a48d6b310e19b41766605a38f22c/ss_0494c788e636a48d6b310e19b41766605a38f22c.600x338.jpg?t=1798339550"
+   ],
+   "watch": [
+    {
+     "name": "Steam 商店頁",
+     "url": "https://store.steampowered.com/app/5614050/"
+    }
+   ],
+   "mod": "acgn",
+   "id": "games_552eb1f8bf3e",
+   "synopsis": "在這款放置遊戲中體驗超商值班，你可以親自為客人結帳或交由自動化處理。賺取薪水買下喜愛的事物，收集錄音帶、掌機與各式小物裝飾櫃檯。",
+   "highlights": [
+    "手動結帳或自動化放置運行",
+    "賺取工資購買喜愛的事物",
+    "收集卡帶與掌機裝飾櫃檯"
+   ],
+   "hook": "悠閒享受便利商店值班時光，邊放置邊收集懷舊小物療癒櫃檯！",
+   "tags": [
+    "放置遊戲",
+    "模擬經營",
+    "休閒"
+   ],
+   "_ai": true,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "cat": "games",
+   "title": "SphereFront",
+   "developer": "SphereFront",
+   "platform": "Indie",
+   "platforms": [
+    "PC/Steam"
+   ],
+   "release": "2026 年 12 月 26 日",
+   "genre": "獨立製作、策略",
+   "price": "NT$ 76",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3127090/828ae2342ea8ff844578cb4563d5eef290573217/header.jpg?t=1798332394",
+   "imageSrc": "Steam",
+   "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3127090/c8a44e3a8598ddd786798dcacc0a3940b2cadcd6/ss_c8a44e3a8598ddd786798dcacc0a3940b2cadcd6.600x338.jpg?t=1798332394",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3127090/c8fa0c1f46d0e804d31be2fcd2d094ad14a194cd/ss_c8fa0c1f46d0e804d31be2fcd2d094ad14a194cd.600x338.jpg?t=1798332394",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3127090/6d8cabfbd8d33ec4b2dc2c180304efdfae12b204/ss_6d8cabfbd8d33ec4b2dc2c180304efdfae12b204.600x338.jpg?t=1798332394"
+   ],
+   "watch": [
+    {
+     "name": "Steam 商店頁",
+     "url": "https://store.steampowered.com/app/3127090/"
+    }
+   ],
+   "mod": "acgn",
+   "id": "games_36c6ad10b040",
+   "synopsis": "在這款遊戲中，玩家將橫跨遍及全球的龐大戰線，與超過百名玩家同場競技交火，投入規模盛大、局勢瞬息萬變的世界級多人對戰。",
+   "highlights": [
+    "支援超過百名玩家同場競技",
+    "橫跨全球的廣大戰線對決",
+    "大規模多人線上對戰"
+   ],
+   "hook": "投入超過百名玩家的大規模戰場，體驗橫跨全球的刺激多人交鋒！",
+   "tags": [
+    "多人對戰",
+    "大型戰場"
+   ],
+   "_ai": true,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "cat": "games",
+   "title": "Esports Dynasty Manager",
+   "developer": "Porcanelson Games Studio",
+   "platform": "Indie",
+   "platforms": [
+    "PC/Steam"
+   ],
+   "release": "2026 年 12 月 26 日",
+   "genre": "休閒、獨立製作、模擬",
+   "price": "NT$ 178",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109620/1b48adcdc42259fd9827419cb4bf83dda9d074f9/header.jpg?t=1798332169",
+   "imageSrc": "Steam",
+   "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109620/369fa4b9b6f182b0ae2755e7ba2f78dd9a1f9675/ss_369fa4b9b6f182b0ae2755e7ba2f78dd9a1f9675.600x338.jpg?t=1798332169",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109620/cb49118379ae90117d51bbdc5b4d9c3869da8ff9/ss_cb49118379ae90117d51bbdc5b4d9c3869da8ff9.600x338.jpg?t=1798332169",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109620/32d42a9b01e0055227ae2707108161fc9b1f13ff/ss_32d42a9b01e0055227ae2707108161fc9b1f13ff.600x338.jpg?t=1798332169"
+   ],
+   "watch": [
+    {
+     "name": "Steam 商店頁",
+     "url": "https://store.steampowered.com/app/5109620/"
+    }
+   ],
+   "mod": "acgn",
+   "id": "games_9aedf3962ebc",
+   "synopsis": "掌控屬於你的電競戰隊！在競爭激烈的MOBA領域中組建陣容、培育人才，主導選人機制與版本應對，同時管理財務及基礎設施，進軍錦標賽打造王朝。",
+   "highlights": [
+    "組建並培育專屬MOBA戰隊",
+    "主導BP選人與版本更新應對",
+    "管理戰隊財務與基礎設施"
+   ],
+   "hook": "親自打理戰隊陣容與後勤設施，主導選人策略帶領隊伍奪下錦標賽！",
+   "tags": [
+    "模擬經營",
+    "電競",
+    "MOBA",
+    "策略管理"
+   ],
+   "_ai": true,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "cat": "games",
+   "title": "Slender Baddie",
+   "developer": "SXStone",
+   "platform": "PC/Steam",
+   "platforms": [
+    "PC/Steam"
+   ],
+   "release": "2026 年 12 月 26 日",
+   "genre": "冒險",
+   "price": "NT$ 128",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607980/42922cb89a19aa91f97bb5ffc11be230d092ea56/header.jpg?t=1798323015",
+   "imageSrc": "Steam",
+   "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607980/1e42ef839f4e2f4e3bb5c143ca518381421ad8df/ss_1e42ef839f4e2f4e3bb5c143ca518381421ad8df.600x338.jpg?t=1798323015",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607980/c9b5de114254640a87e3e652bce2247b09ae99a4/ss_c9b5de114254640a87e3e652bce2247b09ae99a4.600x338.jpg?t=1798323015",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607980/53dead52e852543632fd2cf8c7e3e881cdb24d72/ss_53dead52e852543632fd2cf8c7e3e881cdb24d72.600x338.jpg?t=1798323015"
+   ],
+   "watch": [
+    {
+     "name": "Steam 商店頁",
+     "url": "https://store.steampowered.com/app/5607980/"
+    }
+   ],
+   "mod": "acgn",
+   "id": "games_48aeb53995e0",
+   "synopsis": "第一人稱恐怖遊戲，玩家將踏入鬧鬼森林。在世界逐漸變暗時避開危險，收集八張紙條與鑰匙逃脫，或是尋找六朵隱藏玫瑰以解開另類結局。",
+   "highlights": [
+    "蒐集紙條鑰匙或玫瑰雙結局",
+    "避開敵人並自訂遊戲難度",
+    "支援SFW與NSFW模式切換"
+   ],
+   "hook": "探索鬧鬼森林並在追擊下求生，還能依喜好切換健全或限制級模式！",
+   "tags": [
+    "第一人稱",
+    "恐怖",
+    "解謎逃脫"
+   ],
+   "_ai": true,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "cat": "games",
+   "title": "ProtoForge",
+   "developer": "BlackSails.com",
+   "platform": "PC/Steam",
+   "platforms": [
+    "PC/Steam",
+    "Mac"
+   ],
+   "release": "2026 年 12 月 26 日",
+   "genre": "動畫和建模、設計和繪圖、工具",
+   "price": "NT$ 28",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5573650/21a6aafe50a4bf879feb0cf9030a0eaa8ad00a31/header.jpg?t=1798320850",
+   "imageSrc": "Steam",
+   "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5573650/5baf8daf730bac7923e935220025f9b54f572a9d/ss_5baf8daf730bac7923e935220025f9b54f572a9d.600x338.jpg?t=1798320850",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5573650/8912fb42c43b02a03b7516ac29c3e5941821fa35/ss_8912fb42c43b02a03b7516ac29c3e5941821fa35.600x338.jpg?t=1798320850",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5573650/a96ba59461a8ed15440612b2297ea6cf11fe1884/ss_a96ba59461a8ed15440612b2297ea6cf11fe1884.600x338.jpg?t=1798320850"
+   ],
+   "watch": [
+    {
+     "name": "Steam 商店頁",
+     "url": "https://store.steampowered.com/app/5573650/"
+    }
+   ],
+   "mod": "acgn",
+   "id": "games_aa866e016173",
+   "synopsis": "專為3D列印設計的工具，無須帳號即可使用。能以毫米為單位編輯形狀、切孔、陣列與合併，還能將圖片轉為浮雕，並自動檢查實體規格後匯出多種模型檔。",
+   "highlights": [
+    "毫米級精細造型與布林運算",
+    "支援圖片轉浮雕與平台檢查",
+    "免帳號匯出STL等多種格式"
+   ],
+   "hook": "免登入就能快速建模與檢查實體，輕鬆搞定3D列印零件設計！",
+   "tags": [
+    "工具軟體",
+    "3D列印",
+    "建模設計"
+   ],
+   "_ai": true,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "cat": "games",
+   "title": "Grind With Your Friends",
+   "developer": "Cape North Games",
+   "platform": "Indie",
+   "platforms": [
+    "PC/Steam",
+    "Mac"
+   ],
+   "release": "即將推出：2026 年 12 月 27 日",
+   "genre": "動作、冒險、休閒",
+   "price": "未定價",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460950/e463e04dc1956b7c1d82f242f4ae8e6ec0e5834b/header.jpg?t=1798351667",
+   "imageSrc": "Steam",
+   "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460950/0b2aff87e095ac36c42b116a86f9e5fcbb6578e1/ss_0b2aff87e095ac36c42b116a86f9e5fcbb6578e1.600x338.jpg?t=1798351667",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460950/a5b9529654f6964b108bdb6401ac8896b966e393/ss_a5b9529654f6964b108bdb6401ac8896b966e393.600x338.jpg?t=1798351667",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460950/c4ce7bfe8e554629bee258ec96f18e3d2cde6ea6/ss_c4ce7bfe8e554629bee258ec96f18e3d2cde6ea6.600x338.jpg?t=1798351667"
+   ],
+   "watch": [
+    {
+     "name": "Steam 商店頁",
+     "url": "https://store.steampowered.com/app/5460950/"
+    }
+   ],
+   "mod": "acgn",
+   "id": "games_f902b16edd66",
+   "synopsis": "靈感源自經典MMORPG的奇幻RPG，支援單人或最多八人同樂。玩家能一起挖礦、釣魚、鍛造、解任務與挑戰副本頭目，全隊共享技能、背包與遊戲進度。",
+   "highlights": [
+    "支援最多八人連線冒險",
+    "全隊共享技能背包與進度",
+    "挖礦釣魚打造與地下城挑戰"
+   ],
+   "hook": "和好友一同採集、農怪下副本，共享所有進度，一人付出全隊變強！",
+   "tags": [
+    "奇幻RPG",
+    "多人合作",
+    "冒險"
+   ],
+   "_ai": true,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "cat": "novel",
+   "origin": "華文網文",
+   "title": "她死後位極人臣",
+   "author": "四藏",
+   "watch": [
+    {
+     "name": "晉江文學城",
+     "url": "https://www.jjwxc.net/onebook.php?novelid=9383466"
+    }
+   ],
+   "status": "連載中",
+   "length": "約 1 萬字",
+   "mod": "acgn",
+   "id": "novel_504849c1bd9d",
+   "synopsis": "鄭瑛死後穿成同名窮秀才，女扮男裝考取探花入朝為官。前小叔子大將軍殷玄恆找她查案後身亡，靈魂竟附身於她體內，兩人一同在朝堂平步青雲。",
+   "genre": "古代言情・穿越",
+   "setting": "設有科舉、將軍與文武百官制度的架空古代朝廷。",
+   "protagonist": "穿成窮秀才的鄭瑛，女扮男裝考上探花並位居高官。",
+   "hook": "女扮男裝科舉位極人臣，配上死者靈魂附身女主的趣味互動與打臉前夫情節！",
+   "readers": "喜愛女扮男裝、朝堂升官與歡喜冤家設定的讀者",
+   "tags": [
+    "女扮男裝",
+    "穿越",
+    "朝堂"
+   ],
+   "_ai": true,
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "cat": "novel",
+   "origin": "韓國網路小說",
+   "title_orig": "타임딜",
+   "author": "글맛",
+   "image": "https://comicthumb-phinf.pstatic.net/20261214_109/pocket_1797211649485QzJGe_JPEG/cover.jpg?type=m79",
+   "imageSrc": "Naver Series",
+   "watch": [
+    {
+     "name": "Naver Series",
+     "url": "https://series.naver.com/novel/detail.series?productNo=15158411"
+    }
+   ],
+   "mod": "acgn",
+   "id": "novel_c6bcaa0b56a6",
+   "title": "限時交易（타임딜）",
+   "_ai": true,
+   "synopsis": "",
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "cat": "novel",
+   "origin": "韓國網路小說",
+   "title_orig": "매일10시무료 시리즈 에디션",
+   "author": "비가",
+   "image": "https://comicthumb-phinf.pstatic.net/20260526_138/pocket_1779771698447wx7hj_JPEG/%C3%B5%B8%B6%C7%A5%C1%F6%28850x1250%29.jpg?type=m79",
+   "imageSrc": "Naver Series",
+   "watch": [
+    {
+     "name": "Naver Series",
+     "url": "https://series.naver.com/novel/detail.series?productNo=4130558"
+    }
+   ],
+   "mod": "acgn",
+   "id": "novel_3868f39cfc71",
+   "title": "天天10點免費 Series Edition（매일10시무료 시리즈 에디션）",
+   "_ai": true,
+   "synopsis": "",
+   "added": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "cat": "novel",
+   "origin": "韓國網路小說",
+   "title_orig": "구성성인:천계의 마구간지기가 힘을 숨김 [독점]",
+   "author": "임아소",
+   "image": "https://comicthumb-phinf.pstatic.net/20260929_204/pocket_17906695989356hwqv_JPEG/716754_cover.jpg?type=m79",
+   "imageSrc": "Naver Series",
+   "watch": [
+    {
+     "name": "Naver Series",
+     "url": "https://series.naver.com/novel/detail.series?productNo=14717817"
+    }
+   ],
+   "mod": "acgn",
+   "id": "novel_27e28ad7da4a",
+   "title": "九星聖人：天界馬伕隱藏實力 [獨家]（구성성인:천계의 마구간지기가 힘을 숨김 [독점]）",
+   "_ai": true,
+   "synopsis": "",
    "added": "2026-12-27",
    "updated": "2026-12-27"
   },
@@ -3161,53 +3755,6 @@
    "updated": "2026-12-22"
   },
   {
-   "cat": "games",
-   "title": "Discord - 聊天、玩遊戲、消磨時間",
-   "developer": "Discord Inc.",
-   "platform": "手機",
-   "platforms": [
-    "iOS",
-    "Android（多數同步）"
-   ],
-   "release": "上架 2015-05-21",
-   "genre": "社交",
-   "price": "免費",
-   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/c4/64/8cc464b3-39ae-5fdc-6b72-3011f0305781/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-   "imageSrc": "App Store",
-   "screenshots": [
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/6b/df/176bdf6b-a84a-97e9-2234-8e1a1294870b/1242x2208_-_1_GroupChat.png/392x696bb.png",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/f8/b0/aaf8b04d-aeaf-0c0a-400c-ccfb4814bd8e/1242x2208_-_2_Stream.png/392x696bb.png",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/ff/6b/7eff6b74-cd45-783d-6916-c5e5d78b9344/1242x2208_-_3_SeeWhos.png/392x696bb.png"
-   ],
-   "watch": [
-    {
-     "name": "App Store",
-     "url": "https://apps.apple.com/tw/app/discord-%E8%81%8A%E5%A4%A9-%E7%8E%A9%E9%81%8A%E6%88%B2-%E6%B6%88%E7%A3%A8%E6%99%82%E9%96%93/id985746746?uo=4"
-    },
-    {
-     "name": "Google Play 搜尋",
-     "url": "https://play.google.com/store/search?c=apps&q=Discord%20-%20%E8%81%8A%E5%A4%A9%E3%80%81%E7%8E%A9%E9%81%8A%E6%88%B2%E3%80%81%E6%B6%88%E7%A3%A8%E6%99%82%E9%96%93"
-    }
-   ],
-   "mod": "acgn",
-   "id": "games_0776ddc5ea22",
-   "synopsis": "專為遊戲玩家打造的社群通訊平台。支援文字、低延遲高畫質直播與語音聊天，提供表情符號等豐富自訂功能，能隨時與好友跨平台暢聊及同樂。",
-   "highlights": [
-    "高畫質低延遲遊戲直播",
-    "免通話即可自由進出語音群",
-    "跨PC、手機與遊戲主機支援"
-   ],
-   "hook": "專為玩家量身打造，打寶、連線、閒聊不可或缺的社群神器！",
-   "tags": [
-    "通訊社群",
-    "語音聊天",
-    "跨平台"
-   ],
-   "_ai": true,
-   "added": "2026-12-20",
-   "updated": "2026-12-22"
-  },
-  {
    "cat": "comic",
    "origin": "日漫",
    "title_orig": "魔男のイチ",
@@ -3282,439 +3829,6 @@
    "updated": "2026-12-21"
   },
   {
-   "cat": "comic",
-   "origin": "日漫",
-   "title_orig": "BORUTO-ボルト- -TWO BLUE VORTEX-",
-   "author": "岸本斉史",
-   "status": "連載中",
-   "latest": "",
-   "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx168468-FEo5x1ZZyWj4.png",
-   "imageSrc": "AniList",
-   "watch": [
-    {
-     "name": "MANGA Plus",
-     "url": "https://mangaplus.shueisha.co.jp/titles/200116"
-    },
-    {
-     "name": "MANGA Plus",
-     "url": "https://mangaplus.shueisha.co.jp/titles/100269"
-    },
-    {
-     "name": "MANGA Plus",
-     "url": "https://mangaplus.shueisha.co.jp/titles/300018"
-    }
-   ],
-   "mod": "acgn",
-   "id": "comic_78b03bba639d",
-   "title": "BORUTO 慕留人 -TWO BLUE VORTEX-",
-   "synopsis": "眾人的記憶遭到竄改，慕留人淪為遭到自己故鄉村子追殺的對象。在與佐助一同展開逃亡生活之後，等待著他的究竟會是何種嚴苛的未來？",
-   "hook": "記憶竄改淪為叛逃逃犯！慕留人與佐助亡命天涯的全新篇章。",
-   "tags": [
-    "動作",
-    "冒險",
-    "奇幻"
-   ],
-   "_ai": true,
-   "added": "2026-12-21",
-   "updated": "2026-12-21"
-  },
-  {
-   "cat": "comic",
-   "origin": "日漫",
-   "title_orig": "あかね噺",
-   "author": "末永裕樹",
-   "status": "連載中",
-   "latest": "",
-   "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx144866-ummLIg6x419I.jpg",
-   "imageSrc": "AniList",
-   "watch": [
-    {
-     "name": "MANGA Plus",
-     "url": "https://mangaplus.shueisha.co.jp/titles/100185"
-    },
-    {
-     "name": "Shonen Jump",
-     "url": "https://www.shonenjump.com/j/rensai/akane.html"
-    },
-    {
-     "name": "MANGA Plus",
-     "url": "https://mangaplus.shueisha.co.jp/titles/300021"
-    }
-   ],
-   "mod": "acgn",
-   "id": "comic_2b865deb3716",
-   "title": "朱音落語",
-   "synopsis": "落語是用肢體與言語表達一切故事的表演形式。深受其魅力吸引的少女朱音，在看著父親努力挑戰晉級測驗後，毅然踏入了這門傳統藝術的世界。",
-   "hook": "只靠言語與肢體展現故事！少女踏入傳統落語世界的奮鬥歷程。",
-   "tags": [
-    "落語",
-    "劇情",
-    "傳統藝術"
-   ],
-   "_ai": true,
-   "added": "2026-12-21",
-   "updated": "2026-12-21"
-  },
-  {
-   "cat": "comic",
-   "origin": "韓漫",
-   "title_orig": "천하제일인의 소꿉친구",
-   "author": "두부",
-   "status": "連載中",
-   "latest": "",
-   "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx180890-GRVR4m4ImzQN.jpg",
-   "imageSrc": "AniList",
-   "watch": [
-    {
-     "name": "Kakao Webtoon",
-     "url": "https://webtoon.kakao.com/content/천하제일인의-소꿉친구/4175?tab=episode"
-    },
-    {
-     "name": "KakaoPage",
-     "url": "https://page.kakao.com/content/64688681"
-    },
-    {
-     "name": "Tapas",
-     "url": "https://tapas.io/series/shadow-of-the-supreme/info"
-    }
-   ],
-   "mod": "acgn",
-   "id": "comic_e1d6714f4e1b",
-   "title": "天下第一的青梅竹馬",
-   "synopsis": "曾被譽為具家新星的具揚川，最終淪為人人憎恨的魔道武人並慘死在青梅竹馬懷中。死後意外重回過去的他，誓言不讓第二人生留下同樣的悔恨。",
-   "hook": "悔恨慘死後重返過去！魔道武人能否逆轉命運守護摯愛？",
-   "tags": [
-    "武俠",
-    "奇幻",
-    "動作"
-   ],
-   "_ai": true,
-   "added": "2026-12-21",
-   "updated": "2026-12-21"
-  },
-  {
-   "cat": "comic",
-   "origin": "韓漫",
-   "title_orig": "이번 생은 가주가 되겠습니다",
-   "author": "몬",
-   "status": "連載中",
-   "latest": "",
-   "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx130429-m3PuqOmxBgoo.png",
-   "imageSrc": "AniList",
-   "watch": [
-    {
-     "name": "KakaoPage",
-     "url": "https://page.kakao.com/content/56566288"
-    },
-    {
-     "name": "Tapas",
-     "url": "https://tapas.io/series/i-shall-master-this-family/info"
-    },
-    {
-     "name": "Piccoma",
-     "url": "https://piccoma.com/web/product/67335"
-    }
-   ],
-   "mod": "acgn",
-   "id": "comic_129d1b1b63ce",
-   "title": "今生我來當家主",
-   "synopsis": "貴族與平民之女佛倫蒂亞目睹家族因愚昧堂兄弟敗亡。重生回到七歲的她，為了守護家族榮譽、挽救父親生命，決心爭取祖父認可並奪下家主之位。",
-   "hook": "重生回七歲扭轉家族滅亡！小女孩憑智慧爭奪至高家主之位。",
-   "tags": [
-    "重生",
-    "奇幻",
-    "浪漫"
-   ],
-   "_ai": true,
-   "added": "2026-12-21",
-   "updated": "2026-12-21"
-  },
-  {
-   "cat": "comic",
-   "origin": "韓漫",
-   "title_orig": "만 년 만에 귀환한 플레이어",
-   "author": "맹주경",
-   "status": "連載中",
-   "latest": "",
-   "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx153284-roAlRmlRM7Vs.png",
-   "imageSrc": "AniList",
-   "watch": [
-    {
-     "name": "KakaoPage",
-     "url": "https://page.kakao.com/home?seriesId=59883324"
-    },
-    {
-     "name": "Tapas",
-     "url": "https://tapas.io/series/after-ten-millennia-in-hell"
-    },
-    {
-     "name": "Piccoma",
-     "url": "https://piccoma.com/web/product/121902"
-    }
-   ],
-   "mod": "acgn",
-   "id": "comic_e6d488760958",
-   "title": "歷經萬年回歸的玩家",
-   "synopsis": "統治地獄萬年的魔王吳剛宇厭倦了一切回到地球，卻發現力量被封印，而地球竟淪為怪物橫行與玩家爭鬥的遊戲世界，被迫踏上急速升級之路。",
-   "hook": "地獄魔王重返地球！力量封印下在異變世界極速狂飆升級。",
-   "tags": [
-    "奇幻",
-    "動作",
-    "冒險"
-   ],
-   "_ai": true,
-   "added": "2026-12-21",
-   "updated": "2026-12-21"
-  },
-  {
-   "cat": "comic",
-   "origin": "韓漫",
-   "title_orig": "신과 함께 레벨업",
-   "author": "오현",
-   "status": "連載中",
-   "latest": "",
-   "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx138222-PyVZk5MOWP07.png",
-   "imageSrc": "AniList",
-   "watch": [
-    {
-     "name": "KakaoPage",
-     "url": "https://page.kakao.com/home?seriesId=57311327"
-    },
-    {
-     "name": "Tapas",
-     "url": "https://tapas.io/series/level-up-with-the-gods/info"
-    },
-    {
-     "name": "Piccoma",
-     "url": "https://piccoma.com/web/product/82357"
-    }
-   ],
-   "mod": "acgn",
-   "id": "comic_56ba5b431d18",
-   "title": "與神一同升級",
-   "synopsis": "高階戰士金裕元在慘敗後重獲新生，不輕言放棄的他重返起點，透過獵殺怪物與重新習得技能，決心再次向高塔發起挑戰，展開極限的升級征途。",
-   "hook": "不甘慘敗的頂尖戰士回歸起點！再次挑戰登塔極限的狂飆之旅。",
-   "tags": [
-    "奇幻",
-    "動作",
-    "冒險"
-   ],
-   "_ai": true,
-   "added": "2026-12-21",
-   "updated": "2026-12-21"
-  },
-  {
-   "cat": "games",
-   "title": "StoneEra",
-   "developer": "Arrock Games",
-   "platform": "Indie",
-   "platforms": [
-    "PC/Steam",
-    "Mac"
-   ],
-   "release": "2026 年 12 月 20 日",
-   "genre": "獨立製作、模擬、策略",
-   "price": "NT$ 140",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057770/c3bb3801fe3dd23baeb60995d43f91c2cd8f2637/header.jpg?t=1797783471",
-   "imageSrc": "Steam",
-   "screenshots": [
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057770/86701bf12da3cd05f8f7990e960464d4a975f7a8/ss_86701bf12da3cd05f8f7990e960464d4a975f7a8.600x338.jpg?t=1797783471",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057770/c77ba699a15288540e6b13cdb4c98dc7d655335b/ss_c77ba699a15288540e6b13cdb4c98dc7d655335b.600x338.jpg?t=1797783471",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057770/6a9257bfc3cc4bff484bf35550915c5ca14d6fb0/ss_6a9257bfc3cc4bff484bf35550915c5ca14d6fb0.600x338.jpg?t=1797783471"
-   ],
-   "watch": [
-    {
-     "name": "Steam 商店頁",
-     "url": "https://store.steampowered.com/app/5057770/"
-    }
-   ],
-   "mod": "acgn",
-   "id": "games_a33e0e29c9f4",
-   "synopsis": "在這款中世紀體素殖民模擬遊戲中，玩家能重塑地形並改變河流走向。開鑿運河、用水車汲取水力，帶領村民將小營地逐步打造成繁榮的聚落。",
-   "highlights": [
-    "自由重塑地形與開鑿運河",
-    "藉由水車善用水流動力",
-    "引導村民將營地發展為聚落"
-   ],
-   "hook": "親手開鑿運河與改變河道，享受從無到有建立體素村落的成就感！",
-   "tags": [
-    "殖民模擬",
-    "體素風格",
-    "基地建設"
-   ],
-   "_ai": true,
-   "added": "2026-12-21",
-   "updated": "2026-12-21"
-  },
-  {
-   "cat": "games",
-   "title": "Clayboo",
-   "developer": "ADDVELVET",
-   "platform": "Indie",
-   "platforms": [
-    "PC/Steam"
-   ],
-   "release": "2026 年 12 月 20 日",
-   "genre": "動作、冒險、休閒",
-   "price": "NT$ 60",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5384040/5d6093266cacdbf7384434dca05c076e38e6f0bf/header.jpg?t=1797782471",
-   "imageSrc": "Steam",
-   "screenshots": [
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5384040/a92620b03c6c4b1bb03de47d173eb46013b9c493/ss_a92620b03c6c4b1bb03de47d173eb46013b9c493.600x338.jpg?t=1797782471",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5384040/b3620962118a24835df1f79b09d40d06cbe9b4d4/ss_b3620962118a24835df1f79b09d40d06cbe9b4d4.600x338.jpg?t=1797782471",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5384040/8ff69460c0059b19e81fd1b8e70e69cb5bea8911/ss_8ff69460c0059b19e81fd1b8e70e69cb5bea8911.600x338.jpg?t=1797782471"
-   ],
-   "watch": [
-    {
-     "name": "Steam 商店頁",
-     "url": "https://store.steampowered.com/app/5384040/"
-    }
-   ],
-   "mod": "acgn",
-   "id": "games_934b5442d522",
-   "synopsis": "結合捏黏土與躲貓貓的多人派對遊戲。親手捏製道具並調整形狀與顏色，巧妙融入醫院或商場等場景中，同時揪出其他玩家的作品，藏得越久分數越高！",
-   "highlights": [
-    "親手捏製黏土道具並偽裝場景",
-    "尋找可疑物品揉捏進行辨識",
-    "定期替黏土補水避免發聲暴露"
-   ],
-   "hook": "考驗偽裝創意與眼力，跟好友連線互坑絕對笑料不斷！",
-   "tags": [
-    "派對遊戲",
-    "多人連線",
-    "躲貓貓"
-   ],
-   "_ai": true,
-   "added": "2026-12-21",
-   "updated": "2026-12-21"
-  },
-  {
-   "cat": "games",
-   "title": "Bible Quest",
-   "developer": "Seb",
-   "platform": "PC/Steam",
-   "platforms": [
-    "PC/Steam"
-   ],
-   "release": "2026 年 12 月 20 日",
-   "genre": "免費遊玩",
-   "price": "免費",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407850/a38a70a88037cf234e10616a7382759423b062eb/header.jpg?t=1797781415",
-   "imageSrc": "Steam",
-   "screenshots": [
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407850/91fc7d59f431cc4cf0b680c86e759675e0e433c7/ss_91fc7d59f431cc4cf0b680c86e759675e0e433c7.600x338.jpg?t=1797781415",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407850/e960d9b8a45339534d59bd295a69de9715987e79/ss_e960d9b8a45339534d59bd295a69de9715987e79.600x338.jpg?t=1797781415",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407850/e1ad9bad73d7c3c8771a6af5bc28c5bfc06fa5e7/ss_e1ad9bad73d7c3c8771a6af5bc28c5bfc06fa5e7.600x338.jpg?t=1797781415"
-   ],
-   "watch": [
-    {
-     "name": "Steam 商店頁",
-     "url": "https://store.steampowered.com/app/5407850/"
-    }
-   ],
-   "mod": "acgn",
-   "id": "games_a42d35b30ceb",
-   "synopsis": "開啟章節就能獲取經驗值的讀經升級軟體。具備 1 到 99 級成長、六項文體技能、51 張人物卡及 131 項成就，還能跟隨進度點亮從吾珥到羅馬的地圖。",
-   "highlights": [
-    "開啟章節即可累積經驗值升級",
-    "收集51張人物卡與多項成就",
-    "隨進度點亮跨越歷史的地圖"
-   ],
-   "hook": "免登入無負擔，把閱讀聖經變成打怪升級的探索旅程。",
-   "tags": [
-    "休閒",
-    "角色扮演",
-    "教育"
-   ],
-   "_ai": true,
-   "added": "2026-12-21",
-   "updated": "2026-12-21"
-  },
-  {
-   "cat": "games",
-   "title": "我的奇異植物",
-   "developer": "KANOTYPE",
-   "platform": "Indie",
-   "platforms": [
-    "PC/Steam"
-   ],
-   "release": "2026 年 12 月 20 日",
-   "genre": "休閒、獨立製作、模擬",
-   "price": "NT$ 118",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677900/cb5a9874b6deb400776b559b44b5f4f895cd742c/header_tchinese.jpg?t=1797773254",
-   "imageSrc": "Steam",
-   "screenshots": [
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677900/03b15d88e5fe30609ff25c531d15ecefeb5ca386/ss_03b15d88e5fe30609ff25c531d15ecefeb5ca386.600x338.jpg?t=1797773254",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677900/88a6aeef04dfbab17da4763d9bccb3df9b606fc2/ss_88a6aeef04dfbab17da4763d9bccb3df9b606fc2.600x338.jpg?t=1797773254",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677900/f64e41da10eee430ce56a70b7a7d1400b85ba807/ss_f64e41da10eee430ce56a70b7a7d1400b85ba807.600x338.jpg?t=1797773254"
-   ],
-   "watch": [
-    {
-     "name": "Steam 商店頁",
-     "url": "https://store.steampowered.com/app/5677900/"
-    }
-   ],
-   "mod": "acgn",
-   "id": "games_a0a013c76895",
-   "synopsis": "種下未知種子培育奇異植物！除了澆水與撫摸，還能用火焰噴射器火烤。連蘑菇、海藻與珍珠蛤蜊都能入盆，收成後可製成標本相簿，並以代碼與好友分享。",
-   "highlights": [
-    "自由澆水、觸碰甚至火烤培育",
-    "盆栽可種植蘑菇、海藻與蛤蜊",
-    "將成果製成標本代碼分享好友"
-   ],
-   "hook": "腦洞大開的趣味植栽，各種奇異生物都能種進花盆！",
-   "tags": [
-    "模擬養成",
-    "休閒",
-    "搞怪"
-   ],
-   "_ai": true,
-   "added": "2026-12-21",
-   "updated": "2026-12-21"
-  },
-  {
-   "cat": "games",
-   "title": "GymVally",
-   "developer": "Northgig Studios",
-   "platform": "Indie",
-   "platforms": [
-    "PC/Steam"
-   ],
-   "release": "即將推出：2026 年 12 月 20 日",
-   "genre": "休閒、獨立製作、模擬",
-   "price": "未定價",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663290/0b18fa7443374c0736ec9e738426909d7469d251/header.jpg?t=1797374171",
-   "imageSrc": "Steam",
-   "screenshots": [
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663290/a5479c73126b04b6b90fae24237c894dd15a3dcf/ss_a5479c73126b04b6b90fae24237c894dd15a3dcf.600x338.jpg?t=1797374171",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663290/a1ae7d7e2cf909b6158db66a8b75a92abfd93db5/ss_a1ae7d7e2cf909b6158db66a8b75a92abfd93db5.600x338.jpg?t=1797374171",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663290/093b9692ab92677dae1eb41ddb5a67b7c75a5e69/ss_093b9692ab92677dae1eb41ddb5a67b7c75a5e69.600x338.jpg?t=1797374171"
-   ],
-   "watch": [
-    {
-     "name": "Steam 商店頁",
-     "url": "https://store.steampowered.com/app/5663290/"
-    }
-   ],
-   "mod": "acgn",
-   "id": "games_8ed9987c9346",
-   "synopsis": "充滿幽默感的低多邊形健身房大亨遊戲。玩家將車庫打造成知名健身房，規劃訓練與放鬆空間，雇用員工並服務會員，身為老闆還能親自健身和手搖高蛋白！",
-   "highlights": [
-    "規劃健身區域與添購多樣器材",
-    "招募員工並維護會員的滿意度",
-    "老闆可親自健身與搖高蛋白奶昔"
-   ],
-   "hook": "不只能經營健身房，還能親自下場推毛巾車跟搖高蛋白！",
-   "tags": [
-    "模擬經營",
-    "低多邊形",
-    "幽默"
-   ],
-   "_ai": true,
-   "added": "2026-12-21",
-   "updated": "2026-12-21"
-  },
-  {
    "cat": "novel",
    "origin": "華文網文",
    "title": "網戀對象不是人",
@@ -3739,43 +3853,6 @@
     "時空交錯",
     "相親",
     "救贖"
-   ],
-   "_ai": true,
-   "added": "2026-12-21",
-   "updated": "2026-12-21"
-  },
-  {
-   "cat": "comic",
-   "origin": "日漫",
-   "title_orig": "スキップとローファー",
-   "author": "高松美咲",
-   "status": "連載中",
-   "latest": "",
-   "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx109285-HmBZpzsO2zxd.jpg",
-   "imageSrc": "AniList",
-   "watch": [
-    {
-     "name": "Official Site",
-     "url": "https://afternoon.kodansha.co.jp/c/skiptoloafer/"
-    },
-    {
-     "name": "Comic Days",
-     "url": "https://comic-days.com/episode/10834108156642600786"
-    },
-    {
-     "name": "K MANGA",
-     "url": "https://kmanga.kodansha.com/title/10544/episode/346693"
-    }
-   ],
-   "mod": "acgn",
-   "id": "comic_dce1e43f71ff",
-   "title": "躍動青春",
-   "synopsis": "優秀鄉村女孩岩倉美津未懷抱夢想來到東京念高中，卻難以適應大都市步調。幸好她結識了個性隨和帥氣的同學志摩聰介，兩人攜手面對全新挑戰。",
-   "hook": "榮獲講談社漫畫賞與漫畫大賞提名，描繪真摯動人的青春日常！",
-   "tags": [
-    "校園",
-    "戀愛喜劇",
-    "日常"
    ],
    "_ai": true,
    "added": "2026-12-21",
@@ -4469,102 +4546,6 @@
    "mod": "acgn",
    "id": "novel_1644998262a4",
    "title": "每日10點免費（매일10시무료）",
-   "_ai": true,
-   "synopsis": "",
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "cat": "novel",
-   "origin": "韓國網路小說",
-   "title_orig": "매일10시무료",
-   "author": "한소",
-   "image": "https://comicthumb-phinf.pstatic.net/20261203_257/pocket_1796278120499vgpaM_JPEG/727979_94.jpg?type=m79",
-   "imageSrc": "Naver Series",
-   "watch": [
-    {
-     "name": "Naver Series",
-     "url": "https://series.naver.com/novel/detail.series?productNo=15105530"
-    }
-   ],
-   "mod": "acgn",
-   "id": "novel_9541725d54fa",
-   "title": "每日10點免費（매일10시무료）",
-   "_ai": true,
-   "synopsis": "",
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "cat": "novel",
-   "origin": "韓國網路小說",
-   "title_orig": "클라우스 [독점]",
-   "author": "솔체",
-   "image": "https://comicthumb-phinf.pstatic.net/20261210_259/pocket_1796866697443CGlL5_JPEG/klaus_cover.jpg?type=m79",
-   "imageSrc": "Naver Series",
-   "watch": [
-    {
-     "name": "Naver Series",
-     "url": "https://series.naver.com/novel/detail.series?productNo=15007164"
-    }
-   ],
-   "mod": "acgn",
-   "id": "novel_881198833b7a",
-   "title": "克勞斯 [獨家]（클라우스 [독점]）",
-   "tags": [
-    "韓國小說",
-    "網路小說"
-   ],
-   "_ai": true,
-   "synopsis": "",
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "cat": "novel",
-   "origin": "韓國網路小說",
-   "title_orig": "타임딜",
-   "author": "탄산수영장",
-   "image": "https://comicthumb-phinf.pstatic.net/20261204_166/pocket_1796368294739gRp5p_JPEG/%C7%D9%BD%C9_%C6%AF%C7%E3%B0%A1_%B3%BB_%B0%C7_%C1%D9_%B8%F0%B8%A3%B0%ED_%C7%D8%B0%ED%B4%E7%C7%D4_%C5%B8%C0%CC%C6%B2_%C3%D6%C1%BE.jpg?type=m79",
-   "imageSrc": "Naver Series",
-   "watch": [
-    {
-     "name": "Naver Series",
-     "url": "https://series.naver.com/novel/detail.series?productNo=15122850"
-    }
-   ],
-   "mod": "acgn",
-   "id": "novel_f3f5177502fc",
-   "title": "限時特惠（타임딜）",
-   "tags": [
-    "韓國小說",
-    "網路小說"
-   ],
-   "_ai": true,
-   "synopsis": "",
-   "added": "2026-12-12",
-   "updated": "2026-12-12"
-  },
-  {
-   "cat": "novel",
-   "origin": "韓國網路小說",
-   "title_orig": "타임딜",
-   "author": "틈새솔",
-   "image": "https://comicthumb-phinf.pstatic.net/20261123_148/pocket_179541109115515EMK_JPEG/cover.jpg?type=m79",
-   "imageSrc": "Naver Series",
-   "watch": [
-    {
-     "name": "Naver Series",
-     "url": "https://series.naver.com/novel/detail.series?productNo=15056482"
-    }
-   ],
-   "mod": "acgn",
-   "id": "novel_96ccd79ce906",
-   "title": "限時特惠（타임딜）",
-   "tags": [
-    "韓國小說",
-    "網路小說"
-   ],
    "_ai": true,
    "synopsis": "",
    "added": "2026-12-12",
