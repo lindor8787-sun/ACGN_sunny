@@ -1566,5 +1566,245 @@
   "syn": "bulletin, circular, digest",
   "ant": "—",
   "confuse": "不同於面向大眾的 newspaper（報紙），newsletter 是針對特定會員、訂閱戶或員工發送的專門資訊通訊。"
+ },
+ "余儀ない": {
+  "lang": "ja",
+  "ph": "よぎない",
+  "level": "JLPT N1",
+  "forms": "余儀なくされる（動詞短語）、余儀なく（副詞形）",
+  "senses": [
+   {
+    "pos": "形容詞",
+    "zh": "不得不的、無奈的、迫不得已的",
+    "def": "他に方法がない。そうするより仕方がない。",
+    "ex": "業績の急速な悪化に伴い、当社は人員削減という余儀ない決断を下さざるを得なかった。",
+    "exZh": "隨著業績急速惡化，本公司不得不做出裁員的無奈決定。",
+    "scene": "企業經營危機公告或組織重組決策"
+   }
+  ],
+  "syn": "やむを得ない、不可避の",
+  "ant": "自発的な、任意の",
+  "confuse": "「余儀ない」本身為形容詞修飾名詞（如：余儀ない事情）；商業上極常以被動句型「余儀なくされる」（被迫……）出現，非自願性語氣強烈。"
+ },
+ "先立つ": {
+  "lang": "ja",
+  "ph": "さきだつ",
+  "level": "JLPT N1",
+  "forms": "先立ち（名詞形/連用形）、先立って（接續形式）",
+  "senses": [
+   {
+    "pos": "自動詞",
+    "zh": "在……之前、居首要地位",
+    "def": "ある物事よりも前に行われる。また、重要視される。",
+    "ex": "新製品のグローバル展開に先立ち、関係各社の法務担当者を招いてコンプライアンス研修を実施した。",
+    "exZh": "在推動新產品全球布局之前，我們邀請了相關合作企業的法務主管進行法規遵循培訓。",
+    "scene": "商業專案推展前的準備工作與會議公告"
+   },
+   {
+    "pos": "自動詞",
+    "zh": "先行離世、早死",
+    "def": "ある人より先に死ぬ。",
+    "ex": "前任のプロジェクトマネージャーに先立たれ、チームは大きな精神的打撃を受けた。",
+    "exZh": "前任專案經理先行過世，給團隊帶來了巨大的精神打擊。",
+    "scene": "悼念或人事不可抗力變更通知"
+   },
+   {
+    "pos": "自動詞",
+    "zh": "首要具備、不可或缺（常用於「先立つもの」指資金）",
+    "def": "物事を始めるにあたって、まず必要不可欠なもの（特に金銭）として存在する。",
+    "ex": "海外進出を検討するのは良いが、先立つものがなければ計画は頓挫してしまう。",
+    "exZh": "考慮開拓海外市場固然很好，但如果缺少最關鍵的資金，計畫終將受挫。",
+    "scene": "預算編列與投資可行性評估會議"
+   }
+  ],
+  "syn": "先行する、先んじる",
+  "ant": "後れる",
+  "confuse": "商務書面常用「〜に先立って」（相當於英文 prior to），口語中「先立つもの」則為借代「金錢、盤纏」的委婉慣用句。"
+ },
+ "audit": {
+  "lang": "en",
+  "ph": "/ˈɔːdɪt/",
+  "level": "C1",
+  "forms": "audits, audited, auditing, auditor (n.)",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "審計、查帳、稽核",
+    "def": "An official examination of an organization's accounts and financial records.",
+    "ex": "The internal audit revealed several compliance risks in our quarterly procurement process.",
+    "exZh": "內部稽核揭露了我們季度採購流程中存在的數個合規風險。",
+    "scene": "財務報告與法規遵循檢視"
+   },
+   {
+    "pos": "v.",
+    "zh": "審查、稽核（帳目或流程）",
+    "def": "To officially examine the financial accounts or procedures of an organization.",
+    "ex": "An external accounting firm will audit our annual financial statements next week.",
+    "exZh": "外部會計師事務所將於下週查核我們的年度財務報表。",
+    "scene": "會計查帳與供應商資格查驗"
+   },
+   {
+    "pos": "v.",
+    "zh": "旁聽（課程）",
+    "def": "To attend a course of study without receiving academic credit.",
+    "ex": "To sharpen her project management skills, she received permission to audit the advanced analytics seminar.",
+    "exZh": "為了精進專案管理技能，她獲得許可旁聽高階數據分析研討課。",
+    "scene": "職場進修與在職訓練"
+   }
+  ],
+  "syn": "inspect, scrutinize, examine",
+  "ant": "—",
+  "confuse": "與 review 相比，audit 指依法規或嚴格標準進行的「正式、制度化查核」，法律及財務效力高於 review。"
+ },
+ "transform": {
+  "lang": "en",
+  "ph": "/trænsˈfɔːrm/",
+  "level": "B2",
+  "forms": "transforms, transformed, transforming, transformation (n.), transformative (adj.)",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "徹底改變、使轉型",
+    "def": "To completely change the appearance, form, or character of something, especially to improve it.",
+    "ex": "The new CEO plans to transform the traditional retail business into an agile e-commerce platform.",
+    "exZh": "新任執行長計劃將傳統零售業務轉型為敏捷的電子商務平台。",
+    "scene": "組織架構調整與數位轉型策略會議"
+   },
+   {
+    "pos": "v.",
+    "zh": "轉換（能量、形態或信號）",
+    "def": "To change the nature, state, or form of something from one to another.",
+    "ex": "The newly installed solar arrays transform sunlight directly into electricity for our production facility.",
+    "exZh": "新安裝的太陽能陣列將陽光直接轉換為我們生產廠房所需的電力。",
+    "scene": "工廠設施、綠能與工程運作說明"
+   }
+  ],
+  "syn": "revolutionize, remodel, convert",
+  "ant": "preserve, maintain",
+  "confuse": "transform 強調本質或結構上的「徹底轉變」；modify 僅指局部的「小幅修改」；transfer 則是「位置或產權的移動轉讓」。"
+ },
+ "execute": {
+  "lang": "en",
+  "ph": "/ˈeksɪkjuːt/",
+  "level": "B2",
+  "forms": "executes, executed, executing, execution (n.), executive (adj./n.)",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "執行、實行（計畫或命令）",
+    "def": "To carry out or put into effect a plan, order, or course of action.",
+    "ex": "The operations team executed the strategic expansion plan precisely according to schedule.",
+    "exZh": "營運團隊嚴格按照時程精準執行了策略擴張計畫。",
+    "scene": "專案落實與營運績效考核"
+   },
+   {
+    "pos": "v.",
+    "zh": "簽署使生效（合約或法律文件）",
+    "def": "To make a legal document valid, especially by signing or sealing it.",
+    "ex": "Both authorized representatives executed the joint-venture contract yesterday afternoon.",
+    "exZh": "雙方的授權代表已於昨日下午正式簽署該合資合約使其生效。",
+    "scene": "商業合約締結與法務用印流程"
+   },
+   {
+    "pos": "v.",
+    "zh": "處決、執行死刑",
+    "def": "To put someone to death as a legally imposed sentence.",
+    "ex": "Under the historical military code, deserters caught during wartime were executed.",
+    "exZh": "在歷史上的軍法規定下，戰時被俘的逃兵會被依法處決。",
+    "scene": "法律歷史或刑政背景文件"
+   }
+  ],
+  "syn": "implement, carry out, enforce",
+  "ant": "halt, suspend",
+  "confuse": "商業上常指「執行計畫」或「使合約生效（如 executed agreement 指已簽署生效之合約）」；在資訊領域亦可指「執行程式碼」（run）。"
+ },
+ "compensate": {
+  "lang": "en",
+  "ph": "/ˈkɑːmpənseɪt/",
+  "level": "B2",
+  "forms": "compensates, compensated, compensating, compensation (n.), compensatory (adj.)",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "賠償、補償（損失或傷害）",
+    "def": "To pay someone money because of injury, loss, or damage that they have suffered.",
+    "ex": "The logistics provider agreed to compensate our firm for the goods damaged during transit.",
+    "exZh": "物流業者同意賠償本公司在運輸途中受損的貨物損失。",
+    "scene": "商務索賠、保險理賠與物流糾紛協商"
+   },
+   {
+    "pos": "v.",
+    "zh": "給付報酬、給付薪資",
+    "def": "To provide someone with payment or benefits in exchange for their labor or services.",
+    "ex": "The firm compensates its software engineers with competitive base pay and equity grants.",
+    "exZh": "該公司以極具競爭力的底薪與股權激勵來給付軟體工程師報酬。",
+    "scene": "人力資源管理與薪酬福利制度設計"
+   },
+   {
+    "pos": "v.",
+    "zh": "彌補、抵消（缺點或不足）",
+    "def": "To provide something good to balance or reduce the bad effect of something else.",
+    "ex": "His exceptional analytical ability compensates for his lack of domain experience.",
+    "exZh": "他卓越的分析能力彌補了他專業領域經驗的不足。",
+    "scene": "員工績效面談與人才能力評估"
+   }
+  ],
+  "syn": "reimburse, indemnify, offset, remunerate",
+  "ant": "penalize, deprive",
+  "confuse": "及物動詞表示「賠償/給付某人報酬」（compensate someone）；不及物動詞加介系詞 for 表示「補償損失」或「彌補缺點」（compensate for something）。"
+ },
+ "standardize": {
+  "lang": "en",
+  "ph": "/ˈstændərdaɪz/",
+  "level": "C1",
+  "forms": "standardizes, standardized, standardizing, standardization (n.)",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "使標準化、使規格化、使常規化",
+    "def": "To make things of the same type have the same basic features or follow the same system.",
+    "ex": "We must standardize the customer service workflows across all overseas branches to guarantee uniform brand quality.",
+    "exZh": "我們必須將所有海外分公司的客服工作流程標準化，以確保一致的品牌服務品質。",
+    "scene": "跨國營運管理與標準作業程序（SOP）建立"
+   }
+  ],
+  "syn": "normalize, systematize, homogenize",
+  "ant": "customize, diversify, differentiate",
+  "confuse": "standardize 側重統一各項程序、產品的規格與品質標準；normalize 則偏向「使情況恢復正常或符合常態統計分佈」。"
+ },
+ "initiate": {
+  "lang": "en",
+  "ph": "/ɪˈnɪʃieɪt/",
+  "level": "C1",
+  "forms": "initiates, initiated, initiating, initiation (n.), initiative (n./adj.)",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "發起、啟動、開始",
+    "def": "To cause a process or action to begin.",
+    "ex": "The board decided to initiate an independent investigation into the unauthorized data leak.",
+    "exZh": "董事會決定對未授權的數據外洩事件發起獨立調查。",
+    "scene": "高層決策、危機處理與專案開展"
+   },
+   {
+    "pos": "v.",
+    "zh": "傳授入門知識、引領入門",
+    "def": "To teach someone the basic facts or ideas about a subject or skill.",
+    "ex": "During the mentorship program, senior architects initiated the junior developers into cloud-native design.",
+    "exZh": "在導師制度中，資深架構師引領初階工程師掌握雲端原生設計的要領。",
+    "scene": "員工教育訓練與內部技能傳承"
+   },
+   {
+    "pos": "v.",
+    "zh": "接納為會員、接納入會（常經由特定儀式）",
+    "def": "To formally admit someone into a group, society, or organization, often through a ceremony.",
+    "ex": "Only industry leaders with verified achievements are initiated into the advisory fellowship.",
+    "exZh": "僅有具備驗證成就的業界領袖方能獲准加入該諮詢院士學會。",
+    "scene": "專業社團、學會或榮譽組織的成員准入"
+   }
+  ],
+  "syn": "commence, launch, inaugurate",
+  "ant": "terminate, conclude, halt",
+  "confuse": "動詞讀作 /ɪˈnɪʃieɪt/；名詞形式 initiate 讀作 /ɪˈnɪʃiət/，指「新進者、被接納者」；注意避免與 initiative（倡議、主動性）混為同一詞性。"
  }
 }
