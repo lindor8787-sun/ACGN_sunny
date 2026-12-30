@@ -1,9 +1,95 @@
 {
  "meta": {
-  "last_updated": "2026-12-30T17:16+08:00",
+  "last_updated": "2026-12-31T03:48+08:00",
   "seed": false
  },
  "items": [
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "The 10 Most Popular HBR Articles of December 2026",
+   "url": "https://hbr.org/2026/12/the-10-most-popular-hbr-articles-of-december-2026",
+   "source": "Harvard Business Review",
+   "original": "Top reads on building risk tolerance, clarifying corporate strategy, managing workplace interruptions, and more.",
+   "id": "en_6e9e63e25c4a",
+   "translation": "精選熱門讀物，內容涵蓋建立風險承受度、釐清企業策略、管理職場干擾等多元主題。",
+   "points": [
+    "risk tolerance = 風險承受度（評估個人或組織願意承擔的不確定性程度）",
+    "corporate strategy = 企業策略（組織為達成長期目標所制定的整體方針）",
+    "workplace interruptions = 職場干擾（工作中打斷專注力的人事物）"
+   ],
+   "category": "報告撰寫",
+   "difficulty": "中級",
+   "dictWord": "risk tolerance",
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "A Year of “Life’s Work” Interviews",
+   "url": "https://hbr.org/2026/12/a-year-of-lifes-work-interviews",
+   "source": "Harvard Business Review",
+   "original": "What we learned from Dionne Warwick, Jet Li, José Andrés, and others in 2026.",
+   "id": "en_6f8103d5b427",
+   "translation": "我們在 2026 年從狄昂．華薇克、李連杰、荷西．安德烈斯等人身上所汲取的寶貴經驗。",
+   "points": [
+    "learn from = 從……汲取經驗（借鑑他人成功或失敗之處）",
+    "and others = 以及其他人士（商務列舉重要人物後的常用概括用語）",
+    "key takeaways = 核心心得（常用於總結從他人分享中學到的要點）"
+   ],
+   "category": "人脈拓展",
+   "difficulty": "初級",
+   "dictWord": "learn from",
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜に伴い／〜に伴って",
+   "level": "N2",
+   "category": "文法",
+   "original": "本社の移転に伴い、来月1日より電話番号およびFAX番号が変更となりますのでご案内申し上げます。",
+   "translation": "隨著總公司搬遷，電話及傳真號碼將自下個月1日起變更，特此向您通知。",
+   "points": [
+    "【N2文法】接續方式為「名詞」或「動詞辭書形＋に伴い／に伴って」，表示伴隨著前項事態的發生或改變，後項也隨之產生連帶變化或相應處置，語氣嚴肅正式。",
+    "【商用場景】常用於企業官方公告、組織改組、規章修改或系統升級等正式業務通知，向客戶或合作夥伴說明變化所帶來的後續配套措施。",
+    "【例句對照】新システムの導入に伴い、業務フローの見直しを行っております。（隨著新系統的上線，我們目前正在重新審視業務流程。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "伴う",
+   "id": "ja_6e263b8688ab",
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜につきまして（は）",
+   "level": "N3",
+   "category": "ビジネス",
+   "original": "先ほどお問い合わせいただきました製品の納期につきましては、工場に確認が取れ次第、本日中にご連絡差し上げます。",
+   "translation": "關於您方才詢問的產品交期，一旦與工廠確認完畢，我們會在今天之內與您聯繫。",
+   "points": [
+    "【N3文法】為「〜について（關於……）」的丁寧語／鄭重語表達，接續方式為「名詞＋につきまして（は）」，在商業場合中用來鄭重提出即將討論或說明的議題主題。",
+    "【商用場景】商務電子郵件與商談對話中最經典的主題引入語，比「について」更加客氣專業，適合用在回覆客戶提問、會議開場引言或合約條款說明。",
+    "【例句對照】新規事業の予算案につきましては、次回の役員会議にてご説明いたします。（關於新事業的預算案，將在下次的董事會議中向各位說明。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "つく",
+   "id": "ja_26446252fa1e",
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
   {
    "mod": "lang",
    "cat": "en",
@@ -525,109 +611,6 @@
    "id": "ja_f667a7e602f3",
    "added": "2026-12-24",
    "updated": "2026-12-24"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "Losing the Career You Love",
-   "url": "https://hbr.org/2026/12/losing-the-career-you-love",
-   "source": "Harvard Business Review",
-   "original": "It brings a particularly desolate feeling of grief.",
-   "id": "en_2ba5a547c0f0",
-   "translation": "這帶來了一種格外淒涼的悲痛感。",
-   "points": [
-    "bring a feeling of = 帶來...的感覺",
-    "particularly desolate = 格外淒涼、極度孤寂",
-    "feeling of grief = 悲痛感、深沉的悲傷"
-   ],
-   "category": "商業詞彙",
-   "difficulty": "高級",
-   "dictWord": "desolate",
-   "added": "2026-12-23",
-   "updated": "2026-12-23"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "Think Scientifically. Act with Confidence.",
-   "url": "https://hbr.org/2026/12/think-scientifically-act-with-confidence",
-   "source": "Harvard Business Review",
-   "original": "An HBR Executive Masterclass with HBS professor Stefan Thomke.",
-   "id": "en_5cdd6ba4ccfa",
-   "translation": "一場由哈佛商學院教授 Stefan Thomke 主講的《哈佛商業評論》高階主管大師班。",
-   "points": [
-    "executive masterclass = 高階主管大師班",
-    "with professor = 由...教授主講",
-    "business school = 商學院"
-   ],
-   "category": "商業詞彙",
-   "difficulty": "初級",
-   "dictWord": "masterclass",
-   "added": "2026-12-23",
-   "updated": "2026-12-23"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "What Does AI Really Mean for SaaS Companies?",
-   "url": "https://hbr.org/2026/12/what-does-ai-really-mean-for-saas-companies",
-   "source": "Harvard Business Review",
-   "original": "Research on where legacy firms still have an advantage—and where they don’t.",
-   "id": "en_e494b13685c1",
-   "translation": "針對傳統企業在哪些面向仍具備優勢、又在哪些面向處於劣勢的相關研究。",
-   "points": [
-    "research on = 針對...的研究",
-    "legacy firms = 傳統企業、老牌公司",
-    "have an advantage = 擁有優勢、具備優勢"
-   ],
-   "category": "商業詞彙",
-   "difficulty": "中級",
-   "dictWord": "legacy firms",
-   "added": "2026-12-23",
-   "updated": "2026-12-23"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "How a Family Business Passed the Torch to Its First Non-Family CEO",
-   "url": "https://hbr.org/podcast/2026/12/how-a-family-business-passed-the-torch-to-its-first-non-family-ceo",
-   "source": "Harvard Business Review",
-   "original": "A look into how Egyptian rugmaker Oriental Weavers navigated succession, global crises, and appointing its first outside CEO.",
-   "id": "en_f54a7c598386",
-   "translation": "深入探討埃及地毯製造商 Oriental Weavers 如何因應接班傳承、全球危機，並任命其首位外部執行長。",
-   "points": [
-    "a look into = 深入探討、檢視",
-    "navigate succession = 妥善因應接班傳承",
-    "appoint an outside CEO = 任命外部執行長"
-   ],
-   "category": "商業詞彙",
-   "difficulty": "高級",
-   "dictWord": "succession",
-   "added": "2026-12-23",
-   "updated": "2026-12-23"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜にほかならない",
-   "level": "N1",
-   "category": "文法",
-   "original": "今回のプロジェクト成功は、チーム全員の努力の賜物にほかならない。",
-   "translation": "這次專案的成功，正是全體團隊努力的結晶。",
-   "points": [
-    "【N1文法】表示「正是……」、「無非是……」，強烈斷定某事是唯一的理由或本質。",
-    "【商用場景】適用於年終致詞、專案結案報告或對合作夥伴表達謝意時，強調關鍵因素或核心價值。",
-    "【例句對照】この決定は会社全体の将来を見据えた判断にほかならない。（這項決定正是著眼於公司全體未來的判斷。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "にほかならない",
-   "id": "ja_883d41b4d2ac",
-   "added": "2026-12-23",
-   "updated": "2026-12-23"
   }
  ]
 }
