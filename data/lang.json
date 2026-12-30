@@ -1,9 +1,135 @@
 {
  "meta": {
-  "last_updated": "2026-12-28T17:43+08:00",
+  "last_updated": "2026-12-30T17:16+08:00",
   "seed": false
  },
  "items": [
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "HBR Subscribers’ Top Articles of 2026",
+   "url": "https://hbr.org/2026/12/hbr-subscribers-top-articles-of-2026",
+   "source": "Harvard Business Review",
+   "original": "Topics include organizational transformation, leadership, and what truly makes a great team.",
+   "id": "en_44bf1aa83e5e",
+   "translation": "主題包含組織轉型、領導力，以及是什麼真正造就了一個優秀的團隊。",
+   "points": [
+    "organizational transformation = 組織轉型",
+    "leadership = 領導力",
+    "truly makes a great team = 真正造就優秀團隊"
+   ],
+   "category": "商業詞彙",
+   "difficulty": "初級",
+   "dictWord": "transformation",
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "The Conversations Leaders Need to Keep Having in 2027",
+   "url": "https://hbr.org/podcast/2026/12/the-conversations-leaders-need-to-keep-having-in-2027",
+   "source": "Harvard Business Review",
+   "original": "IdeaCast hosts Alison Beard and Adi Ignatius discuss what we learned about AI, geopolitics, moral leadership and more in 2026 and what to expect this year.",
+   "id": "en_e2d203777360",
+   "translation": "IdeaCast主持人愛莉森·比爾德與阿迪·伊格ナ修斯探討我們在2026年對人工智慧、地緣政治、道義領導力等方面的學習，以及今年該有什麼樣的期望。",
+   "points": [
+    "geopolitics = 地緣政治",
+    "moral leadership = 道義領導力",
+    "what to expect = 有何期望"
+   ],
+   "category": "會議英文",
+   "difficulty": "中級",
+   "dictWord": "geopolitics",
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "The Most Popular HBR IdeaCast Episodes of 2026",
+   "url": "https://hbr.org/2026/12/the-most-popular-hbr-ideacast-episodes-of-2026",
+   "source": "Harvard Business Review",
+   "original": "Listeners sought advice on effectively using AI, navigating change, and managing conflict.",
+   "id": "en_68e42841e021",
+   "translation": "聽眾尋求關於有效運用人工智慧、應對變革以及管理衝突的建議。",
+   "points": [
+    "sought advice on = 尋求關於...的建議",
+    "navigating change = 應對變革",
+    "managing conflict = 管理衝突"
+   ],
+   "category": "會議英文",
+   "difficulty": "中級",
+   "dictWord": "navigating",
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "The Charts That Help Explain 2026",
+   "url": "https://hbr.org/2026/12/the-charts-that-help-explain-2026",
+   "source": "Harvard Business Review",
+   "original": "A look at what AI actually changed about work this year.",
+   "id": "en_81d1cb4ce007",
+   "translation": "一探人工智慧今年實際上對工作帶來了什麼改變。",
+   "points": [
+    "A look at = 一探... / 檢視...",
+    "actually changed = 實際上改變了",
+    "about work = 關於工作"
+   ],
+   "category": "簡報英文",
+   "difficulty": "初級",
+   "dictWord": "actually",
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜を禁得ない",
+   "level": "N1",
+   "category": "文法",
+   "original": "これほどの重大な不祥事が発生したことに対し、経営陣の一人として遺憾の意を禁得ない。",
+   "translation": "對於發生如此重大的不祥事，身為經營團隊的一員，實在禁不住感到遺憾。",
+   "points": [
+    "【N1文法】表示某種強烈的感情或情緒自然湧現、無法壓抑，常與「涙」、「同情」、「驚き」或「遺憾」等詞彙搭配使用。",
+    "【商用場景】多用於官方聲明、正式書信或內部嚴肅報告中，表達對重大失誤或不幸事件的深切情感。",
+    "【例句對照】他的卓越表現實在令人佩服：彼の卓越した手腕には感服せざるを得ない（亦可表達情感，但「禁得ない」偏重心情無法克制）。"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "禁得ない",
+   "id": "ja_6afece0e71b3",
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜に足る",
+   "level": "N1",
+   "category": "文法",
+   "original": "彼の綿密な市場調査に基づく提案は、今後の新規事業の投資判断に足るものと評価されている。",
+   "translation": "他基於嚴密市場調查所提出的企劃，被評價為具有充分價值，足以作為今後新事業投資決策的依據。",
+   "points": [
+    "【N1文法】表示具備與某個評價、資格或行動相對應的價值或充分條件，意為「值得……」、「足以……」。",
+    "【商用場景】常見於業務評估、提案審查、績效考核等正式商務場景，用來肯定某事物的價值或信賴度。",
+    "【例句對照】這份資料非常可靠，絕對值得信賴：このデータは信頼するに足りる正確な情報です。"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "足る",
+   "id": "ja_b732a1a799e5",
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
   {
    "mod": "lang",
    "cat": "ja",
@@ -502,241 +628,6 @@
    "id": "ja_883d41b4d2ac",
    "added": "2026-12-23",
    "updated": "2026-12-23"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "When Green Means Cheaper, Faster, and Better",
-   "url": "https://hbr.org/2026/12/when-green-means-cheaper-faster-and-better",
-   "source": "Harvard Business Review",
-   "original": "In the face of political, physical, and economic realities, low-emission approaches offer companies real competitive advantages.",
-   "id": "en_a7af43c9819c",
-   "translation": "面對政治、實體環境與經濟現實的挑戰，低碳排方案能為企業帶來實質的競爭優勢。",
-   "points": [
-    "in the face of = 面對（困難或挑戰時）",
-    "low-emission approach = 低碳排放做法／方案",
-    "competitive advantage = 競爭優勢"
-   ],
-   "category": "報告撰寫",
-   "difficulty": "中級",
-   "dictWord": "competitive advantage",
-   "added": "2026-12-22",
-   "updated": "2026-12-22"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "Investment Is Pouring into AI. What Does That Mean for Everyone Else?",
-   "url": "https://hbr.org/2026/12/investment-is-pouring-into-ai-what-does-that-mean-for-everyone-else",
-   "source": "Harvard Business Review",
-   "original": "How leaders should navigate major shifts in capital allocation—and the new divide this dynamic is creating.",
-   "id": "en_4f5fbd4d23f2",
-   "translation": "領導者應如何因應資本配置的重大轉移，以及此動態局勢所造成的全新分歧。",
-   "points": [
-    "navigate major shifts = 因應／駕馭重大轉變",
-    "capital allocation = 資本配置",
-    "create a divide = 造成分歧／鴻溝"
-   ],
-   "category": "報告撰寫",
-   "difficulty": "高級",
-   "dictWord": "capital allocation",
-   "added": "2026-12-22",
-   "updated": "2026-12-22"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "2026: The Year of Overwork and Overwhelm",
-   "url": "https://hbr.org/2026/12/2026-the-year-of-overwork-and-overwhelm",
-   "source": "Harvard Business Review",
-   "original": "Research and ideas that marked a year of stress and exhaustion—and strategies that can help.",
-   "id": "en_bfe27a098aeb",
-   "translation": "記錄這充斥壓力與精疲力竭一年的研究與觀點，以及能提供協助的因應策略。",
-   "points": [
-    "mark a year of = 成為……一年的標誌／寫照",
-    "stress and exhaustion = 壓力與身心俱疲",
-    "strategies that can help = 能有所助益的策略"
-   ],
-   "category": "商用慣用語",
-   "difficulty": "中級",
-   "dictWord": "exhaustion",
-   "added": "2026-12-22",
-   "updated": "2026-12-22"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜につき",
-   "level": "N2",
-   "category": "文法",
-   "original": "本日は棚卸業務につき、誠に勝手ながら午後5時にて閉店とさせていただきます。",
-   "translation": "今日因進行盤點作業，本公司將於下午5點提早打烊，造成不便敬請見諒。",
-   "points": [
-    "【N2文法】接續為「名詞＋につき」，表示「因為……／由於……」的理由與原因，屬於莊重的書面用語。",
-    "【商用場景】廣泛用於公文、店面公告、官方網站通知等，向顧客或合作夥伴正式說明休假、營業時間變更、施工等客觀理由。",
-    "【例句對照】システムメンテナンス中につき、ただいま本サービスをご利用いただけません。（因系統維護中，目前暫時無法使用本服務。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "つき",
-   "id": "ja_c0d78b5b6078",
-   "added": "2026-12-22",
-   "updated": "2026-12-22"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "お／ご〜申し上げます",
-   "level": "N3",
-   "category": "敬語",
-   "original": "貴社のますますのご発展を心よりお祈り申し上げます。",
-   "translation": "衷心祝願貴公司業務蒸蒸日上、蓬勃發展。",
-   "points": [
-    "【N3敬語】接續為「お＋動詞ます形去ます／ご＋漢語名詞＋申し上げます」，為謙讓語句型，表示自己向對方做出某動作，語氣比「〜いたします」更為鄭重。",
-    "【商用場景】商務書信與 Email 的經典結尾問候、致謝或致歉，如「お礼申し上げます（致謝）」、「お詫び申し上げます（致歉）」。",
-    "【例句對照】この度の不手際につきまして、深くお詫び申し上げます。（關於此次的疏失，在此向您致上最深的歉意。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "申し上げる",
-   "id": "ja_d3583e45fdad",
-   "added": "2026-12-22",
-   "updated": "2026-12-22"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜を皮切りに",
-   "level": "N1",
-   "category": "ビジネス",
-   "original": "新商品の発売を皮切りに、全国で大規模なプロモーションを展開いたします。",
-   "translation": "以新商品的發售為起點，我們將在全國展開大規模的宣傳活動。",
-   "points": [
-    "【N1文法】用法說明：表示「以此為開端、起點」，隨後發生一連串相同性質或規模擴大的事情。",
-    "【商用場景】使用時機：適用於企業發表新產品、拓展業務或舉辦系列活動時的正式對外公告或簡報。",
-    "【例句對照】另一個例句：東京での公演を皮切りに、アジアツアーをスタートします。"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "皮切り",
-   "id": "ja_99a44646f289",
-   "added": "2026-12-22",
-   "updated": "2026-12-22"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "Making It Safe to Speak Up About AI",
-   "url": "https://hbr.org/2026/12/making-it-safe-to-speak-up-about-ai",
-   "source": "Harvard Business Review",
-   "original": "HBS professor Amy Edmondson on how to ensure that fear doesn’t undermine your transformation efforts.",
-   "id": "en_7b18b11f629b",
-   "translation": "哈佛商學院教授艾美·艾德蒙森說明如何確保恐懼不會削弱企業轉型的成效。",
-   "points": [
-    "ensure that = 確保；保證",
-    "undermine efforts = 削弱努力；破壞成效",
-    "transformation efforts = 轉型舉措；轉型推動工作"
-   ],
-   "category": "商業詞彙",
-   "difficulty": "中級",
-   "dictWord": "undermine",
-   "added": "2026-12-21",
-   "updated": "2026-12-21"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "3 M&A Earnout Traps that Can Result in Litigation",
-   "url": "https://hbr.org/2026/12/3-ma-earnout-traps-that-can-result-in-litigation",
-   "source": "Harvard Business Review",
-   "original": "Research shows that legal issues typically arise from the language of the earnout clauses and in the way they are structured.",
-   "id": "en_3ef152aae6ff",
-   "translation": "研究顯示，法律爭議通常源自於盈利結算條款的措辭及其結構設計方式。",
-   "points": [
-    "research shows that = 研究顯示；研究表明",
-    "arise from = 源自於；由……引起",
-    "earnout clause = 盈利結算條款；獲利能力給付條款"
-   ],
-   "category": "商業詞彙",
-   "difficulty": "高級",
-   "dictWord": "earnout",
-   "added": "2026-12-21",
-   "updated": "2026-12-21"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "Leading in Your Second Language",
-   "url": "https://hbr.org/2026/12/leading-in-your-second-language",
-   "source": "Harvard Business Review",
-   "original": "Even experienced leaders can doubt themselves. Here are four mindset shifts you can make.",
-   "id": "en_f848c89abc97",
-   "translation": "即便是經驗豐富的領導者也可能會自我懷疑。以下是您可以進行的四種思維模式轉變。",
-   "points": [
-    "doubt oneself = 自我懷疑；缺乏自信",
-    "mindset shift = 心態轉變；思維模式轉換",
-    "make a shift = 做出改變；進行轉變"
-   ],
-   "category": "簡報英文",
-   "difficulty": "初級",
-   "dictWord": "mindset shift",
-   "added": "2026-12-21",
-   "updated": "2026-12-21"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜に鑑みて（にかんがみて）",
-   "level": "N1",
-   "category": "文法",
-   "original": "昨今の急激な為替変動および原材料価格の高騰に鑑み、誠に不本意ではございますが、製品価格の改定を実施させていただく運びとなりました。",
-   "translation": "鑑於近來匯率劇烈變動及原材料價格飆漲，敝司深感無奈，但仍不得不著手實施產品價格調整。",
-   "points": [
-    "【N1文法】接續為「名詞＋に鑑み（て）」，表示「考慮到～」、「鑑於～」的情況，多作為做出某項重大判斷或方針變更的前提依據，語氣極為莊重正式。",
-    "【商用場景】多用於官方公文、股東大會報告或向合作夥伴發布調漲價格、縮小業務規模、變更方針等重要決策時，說明其背後不得已的客觀因素。",
-    "【例句對照】市場環境の変化に鑑み、新規事業への投資計画を一旦見直すことといたしました。（鑑於市場環境的變化，我們決定暫時重新檢視新事業的投資計畫。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "鑑みる",
-   "id": "ja_34e434dd8634",
-   "added": "2026-12-21",
-   "updated": "2026-12-21"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜を機に（して）",
-   "level": "N2",
-   "category": "文法",
-   "original": "弊社はこのたび創立30周年を迎えることとなりました。これを機に、ロゴマークおよびコーポレートサイトを一新いたしましたので、ご案内申し上げます。",
-   "translation": "敝司於日前迎來創立30週年。藉此契機，我們全面更新了企業識別標誌（Logo）與官方網站，特此向各位報告。",
-   "points": [
-    "【N2文法】接續為「名詞／動詞辭書形＋の＋を機に（して）」，表示「以～為契機」、「趁著～的機會」，藉由前述事件促成後續新的發展、變革或具體行動。",
-    "【商用場景】廣泛應用於辦公室搬遷、公司週年紀念、人事交接或組織重組等商務書信中，向客戶傳達以此轉折點邁向新階段的積極態度。",
-    "【例句對照】オフィス移転を機に、ペーパーレス化を一層推進し、業務効率の向上を図る所存でございます。（藉由本次辦公室搬遷的契機，我們期許進一步推動無紙化作業，力求提升業務效率。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "機",
-   "id": "ja_52b1ec9898aa",
-   "added": "2026-12-21",
-   "updated": "2026-12-21"
   }
  ]
 }

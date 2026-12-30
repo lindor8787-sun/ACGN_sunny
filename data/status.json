@@ -161,25 +161,25 @@
    "name": "Harvard Business Review RSS",
    "module": "lang",
    "ok": true,
-   "last_run": "2026-12-28T17:41+08:00",
-   "count": 2,
-   "last_ok": "2026-12-28T17:41+08:00",
+   "last_run": "2026-12-30T17:13+08:00",
+   "count": 4,
+   "last_ok": "2026-12-30T17:13+08:00",
    "error": ""
   },
   "lang_bbc_le": {
    "name": "BBC Learning English RSS",
    "module": "lang",
-   "ok": true,
-   "last_run": "2026-12-28T17:41+08:00",
-   "count": 1,
+   "ok": false,
+   "last_run": "2026-12-30T17:13+08:00",
+   "count": 0,
    "last_ok": "2026-12-28T17:41+08:00",
-   "error": ""
+   "error": "回傳 0 筆"
   },
   "lang_voa_le": {
    "name": "VOA Learning English RSS",
    "module": "lang",
    "ok": false,
-   "last_run": "2026-12-28T17:41+08:00",
+   "last_run": "2026-12-30T17:13+08:00",
    "count": 0,
    "error": "RSS 沒有項目（格式不符）"
   },
@@ -187,7 +187,7 @@
    "name": "NHK ニュース（経済） RSS",
    "module": "lang",
    "ok": false,
-   "last_run": "2026-12-28T17:41+08:00",
+   "last_run": "2026-12-30T17:15+08:00",
    "count": 0,
    "last_ok": "2026-12-28T15:21+08:00",
    "error": "回傳 0 筆"
@@ -196,7 +196,7 @@
    "name": "NHK ニュース（主要） RSS",
    "module": "lang",
    "ok": false,
-   "last_run": "2026-12-28T17:41+08:00",
+   "last_run": "2026-12-30T17:16+08:00",
    "count": 0,
    "last_ok": "2026-12-28T15:21+08:00",
    "error": "回傳 0 筆"
@@ -205,9 +205,9 @@
    "name": "Yahoo!ニュース（経済） RSS",
    "module": "lang",
    "ok": true,
-   "last_run": "2026-12-28T17:41+08:00",
+   "last_run": "2026-12-30T17:16+08:00",
    "count": 8,
-   "last_ok": "2026-12-28T17:41+08:00",
+   "last_ok": "2026-12-30T17:16+08:00",
    "error": ""
   },
   "dict_freedict": {
@@ -266,6 +266,20 @@
   }
  },
  "runs": [
+  {
+   "at": "2026-12-30T17:16+08:00",
+   "modules": [
+    "lang:am",
+    "lexicon",
+    "dict"
+   ],
+   "notes": [
+    "模型 gemini-3.8-flash 暫不可用（Error code: 429 - {'error': {'message': 'Rate limit exceeded for model gemini-3.），改用備援",
+    "lang:am 完成（6）",
+    "lexicon 完成（2）",
+    "dict 完成（8）"
+   ]
+  },
   {
    "at": "2026-12-28T17:55+08:00",
    "modules": [
@@ -463,28 +477,20 @@
     "acgn 完成（15）",
     "news 完成（9）"
    ]
-  },
-  {
-   "at": "2026-12-20T14:12+08:00",
-   "modules": [
-    "acgn",
-    "news"
-   ],
-   "notes": [
-    "acgn 完成（14）",
-    "news 完成（14）"
-   ]
   }
  ],
- "updated": "2026-12-28T17:55+08:00",
+ "updated": "2026-12-30T17:16+08:00",
  "model": {
   "model": "gemini-3.8-flash",
   "fallback": "gemini-3.5-flash-lite",
-  "calls": 4,
+  "calls": 6,
   "by_model": {
-   "gemini-3.8-flash": 4
+   "gemini-3.8-flash": 1,
+   "gemini-3.5-flash-lite": 5
   },
-  "unavailable": [],
+  "unavailable": [
+   "gemini-3.8-flash"
+  ],
   "has_key": true
  }
 }

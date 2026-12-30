@@ -1806,5 +1806,197 @@
   "syn": "commence, launch, inaugurate",
   "ant": "terminate, conclude, halt",
   "confuse": "動詞讀作 /ɪˈnɪʃieɪt/；名詞形式 initiate 讀作 /ɪˈnɪʃiət/，指「新進者、被接納者」；注意避免與 initiative（倡議、主動性）混為同一詞性。"
+ },
+ "transformation": {
+  "lang": "en",
+  "ph": "/ˌtrænsfərˈmeɪʃn/",
+  "level": "C1",
+  "forms": "transform (v.), transformative (adj.)",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "轉型，徹底改變",
+    "def": "A thorough or dramatic change in form or appearance, especially in business or technology.",
+    "ex": "The company is undergoing a digital transformation to stay competitive in the market.",
+    "exZh": "為了在市場中保持競爭力，公司正在進行數位轉型。",
+    "scene": "企業策略與變革管理"
+   },
+   {
+    "pos": "n.",
+    "zh": "變形，轉化",
+    "def": "The process of changing completely from one thing to another.",
+    "ex": "The successful transformation of our department required months of careful planning.",
+    "exZh": "我們部門的成功轉變需要數月之久的周密計畫。",
+    "scene": "組織重組與流程優化"
+   }
+  ],
+  "syn": "transition, overhaul, metamorphosis",
+  "ant": "stagnation, preservation",
+  "confuse": "transition 通常指過渡期或平穩轉移，而 transformation 強調徹底且深遠的改變。"
+ },
+ "geopolitics": {
+  "lang": "en",
+  "ph": "/ˌdʒiːoʊˈpɑːlətɪks/",
+  "level": "C1",
+  "forms": "geopolitical (adj.)",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "地緣政治",
+    "def": "Politics, especially international relations, as influenced by geographical factors.",
+    "ex": "We must evaluate the current geopolitics before expanding our supply chain to that region.",
+    "exZh": "在將供應鏈擴展到該地區之前，我們必須評估當前的地緣政治情勢。",
+    "scene": "跨國企業風險評估與策略規劃"
+   }
+  ],
+  "syn": "international relations, global politics",
+  "ant": "—",
+  "confuse": "與 domestic politics（國內政治）不同，geopolitics 專注於地理位置對國際關係與權力分配的影響。"
+ },
+ "navigating": {
+  "lang": "en",
+  "ph": "/ˈnævɪɡeɪtɪŋ/",
+  "level": "B2",
+  "forms": "navigate (v.), navigation (n.)",
+  "senses": [
+   {
+    "pos": "v. (participle)",
+    "zh": "應付，妥善處理（複雜情勢）",
+    "def": "To plan and direct the course of a complex or difficult situation.",
+    "ex": "The CEO is skilled at navigating complex negotiations with our stakeholders.",
+    "exZh": "執行長擅長處理與各利害關係人的複雜談判。",
+    "scene": "高階管理與危機處理"
+   },
+   {
+    "pos": "v. (participle)",
+    "zh": "導航，瀏覽",
+    "def": "To find one's way through an area, website, or software interface.",
+    "ex": "Our team is currently navigating the new internal database to find the required records.",
+    "exZh": "我們的團隊目前正在瀏覽新的內部資料庫以尋找所需的紀錄。",
+    "scene": "系統操作與資訊搜尋"
+   }
+  ],
+  "syn": "handling, managing, steering",
+  "ant": "abandoning, fumbling",
+  "confuse": "navigating 帶有「在過程中找尋方向或化解阻礙」的動態意涵，有別於被動的 accepting。"
+ },
+ "actually": {
+  "lang": "en",
+  "ph": "/ˈæktʃuəli/",
+  "level": "B1",
+  "forms": "actual (adj.)",
+  "senses": [
+   {
+    "pos": "adv.",
+    "zh": "實際上，事實上",
+    "def": "As the truth or facts of a situation; used to emphasize a real or exact statement.",
+    "ex": "We actually exceeded our quarterly sales target by fifteen percent.",
+    "exZh": "我們實際上超越了每季銷售目標百分之十五。",
+    "scene": "業績檢討與事實陳述"
+   },
+   {
+    "pos": "adv.",
+    "zh": "竟然，居然（表示驚訝）",
+    "def": "Used to express surprise that something is true.",
+    "ex": "Did he actually approve the budget without any revisions?",
+    "exZh": "他竟然完全沒有修改就批准了預算嗎？",
+    "scene": "會議中的意外反饋"
+   }
+  ],
+  "syn": "in fact, really, truly",
+  "ant": "theoretically, supposedly",
+  "confuse": "中文常將 actually 誤認為「目前」，但實際上它對應的是英文的 currently 或 at present。"
+ },
+ "禁得ない": {
+  "lang": "ja",
+  "ph": "こらえきれない / きでない",
+  "level": "JLPT N1",
+  "forms": "動詞連用形 ＋ 禁得ない",
+  "senses": [
+   {
+    "pos": "慣用語",
+    "zh": "禁不住，抑制不住（強烈的情感）",
+    "def": "感情を抑えることができない。心からそう感じてしまう。",
+    "ex": "プロジェクトの成功を聞いて、喜びを禁得ない。",
+    "exZh": "聽到專案成功的消息，內心喜悅禁不住湧上心頭。",
+    "scene": "公司重大成果發表或慶功致詞"
+   }
+  ],
+  "syn": "〜を隠せない, 〜ざるを得ない",
+  "ant": "—",
+  "confuse": "多用於書面語或正式演說，接在表情感的動詞（如 涙、同情、驚き、期待）之後。"
+ },
+ "足る": {
+  "lang": "ja",
+  "ph": "たる",
+  "level": "JLPT N1",
+  "forms": "足ります, 足りた",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "足夠，勝任",
+    "def": "十分である。要求を満たしている。",
+    "ex": "この予算案は、来期の開発費として十分に足る。",
+    "exZh": "這份預算案作為下個季度的開發費用已經綽綽有餘。",
+    "scene": "預算審查與資源分配"
+   },
+   {
+    "pos": "v.",
+    "zh": "值得（做某事）",
+    "def": "〜するだけの価値や値打ちがある。",
+    "ex": "彼の今回の提案は、検討に足る価値がある。",
+    "exZh": "他這次的提案十分值得列入評估。",
+    "scene": "提案評估與決策會議"
+   }
+  ],
+  "syn": "十分である, 値する",
+  "ant": "不足する",
+  "confuse": "注意與一般動詞「足りる」的漢字區分，「足る」多用於較為正式或書面化的表達。"
+ },
+ "anticipate": {
+  "lang": "en",
+  "ph": "/ænˈtɪsɪpeɪt/",
+  "level": "B2",
+  "forms": "anticipates, anticipated, anticipating, anticipation (n.)",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "預期，預料",
+    "def": "To regard as probable; to expect or predict.",
+    "ex": "We anticipate a significant increase in demand for our services next quarter.",
+    "exZh": "我們預期下個季度對我們服務的需求將顯著增加。",
+    "scene": "市場預測與業務規畫"
+   },
+   {
+    "pos": "v.",
+    "zh": "預先應對，提前防範",
+    "def": "To act before (an event) by so doing prevent its happening or prepare for it.",
+    "ex": "The management team took proactive steps to anticipate potential supply chain bottlenecks.",
+    "exZh": "管理團隊採取了積極的措施，以預先防範潛在的供應鏈瓶頸。",
+    "scene": "風險管理與專案規劃"
+   }
+  ],
+  "syn": "foresee, expect, predict",
+  "ant": "ignore, be surprised",
+  "confuse": "與 expect 相比，anticipate 通常帶有「根據預期而提前做好準備」的積極意涵。"
+ },
+ "の至り": {
+  "lang": "ja",
+  "ph": "のいたり",
+  "level": "JLPT N1",
+  "forms": "名詞 ＋ の至り",
+  "senses": [
+   {
+    "pos": "慣用語",
+    "zh": "極度……，……之至（表示某種情感達到頂點）",
+    "def": "その感情や状態が最高潮に達していること。「この上なく〜だ」という意味を表す。",
+    "ex": "社長から直接お褒めの言葉をいただき、光栄の至りです。",
+    "exZh": "能直接得到社長的稱讚，實在是感到無上的光榮。",
+    "scene": "正式商務書信或向上級致謝"
+   }
+  ],
+  "syn": "この上ない, 極み",
+  "ant": "—",
+  "confuse": "屬於高級敬語表現，常與「光栄」、「感激」、「恐縮」等詞組合使用於商務書信。"
  }
 }
