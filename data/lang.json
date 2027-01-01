@@ -1,9 +1,95 @@
 {
  "meta": {
-  "last_updated": "2026-12-31T03:48+08:00",
+  "last_updated": "2027-01-02T01:22+08:00",
   "seed": false
  },
  "items": [
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "7 Things to Stop Doing in 2027",
+   "url": "https://hbr.org/2026/12/7-things-to-stop-doing-in-2027",
+   "source": "Harvard Business Review",
+   "original": "The practices that will hinder your company’s innovation, agility, and growth.",
+   "id": "en_be59b5ca5aad",
+   "translation": "這些常規作法將會阻礙貴公司的創新、敏捷度與業務成長。",
+   "points": [
+    "hinder growth = 阻礙成長",
+    "company's innovation = 企業創新",
+    "business agility = 企業敏捷度"
+   ],
+   "category": "報告撰寫",
+   "difficulty": "中級",
+   "dictWord": "hinder",
+   "added": "2027-01-02",
+   "updated": "2027-01-02"
+  },
+  {
+   "mod": "lang",
+   "cat": "en",
+   "title": "Why can alcohol make you anxious?",
+   "url": "http://www.bbc.co.uk/programmes/p0pvfv2d",
+   "source": "BBC Learning English",
+   "original": "It's New Year's Eve, which for many people around the world means a party, and perhaps an alcoholic drink.",
+   "id": "en_d3bc4003dcce",
+   "translation": "今天是跨年夜，對全球許多人來說，這意味著派對聚會，或許還會喝點酒放鬆。",
+   "points": [
+    "New Year's Eve = 跨年夜",
+    "around the world = 全世界各地",
+    "alcoholic drink = 酒精飲料"
+   ],
+   "category": "人脈拓展",
+   "difficulty": "初級",
+   "dictWord": "alcoholic",
+   "added": "2027-01-02",
+   "updated": "2027-01-02"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜恐れがある（〜おそれがある）",
+   "level": "N2",
+   "category": "ビジネス",
+   "original": "このまま仕様変更を続けますと、納期に遅れが生じる恐れがございます。",
+   "translation": "若繼續像這樣變更規格，恐怕會有延誤交期的隱憂。",
+   "points": [
+    "【N2文法】接在動詞連體形（辭書形或ない形）或「名詞＋の」之後，表示「有發生某種不好事態的危險或隱憂」，帶有客觀、嚴肅的口吻。",
+    "【商用場景】常用於商務報告、專案會議或警告通知中，用來客觀分析風險；在商務對外應對時，句尾通常會改為丁寧體「恐れがございます」以維持專業禮貌。",
+    "【例句對照】台風の影響により、商品の配送に遅延が生じる恐れがございますので、予めご了承ください。（受颱風影響，商品配送恐有延誤之虞，敬請事先見諒。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "恐れがある",
+   "id": "ja_11295050cba6",
+   "added": "2027-01-02",
+   "updated": "2027-01-02"
+  },
+  {
+   "mod": "lang",
+   "cat": "ja",
+   "title": "〜申し上げます（〜もうしあげます）",
+   "level": "N3",
+   "category": "敬語",
+   "original": "日頃のご愛顧に対しまして、心より御礼申し上げます。",
+   "translation": "對於您平時的愛護與支持，由衷致上最深的謝意。",
+   "points": [
+    "【N3文法】謙讓語表現，常以「お／ご＋動詞連用形＋申し上げる」的形式出現，透過壓低自身的言行來向對方表達崇高的敬意，相當於「言わせていただく（請容我向您表達……）」。",
+    "【商用場景】商務書信、賀卡、道歉啟事及正式演說中最核心的敬語表達，常見搭配包括「お願い申し上げます（懇請）」、「お詫び申し上げます（致歉）」與「御礼申し上げます（致謝）」。",
+    "【例句對照】多大なご迷惑をおかけいたしましたことを、深くお詫び申し上げます。（造成貴方極大的困擾，我們在此致上最深切的歉意。）"
+   ],
+   "tags": [
+    "💼 商用"
+   ],
+   "source": "Sunny Hub（AI 編寫）",
+   "url": "",
+   "dictWord": "申し上げる",
+   "id": "ja_68e58093943a",
+   "added": "2027-01-02",
+   "updated": "2027-01-02"
+  },
   {
    "mod": "lang",
    "cat": "en",
@@ -307,310 +393,6 @@
    "id": "ja_40aa05f8b10c",
    "added": "2026-12-26",
    "updated": "2026-12-26"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "When Hedging Makes Marketing Language More Persuasive",
-   "url": "https://hbr.org/2026/12/when-hedging-makes-marketing-language-more-persuasive",
-   "source": "Harvard Business Review",
-   "original": "Based on an analysis of 4.7 million Amazon reviews.",
-   "id": "en_4c65400e50ae",
-   "translation": "根據對 470 萬則亞馬遜評論的分析。",
-   "points": [
-    "based on = 根據／基於",
-    "an analysis of = 對……的分析",
-    "customer reviews = 顧客評論／評價"
-   ],
-   "category": "報告撰寫",
-   "difficulty": "中級",
-   "dictWord": "analysis",
-   "added": "2026-12-25",
-   "updated": "2026-12-25"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "The 10 Most Popular HBR Articles of 2026",
-   "url": "https://hbr.org/2026/12/the-10-most-popular-hbr-articles-of-2026",
-   "source": "Harvard Business Review",
-   "original": "A look back at what mattered most to business leaders this year.",
-   "id": "en_266a0b5104fb",
-   "translation": "回顧今年對企業領袖而言最至關重要的事情。",
-   "points": [
-    "a look back at = 回顧／檢視過去",
-    "matter most = 最至關重要／最關鍵",
-    "business leaders = 企業領袖／商業決策者"
-   ],
-   "category": "報告撰寫",
-   "difficulty": "中級",
-   "dictWord": "matter",
-   "added": "2026-12-25",
-   "updated": "2026-12-25"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "What makes a good gift?",
-   "url": "http://www.bbc.co.uk/programmes/p0pvfs6d",
-   "source": "BBC Learning English",
-   "original": "Do you prefer to get a present you've asked for, or a surprise?",
-   "id": "en_b4345b391eb7",
-   "translation": "你比較偏好收到自己指名想要的禮物，還是驚喜？",
-   "points": [
-    "prefer to = 偏好／比較喜歡",
-    "ask for = 要求／指名要",
-    "receive a gift = 收到禮物"
-   ],
-   "category": "人脈拓展",
-   "difficulty": "初級",
-   "dictWord": "prefer",
-   "added": "2026-12-25",
-   "updated": "2026-12-25"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜た上で／〜の上（で）",
-   "level": "N2",
-   "category": "文法",
-   "original": "社内で慎重に検討いたしました上で、来週初めにあらためてご連絡申し上げます。",
-   "translation": "我們在公司內部審慎評估之後，將於下週初再次向您聯絡。",
-   "points": [
-    "【N2文法】接續動詞過去式（た形）或「名詞＋の」，表示「先做好前項的準備或確認後，才進行後項動作」。強調前項是後續行為不可或缺的前提。",
-    "【商用場景】商務溝通中極常出現，用於向客戶或主管表達「需要內部商議、確認資料或請示主管後才能給出正式答覆」，展現嚴謹且專業的工作態度。",
-    "【例句對照】添付の契約書案をご確認の上、修正点などがございましたらご指示いただけますでしょうか。（請您確認附件的合約草案後，若有需要修改之處，還請不吝指示。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "上（うえ）",
-   "id": "ja_1e776674aefe",
-   "added": "2026-12-25",
-   "updated": "2026-12-25"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜ていただけますと幸いです",
-   "level": "N3",
-   "category": "敬語",
-   "original": "お忙しいところ大変恐縮ですが、今週金曜日までにご返答いただけますと幸いです。",
-   "translation": "在您百忙之中冒昧打擾，若能於本週五前收到您的回覆，將不勝感激。",
-   "points": [
-    "【N3文法】由謙讓表達「〜ていただく（請對方做某事）」加上假設條件「と」與「幸いです（我很榮幸／深感高興）」結合而成，屬於委婉提出委託或請求的敬語形式。",
-    "【商用場景】商務電子郵件中使用頻率極高的結尾請託句。相較於指示意味濃厚的「〜てください」，此句型能給予對方思考與安排的空間，禮貌且不失尊重。",
-    "【例句對照】修正済みの企画書を添付いたしましたので、ご査収いただけますと幸いです。（已隨信附上修改後的企劃書，敬請查收。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "幸い（さいわい）",
-   "id": "ja_a50efaa4f93a",
-   "added": "2026-12-25",
-   "updated": "2026-12-25"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜かねます",
-   "level": "N2",
-   "category": "ビジネス",
-   "original": "恐れ入りますが、社内規定により、契約締結前のご要望には応じかねます。",
-   "translation": "非常抱歉，礙於敝司內部規定，我們難以配合您在簽訂合約前所提出的要求。",
-   "points": [
-    "【N2文法】接續動詞連用形（ます形去掉ます），表示「站在立場或心理考量上，難以做到或無法配合」，比直接說「できません」更具婉轉與禮貌的商務拒絕感。",
-    "【商用場景】極為常見於商業書信、談判交涉或應對客訴時，用來委婉且堅定地回絕客戶超出權限、違反規則的要求。",
-    "【例句對照】個人情報保護の観点から、担当者の個人的な連絡先はお答えしかねます。（基於個人資料保護考量，恕我們無法告知承辦人員的個人聯絡方式。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "かねる",
-   "id": "ja_58987d3fe3db",
-   "added": "2026-12-25",
-   "updated": "2026-12-25"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜をもって／〜をもちまして",
-   "level": "N1",
-   "category": "ビジネス",
-   "original": "誠に勝手ながら、本日17時をもちまして本年度のサポート窓口業務を終了とさせていただきます。",
-   "translation": "非常抱歉造成不便，本年度的客服支援窗口將於今日下午五點整正式結束服務。",
-   "points": [
-    "【N1文法】接在表示時間、期日或數量的名詞後，表示「以該時間點作為劃分或終止」；在正式商業文書與公告中，通常使用鄭重形「〜をもちまして」。",
-    "【商用場景】常用於官方公告服務終止、活動閉幕、專案正式結束，或是主管幹部退職致詞等正式儀式場合。",
-    "【例句對照】今月末日をもちまして、長年ご愛顧いただきました旧サービスの提供を終了いたします。（本月底為止，我們將正式終止長年承蒙愛顧的舊版系統服務。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "を以て",
-   "id": "ja_84ddaef2d7ee",
-   "added": "2026-12-25",
-   "updated": "2026-12-25"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "The B2B Acquisition Tactics Fraying Customer Trust",
-   "url": "https://hbr.org/2026/12/the-b2b-acquisition-tactics-fraying-customer-trust",
-   "source": "Harvard Business Review",
-   "original": "Stop sending sales pitches to existing customers. Start helping them solve their post-purchase challenges instead.",
-   "id": "en_95b4afa1e693",
-   "translation": "停止向現有客戶發送業務推銷話術。相反地，開始協助他們解決購買後所面臨的難題。",
-   "points": [
-    "sales pitch = 業務推銷、推銷說詞",
-    "existing customers = 既有客戶、現有顧客",
-    "post-purchase challenges = 售後挑戰、售後遇到的難題"
-   ],
-   "category": "商業詞彙",
-   "difficulty": "中級",
-   "dictWord": "sales pitch",
-   "added": "2026-12-24",
-   "updated": "2026-12-24"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "Our Favorite Management Tips of 2026",
-   "url": "https://hbr.org/2026/12/our-favorite-management-tips-of-2026",
-   "source": "Harvard Business Review",
-   "original": "Ten picks from one of HBR’s most popular newsletters.",
-   "id": "en_01b4281689fc",
-   "translation": "精選自《哈佛商業評論》最受歡迎電子報之一的十項建議。",
-   "points": [
-    "picks = 精選項目、挑選出的推薦",
-    "popular newsletters = 熱門電子報、受歡迎的產業通訊",
-    "one of = ……之中其一"
-   ],
-   "category": "報告撰寫",
-   "difficulty": "初級",
-   "dictWord": "newsletter",
-   "added": "2026-12-24",
-   "updated": "2026-12-24"
-  },
-  {
-   "mod": "lang",
-   "cat": "en",
-   "title": "Best of IdeaCast: The Right Way to Form New Habits",
-   "url": "https://hbr.org/podcast/2026/12/best-of-ideacast-the-right-way-to-form-new-habits",
-   "source": "Harvard Business Review",
-   "original": "Entrepreneur and author James Clear talks about how big, impressive, achievements are made with a series of small steps.",
-   "id": "en_ed72908b4139",
-   "translation": "創業家兼作家詹姆斯・克利爾探討如何透過一連串循序漸進的微小步驟，累積出令人驚豔的重大成就。",
-   "points": [
-    "impressive achievements = 令人矚目的成就、卓越表現",
-    "a series of = 一連串的、一系列的",
-    "small steps = 微小步驟、漸進的作為"
-   ],
-   "category": "商用慣用語",
-   "difficulty": "中級",
-   "dictWord": "impressive",
-   "added": "2026-12-24",
-   "updated": "2026-12-24"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜を踏まえて（〜をふまえて）",
-   "level": "N2",
-   "category": "ビジネス",
-   "original": "先日の打ち合わせでいただいたご意見を踏まえ、企画書の修正案を作成いたしましたので、ご確認いただけますでしょうか。",
-   "translation": "考量到前幾天會議中各位所提出的意見，我們已製作了企劃書的修改方案，是否能請您確認一下呢？",
-   "points": [
-    "【N2文法】接在名詞後方，表示「以～為依據或前提」來思考、判斷或採取後續行動。語氣客觀且具邏輯性。",
-    "【商用場景】極常用於會議記錄後的跟進（Follow-up）或彙整客戶回饋後調整提案時，能展現出團隊重視對方意見並迅速應對的專業態度。",
-    "【例句對照】今回の市場調査の結果を踏まえ、ターゲット層の見直しを進めてまいります。（我們將根據這次市場調查的結果，著手重新評估目標客群。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "踏まえる",
-   "id": "ja_08ec8e97a7b5",
-   "added": "2026-12-24",
-   "updated": "2026-12-24"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜にあたり／〜にあたって",
-   "level": "N2",
-   "category": "文法",
-   "original": "新システムの導入にあたり、各部門の担当者様向けに操作説明会を実施いたします。",
-   "translation": "在導入新系統之際，我們將針對各部門負責人舉辦操作說明會。",
-   "points": [
-    "【N2文法】接續動詞辭書形或名詞，表示「在面臨～的重要時刻、準備進行～之際」，具有正式且積極迎接該事件的鄭用語氣。",
-    "【商用場景】多用於重大專案啟動、新制度上路、簽約儀式或致詞演講等正式商務場合，用以帶出該階段所需進行的準備或注意事項。",
-    "【例句對照】新規事業の立ち上げにあたっては、関係部署間の緊密な連携が不可欠です。（在開拓新事業之際，跨部門之間的緊密協作是不可或缺的。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "あたる",
-   "id": "ja_b03c52f96ee3",
-   "added": "2026-12-24",
-   "updated": "2026-12-24"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜の至り（〜のいたり）",
-   "level": "N1",
-   "category": "敬語",
-   "original": "このような名誉あるプロジェクトにリーダーとして参画できましたこと、身に余る光栄の至りに存じます。",
-   "translation": "能以負責人的身分參與如此具代表性的專案，我深感無比榮幸。",
-   "points": [
-    "【N1文法】接在表示情感或心理狀態的名詞（如「光栄」「恐縮」「赤面」）之後，表示達到該狀態的最高極限，意為「無比～」、「極為～」，屬於非常鄭重的文言書面語氣。",
-    "【商用場景】常用於大型商務致詞、授獎場合、賀卡書信，或在商務談判破裂等重大失誤向客戶表達最深歉意時使用。",
-    "【例句對照】弊社の確認不足により多大なご迷惑をおかけしましたこと、慙愧（ざんき）の至りでございます。（因弊司確認不足而造成貴方莫大困擾，實在深感無地自容。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "至り",
-   "id": "ja_ab2fc8d413d6",
-   "added": "2026-12-24",
-   "updated": "2026-12-24"
-  },
-  {
-   "mod": "lang",
-   "cat": "ja",
-   "title": "〜に沿って／〜に沿った（〜にそって／〜にそった）",
-   "level": "N2",
-   "category": "ビジネス",
-   "original": "先日の打ち合わせで頂戴したご要望に沿った形で、提案書の修正版を作成いたしました。",
-   "translation": "我們已依照前幾天會議中貴方所提出的需求，重新製作了提案書的修正版本。",
-   "points": [
-    "【N2文法】名詞＋に沿って／に沿った。表示「遵循、依照、符合」某項基準、方針、計劃、規則或顧客期望，修飾名詞時使用「〜に沿った＋名詞」。",
-    "【商用場景】在回覆客戶修改要求、提交企劃案、依照公司內部規範推動專案時極度高頻的商務必備句型，能傳達「我重視您的原則與需求」的專業感。",
-    "【例句對照】来期の基本方針に沿って新規事業計画を立案し、来週の経営会議でご報告いたします。（我們將依照下半年度的基本方針規劃新業務計劃，並於下週經營會議上進行報告。）"
-   ],
-   "tags": [
-    "💼 商用"
-   ],
-   "source": "Sunny Hub（AI 編寫）",
-   "url": "",
-   "dictWord": "沿う",
-   "id": "ja_f667a7e602f3",
-   "added": "2026-12-24",
-   "updated": "2026-12-24"
   }
  ]
 }
