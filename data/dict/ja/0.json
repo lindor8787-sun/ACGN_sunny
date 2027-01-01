@@ -1281,6 +1281,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "one's whole life; one's lifetime"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "hour of death; final moments"
+   },
+   {
+    "pos": "の形容詞",
+    "zh": "",
+    "def": "once-in-a-lifetime"
    }
   ]
  },
@@ -2526,6 +2536,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "generation; lifetime; age"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "reign (of a monarch); tenure (e.g. of the head of a family)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "first generation (of a family, business, etc.)"
    }
   ]
  },
@@ -3686,6 +3706,21 @@
     "pos": "名詞",
     "zh": "",
     "def": "one (thin, flat object); one sheet"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "plot of cultivated land"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "one rank; one level (of skill, etc.)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "part; role (in a joint undertaking)"
    }
   ]
  },
@@ -5186,6 +5221,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "onigiri; rice ball"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "closing predicate form in kakari-musubi constructions"
    }
   ]
  },
@@ -6855,7 +6895,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "dashi; Japanese soup stock made from fish and kelp"
+    "def": "dashi; stock usu. made from kelp and dried bonito"
    },
    {
     "pos": "名詞",
@@ -6885,7 +6925,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "one's house"
+    "def": "one's house; one's place (home, company, etc.)"
    },
    {
     "pos": "名詞",
@@ -6895,7 +6935,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "passage (in text); part"
+    "def": "passage (in a text); part"
    }
   ]
  },
@@ -9745,7 +9785,17 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "door"
+    "def": "door; entrance; gate"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "access (to a profession, institution, market, etc.)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "school (e.g. of thought); household"
    }
   ]
  },
@@ -12286,6 +12336,21 @@
     "pos": "の形容詞",
     "zh": "",
     "def": "youngest"
+   }
+  ]
+ },
+ "所か": {
+  "ph": "どころか",
+  "senses": [
+   {
+    "pos": "助詞",
+    "zh": "",
+    "def": "far from; anything but; not at all ... but rather ...; not ..., on the contrary, ..."
+   },
+   {
+    "pos": "助詞",
+    "zh": "",
+    "def": "let alone; to say nothing of; not to mention; much less"
    }
   ]
  },

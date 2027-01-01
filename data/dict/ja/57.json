@@ -2576,6 +2576,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "stopper"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "relief pitcher brought in to stop a rally"
    }
   ]
  },
@@ -3150,7 +3155,17 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "speaker"
+    "def": "loudspeaker; speaker (audio equipment)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "speaker (at a lecture, symposium, etc.); presenter"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "gossip; rumormonger"
    }
   ]
  },
@@ -3160,7 +3175,17 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "speaker"
+    "def": "loudspeaker; speaker (audio equipment)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "speaker (at a lecture, symposium, etc.); presenter"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "gossip; rumormonger"
    }
   ]
  },
@@ -3396,6 +3421,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "sprinter"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "racehorse specializing in sprints"
    }
   ]
  },
@@ -7930,7 +7960,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "matcha; powdered green tea"
+    "def": "matcha (powder); powdered green tea"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "matcha (drink); tea made with matcha powder"
    }
   ]
  },

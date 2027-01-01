@@ -46,6 +46,11 @@
     "pos": "の形容詞",
     "zh": "",
     "def": "rickety; shaky; wobbly; decrepit"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "in a fluster; in turmoil; restlessly"
    }
   ]
  },
@@ -2081,6 +2086,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "microwave oven"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "range; scope; extent"
    }
   ]
  },
@@ -5461,6 +5471,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "standard; basis; principle"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "monetary standard"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "former rank; former position"
    }
   ]
  },
@@ -5506,6 +5526,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "founder (of a certain school, style, etc.); originator; birthplace"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "titular proprietor of a shōen estate"
    }
   ]
  },
@@ -5861,6 +5886,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "main line; trunk line"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "main carriageway (of an expressway); through lanes"
    }
   ]
  },
@@ -7136,6 +7166,46 @@
     "pos": "名詞",
     "zh": "",
     "def": "first tone (in Chinese); level tone"
+   }
+  ]
+ },
+ "第三": {
+  "ph": "だいさん",
+  "senses": [
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "third (ordinal number)"
+   },
+   {
+    "pos": "の形容詞",
+    "zh": "",
+    "def": "third (e.g. party); outside (e.g. viewpoint)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "third verse of a linked-verse sequence (in a renga or renku)"
+   }
+  ]
+ },
+ "第３": {
+  "ph": "だいさん",
+  "senses": [
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "third (ordinal number)"
+   },
+   {
+    "pos": "の形容詞",
+    "zh": "",
+    "def": "third (e.g. party); outside (e.g. viewpoint)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "third verse of a linked-verse sequence (in a renga or renku)"
    }
   ]
  },

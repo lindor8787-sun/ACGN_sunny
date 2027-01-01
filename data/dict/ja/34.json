@@ -31,6 +31,11 @@
     "pos": "副詞",
     "zh": "",
     "def": "lightly (seasoned food, applied make-up, etc.); plainly; simply"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "unfussy; not inclined to dwell on things"
    }
   ]
  },
@@ -220,7 +225,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "arcade (street)"
+    "def": "arcade; covered street"
    }
   ]
  },
@@ -230,7 +235,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "arcade (street)"
+    "def": "arcade; covered street"
    }
   ]
  },
@@ -1026,6 +1031,11 @@
     "pos": "な形容詞",
     "zh": "",
     "def": "active"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "active voice"
    }
   ]
  },
@@ -1036,6 +1046,11 @@
     "pos": "な形容詞",
     "zh": "",
     "def": "active"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "active voice"
    }
   ]
  },
@@ -1046,6 +1061,11 @@
     "pos": "な形容詞",
     "zh": "",
     "def": "active"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "active voice"
    }
   ]
  },
@@ -2211,6 +2231,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "arena"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "floor seating (e.g. at a concert)"
    }
   ]
  },
@@ -2645,7 +2670,17 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "angle"
+    "def": "angle (esp. of a camera)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "viewpoint; perspective"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "angle iron; angle bar"
    }
   ]
  },
@@ -2666,6 +2701,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "encore"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "repeat performance; rerun; repeat broadcast"
    }
   ]
  },
@@ -3976,6 +4016,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "interference; intervention; meddling"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "interference (between waves)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "interference (during crossing over)"
    }
   ]
  },
@@ -6286,6 +6336,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "wavelength"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "wavelength (in thinking or feeling)"
    }
   ]
  },
@@ -8139,6 +8194,16 @@
    }
   ]
  },
+ "モテモテ": {
+  "ph": "モテモテ",
+  "senses": [
+   {
+    "pos": "な形容詞",
+    "zh": "",
+    "def": "extremely popular; much sought after (esp. romantically)"
+   }
+  ]
+ },
  "アラート": {
   "ph": "アラート",
   "senses": [
@@ -8381,6 +8446,21 @@
     "pos": "感嘆詞",
     "zh": "",
     "def": "hey!"
+   }
+  ]
+ },
+ "モチモチ": {
+  "ph": "もちもち",
+  "senses": [
+   {
+    "pos": "の形容詞",
+    "zh": "",
+    "def": "springy (texture); doughy; elastic"
+   },
+   {
+    "pos": "の形容詞",
+    "zh": "",
+    "def": "plump; fleshy"
    }
   ]
  },

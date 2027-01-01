@@ -31,6 +31,11 @@
     "pos": "接續詞",
     "zh": "",
     "def": "but; however; although"
+   },
+   {
+    "pos": "助詞",
+    "zh": "",
+    "def": "... though; ... but"
    }
   ]
  },
@@ -41,6 +46,11 @@
     "pos": "接續詞",
     "zh": "",
     "def": "but; however; although"
+   },
+   {
+    "pos": "助詞",
+    "zh": "",
+    "def": "... though; ... but"
    }
   ]
  },
@@ -821,6 +831,11 @@
     "pos": "の形容詞",
     "zh": "",
     "def": "dried-out; dry (e.g. hair); stale (bread)"
+   },
+   {
+    "pos": "な形容詞",
+    "zh": "",
+    "def": "lifeless; drab; devoid of charm"
    }
   ]
  },
@@ -2971,6 +2986,21 @@
     "pos": "名詞",
     "zh": "",
     "def": "one (thin, flat object); one sheet"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "plot of cultivated land"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "one rank; one level (of skill, etc.)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "part; role (in a joint undertaking)"
    }
   ]
  },
@@ -8270,7 +8300,12 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to mix; to stir; to blend"
+    "def": "to mix; to stir; to blend; to combine"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to let (someone) join in; to include (someone in a group)"
    }
   ]
  },
@@ -9326,6 +9361,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "challenge; defiance; dare; attempt"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "trying (something new or unusual); having a go (at)"
    }
   ]
  },
@@ -11180,7 +11220,7 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to associate with; to mingle with; to interest; to join"
+    "def": "to associate with; to mingle with; to join"
    }
   ]
  },
@@ -11531,6 +11571,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "defense; guard; deterrence"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "rear guard; rear"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "closer; closing pitcher"
    }
   ]
  },

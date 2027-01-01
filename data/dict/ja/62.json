@@ -186,6 +186,11 @@
     "pos": "副詞",
     "zh": "",
     "def": "confused; flustered; at a loss"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "wasting time; dawdling; slow to take action"
    }
   ]
  },
@@ -216,6 +221,46 @@
     "pos": "名詞",
     "zh": "",
     "def": "springboard; impetus"
+   }
+  ]
+ },
+ "まじ": {
+  "ph": "マジ",
+  "senses": [
+   {
+    "pos": "な形容詞",
+    "zh": "",
+    "def": "serious; not joking; straight"
+   },
+   {
+    "pos": "感嘆詞",
+    "zh": "",
+    "def": "really?; seriously?; for real?"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "really; seriously; genuinely"
+   }
+  ]
+ },
+ "まぢ": {
+  "ph": "マジ",
+  "senses": [
+   {
+    "pos": "な形容詞",
+    "zh": "",
+    "def": "serious; not joking; straight"
+   },
+   {
+    "pos": "感嘆詞",
+    "zh": "",
+    "def": "really?; seriously?; for real?"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "really; seriously; genuinely"
    }
   ]
  },
@@ -1750,7 +1795,12 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to mix; to stir; to blend"
+    "def": "to mix; to stir; to blend; to combine"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to let (someone) join in; to include (someone in a group)"
    }
   ]
  },
@@ -3940,7 +3990,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "appointment"
+    "def": "meeting up at an agreed time and place; rendezvous; appointment"
    }
   ]
  },
@@ -5535,7 +5585,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "matcha; powdered green tea"
+    "def": "matcha (powder); powdered green tea"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "matcha (drink); tea made with matcha powder"
    }
   ]
  },
@@ -5545,7 +5600,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "matcha; powdered green tea"
+    "def": "matcha (powder); powdered green tea"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "matcha (drink); tea made with matcha powder"
    }
   ]
  },
@@ -7100,7 +7160,7 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to associate with; to mingle with; to interest; to join"
+    "def": "to associate with; to mingle with; to join"
    }
   ]
  },
@@ -8620,22 +8680,7 @@
    {
     "pos": "副詞",
     "zh": "",
-    "def": "laid-back (lifestyle); relaxed; comfortable"
-   }
-  ]
- },
- "またーり": {
-  "ph": "まったり",
-  "senses": [
-   {
-    "pos": "副詞",
-    "zh": "",
-    "def": "rich (taste); full-bodied (flavour, flavor); mellow"
-   },
-   {
-    "pos": "副詞",
-    "zh": "",
-    "def": "laid-back (lifestyle); relaxed; comfortable"
+    "def": "laid-back; relaxed; comfortably; leisurely"
    }
   ]
  },

@@ -350,7 +350,17 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "keyboard"
+    "def": "keyboard (of a computer, typewriter, etc.)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "keyboard (of a piano, organ, etc.)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "keyboard instrument (esp. an electronic keyboard)"
    }
   ]
  },
@@ -1886,6 +1896,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "rotation"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "pitching rotation"
    }
   ]
  },
@@ -6301,6 +6316,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "headache"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "worry; source of distress"
    }
   ]
  },
@@ -6310,12 +6330,17 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "head; brains"
+    "def": "brain; head"
    },
    {
     "pos": "名詞",
     "zh": "",
-    "def": "intellect; understanding"
+    "def": "intellect; understanding; brains"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "brilliant mind (person); (the) brains (e.g. behind a project)"
    }
   ]
  },
@@ -7071,6 +7096,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "age; era; period; date"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "age group; generation"
    }
   ]
  },
@@ -8886,6 +8916,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "reading matter; reading material"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "story performed by a kōdan storyteller"
    }
   ]
  },
@@ -8896,6 +8931,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "reading matter; reading material"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "story performed by a kōdan storyteller"
    }
   ]
  },
@@ -8906,6 +8946,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "reading matter; reading material"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "story performed by a kōdan storyteller"
    }
   ]
  },

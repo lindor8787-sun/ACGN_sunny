@@ -1860,7 +1860,17 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to be distant"
+    "def": "to be distant (in space or time); to be apart (from)"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to differ widely; to be far apart (in views, ability, etc.)"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to become estranged; to drift apart (e.g. in a relationship)"
    }
   ]
  },
@@ -5226,6 +5236,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "sly dog; sly old fox; sly fox; cunning devil"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "soba or udon topped with pieces of fried batter, etc."
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "feigned sleep"
    }
   ]
  },
@@ -7310,12 +7330,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "writing down from other written material; writing kanji text from hiragana"
+    "def": "transcription (of written or spoken material); dictation"
    },
    {
     "pos": "名詞",
     "zh": "",
-    "def": "transcription (of spoken material); dictation"
+    "def": "writing (kana words) in kanji; kanji writing test"
    }
   ]
  },
@@ -7325,12 +7345,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "writing down from other written material; writing kanji text from hiragana"
+    "def": "transcription (of written or spoken material); dictation"
    },
    {
     "pos": "名詞",
     "zh": "",
-    "def": "transcription (of spoken material); dictation"
+    "def": "writing (kana words) in kanji; kanji writing test"
    }
   ]
  },

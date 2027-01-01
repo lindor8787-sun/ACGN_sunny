@@ -3695,7 +3695,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "baseball team"
+    "def": "professional baseball club; corporation owning a professional baseball team"
    }
   ]
  },
@@ -5011,6 +5011,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "teacher; instructor"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "religious instructor; preacher; missionary"
    }
   ]
  },
@@ -7436,6 +7441,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "weight"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "seriousness; gravity; importance"
    }
   ]
  },
@@ -8081,6 +8091,21 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to acquire; to accumulate"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to put up (a large sum of money); to offer"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to fit (equipment); to install"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to pile up (of snow); to accumulate"
    }
   ]
  },
@@ -8271,6 +8296,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "point of view; (different) perspective; new approach"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "tear notch (e.g. on a sealed packet)"
    }
   ]
  },
@@ -8370,12 +8400,17 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "stamp (postage)"
+    "def": "postage stamp"
    },
    {
     "pos": "名詞",
     "zh": "",
     "def": "merchandise certificate"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "pass (for passing a checkpoint, boarding a ship, etc.)"
    }
   ]
  },
@@ -9246,6 +9281,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "sly dog; sly old fox; sly fox; cunning devil"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "soba or udon topped with pieces of fried batter, etc."
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "feigned sleep"
    }
   ]
  },
@@ -10546,6 +10591,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "reaction; recoil; kick; backlash"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "political reaction; reactionary; opponent of reform"
    }
   ]
  },
@@ -12356,6 +12406,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "mother"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "mother (of an animal); dam"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "source; origin"
    }
   ]
  },
@@ -14920,6 +14980,36 @@
   ]
  },
  "免れる": {
+  "ph": "まぬがれる",
+  "senses": [
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to escape (disaster, death, etc.); to be saved from; to be rescued from"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to avoid (e.g. punishment); to evade (e.g. responsibility); to avert; to elude"
+   }
+  ]
+ },
+ "免かれる": {
+  "ph": "まぬがれる",
+  "senses": [
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to escape (disaster, death, etc.); to be saved from; to be rescued from"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to avoid (e.g. punishment); to evade (e.g. responsibility); to avert; to elude"
+   }
+  ]
+ },
+ "免がれる": {
   "ph": "まぬがれる",
   "senses": [
    {

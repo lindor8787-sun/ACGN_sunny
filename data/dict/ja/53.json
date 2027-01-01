@@ -56,6 +56,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "trash can; garbage can; rubbish bin; dustbin"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "recycle bin; trash"
    }
   ]
  },
@@ -1445,7 +1450,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "office worker; company employee; company man; salaryman"
+    "def": "office worker; company employee; company man; salaried worker"
    }
   ]
  },
@@ -1455,7 +1460,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "office worker; company employee; company man; salaryman"
+    "def": "office worker; company employee; company man; salaried worker"
    }
   ]
  },
@@ -1465,7 +1470,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "office worker; company employee; company man; salaryman"
+    "def": "office worker; company employee; company man; salaried worker"
    }
   ]
  },
@@ -1475,7 +1480,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "office worker; company employee; company man; salaryman"
+    "def": "office worker; company employee; company man; salaried worker"
    }
   ]
  },
@@ -1485,7 +1490,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "office worker; company employee; company man; salaryman"
+    "def": "office worker; company employee; company man; salaried worker"
    }
   ]
  },
@@ -1551,6 +1556,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "salon; saloon; reception room"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "salon (social or literary gathering)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "art exhibition"
    }
   ]
  },
@@ -2720,7 +2735,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "old haunts; former homes"
+    "def": "old haunts; former home; former workplace"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "old nest; former nest"
    }
   ]
  },
@@ -3611,6 +3631,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to turn one's face; to turn around; to look over one's shoulder"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to pay attention (to); to take an interest (in); to heed"
    }
   ]
  },
@@ -4450,7 +4475,17 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to be in high spirits; to be full of vigor (vigour); to be enthusiastic; to be eager"
+    "def": "to be in high spirits; to be full of vigour; to be enthusiastic; to be eager"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to be stretched taut"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to feel tense; to be on edge"
    }
   ]
  },
@@ -4826,6 +4861,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "two"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "two years old"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "second (in order)"
    }
   ]
  },
@@ -7151,6 +7196,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "side effect; adverse reaction"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "unintended adverse consequence (of a policy, measure, etc.)"
    }
   ]
  },

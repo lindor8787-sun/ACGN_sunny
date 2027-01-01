@@ -456,6 +456,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "homeroom; form room; form class"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "homeroom period; form time"
    }
   ]
  },
@@ -556,6 +561,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "host (of male host club)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "host computer"
    }
   ]
  },
@@ -3821,6 +3831,16 @@
     "pos": "な形容詞",
     "zh": "",
     "def": "political"
+   },
+   {
+    "pos": "な形容詞",
+    "zh": "",
+    "def": "pragmatic; practical; realistic"
+   },
+   {
+    "pos": "な形容詞",
+    "zh": "",
+    "def": "shrewd (e.g. in negotiations); politic; strategical"
    }
   ]
  },
@@ -6351,6 +6371,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "head start; initiative; preemption"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "scoring first; taking the early lead"
    }
   ]
  },
@@ -6936,6 +6961,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "pre-war days; before the war"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "before a match; before a competition"
    }
   ]
  },
@@ -8016,6 +8046,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to run counter to; to go against; to disobey; to infringe"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to turn one's back on (someone); to abandon"
    }
   ]
  },
@@ -9615,22 +9650,32 @@
   ]
  },
  "苛々": {
-  "ph": "いらいら",
+  "ph": "イライラ",
   "senses": [
    {
     "pos": "サ變動詞",
     "zh": "",
-    "def": "to get irritated; to get annoyed; to be on the edge; to fret"
+    "def": "to get irritated; to get annoyed; to be on edge; to fret"
+   },
+   {
+    "pos": "サ變動詞",
+    "zh": "",
+    "def": "to prickle (of the skin, throat, etc.); to sting"
    }
   ]
  },
  "苛苛": {
-  "ph": "いらいら",
+  "ph": "イライラ",
   "senses": [
    {
     "pos": "サ變動詞",
     "zh": "",
-    "def": "to get irritated; to get annoyed; to be on the edge; to fret"
+    "def": "to get irritated; to get annoyed; to be on edge; to fret"
+   },
+   {
+    "pos": "サ變動詞",
+    "zh": "",
+    "def": "to prickle (of the skin, throat, etc.); to sting"
    }
   ]
  },
@@ -9691,6 +9736,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "shout (of encouragement, etc.); yell (used to time or encourage activity, e.g. \"Heave ho!\")"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "call to action; rallying cry"
    }
   ]
  },
@@ -9701,6 +9751,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "shout (of encouragement, etc.); yell (used to time or encourage activity, e.g. \"Heave ho!\")"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "call to action; rallying cry"
    }
   ]
  },

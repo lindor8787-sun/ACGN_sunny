@@ -626,6 +626,26 @@
     "pos": "名詞",
     "zh": "",
     "def": "air"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "compressed air"
+   },
+   {
+    "pos": "接頭語",
+    "zh": "",
+    "def": "air (transport); aviation"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "aerial maneuver (in freestyle skiing)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "pretend; imaginary; mimed"
    }
   ]
  },
@@ -636,6 +656,26 @@
     "pos": "名詞",
     "zh": "",
     "def": "air"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "compressed air"
+   },
+   {
+    "pos": "接頭語",
+    "zh": "",
+    "def": "air (transport); aviation"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "aerial maneuver (in freestyle skiing)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "pretend; imaginary; mimed"
    }
   ]
  },
@@ -646,6 +686,56 @@
     "pos": "名詞",
     "zh": "",
     "def": "air"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "compressed air"
+   },
+   {
+    "pos": "接頭語",
+    "zh": "",
+    "def": "air (transport); aviation"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "aerial maneuver (in freestyle skiing)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "pretend; imaginary; mimed"
+   }
+  ]
+ },
+ "エヤ": {
+  "ph": "エア",
+  "senses": [
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "air"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "compressed air"
+   },
+   {
+    "pos": "接頭語",
+    "zh": "",
+    "def": "air (transport); aviation"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "aerial maneuver (in freestyle skiing)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "pretend; imaginary; mimed"
    }
   ]
  },
@@ -1336,6 +1426,21 @@
     "pos": "名詞",
     "zh": "",
     "def": "esprit; wit"
+   }
+  ]
+ },
+ "エスプレッソ": {
+  "ph": "エスプレッソ",
+  "senses": [
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "espresso (coffee)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "espresso machine"
    }
   ]
  },
@@ -5075,7 +5180,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "one's house"
+    "def": "one's house; one's place (home, company, etc.)"
    },
    {
     "pos": "名詞",
@@ -5085,7 +5190,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "passage (in text); part"
+    "def": "passage (in a text); part"
    }
   ]
  },
@@ -5110,7 +5215,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "one's house"
+    "def": "one's house; one's place (home, company, etc.)"
    },
    {
     "pos": "名詞",
@@ -5120,7 +5225,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "passage (in text); part"
+    "def": "passage (in a text); part"
    }
   ]
  },
@@ -5951,6 +6056,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "all days"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "whole day; all day"
    }
   ]
  },
@@ -6141,6 +6251,16 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to flash (of lightning); to streak; to shoot (through; e.g. of pain); to run (through)"
+   }
+  ]
+ },
+ "巨きな": {
+  "ph": "おおきな",
+  "senses": [
+   {
+    "pos": "",
+    "zh": "",
+    "def": "big; large; great"
    }
   ]
  },
@@ -12636,6 +12756,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "transactions; dealings; business"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "negotiation; bargaining; striking a deal (e.g. in politics)"
    }
   ]
  },
@@ -13000,7 +13125,7 @@
    {
     "pos": "サ變動詞",
     "zh": "",
-    "def": "to make a profit"
+    "def": "to make a profit; to benefit; to gain an advantage"
    }
   ]
  },
@@ -14535,7 +14660,7 @@
    {
     "pos": "慣用表現",
     "zh": "",
-    "def": "rather than; more ... than ..."
+    "def": "rather than; not so much ... as ..."
    }
   ]
  },
@@ -14545,7 +14670,7 @@
    {
     "pos": "慣用表現",
     "zh": "",
-    "def": "rather than; more ... than ..."
+    "def": "rather than; not so much ... as ..."
    }
   ]
  },
@@ -14555,7 +14680,7 @@
    {
     "pos": "慣用表現",
     "zh": "",
-    "def": "rather than; more ... than ..."
+    "def": "rather than; not so much ... as ..."
    }
   ]
  },

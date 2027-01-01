@@ -26,6 +26,11 @@
     "pos": "副詞",
     "zh": "",
     "def": "itching to do something; impatient; sorely tempted; eager"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "itching and aching (e.g. of a wound)"
    }
   ]
  },
@@ -1911,6 +1916,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "management; administration; operation"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "management team; organizers"
    }
   ]
  },
@@ -3980,7 +3990,7 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to be struck by (wind, waves, sunlight, etc.)"
+    "def": "to be struck by (wind, waves, sunlight, etc.); to take"
    },
    {
     "pos": "一段動詞",
@@ -3990,12 +4000,12 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to undergo (e.g. surgery); to take (a test); to accept (a challenge)"
+    "def": "to undergo (e.g. surgery); to take (a test, an order, etc.); to accept (a request, challenge, offer, etc.); to take on"
    },
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to be given (e.g. life, talent)"
+    "def": "to be given (e.g. life, talent); to be bestowed with (e.g. a price)"
    }
   ]
  },
@@ -5649,6 +5659,26 @@
    }
   ]
  },
+ "うち切る": {
+  "ph": "うちきる",
+  "senses": [
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to stop; to abort; to discontinue; to close"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to cut through with a blow; to chop off; to sever"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to play (a game) to the end"
+   }
+  ]
+ },
  "うちきる": {
   "ph": "うちきる",
   "senses": [
@@ -5656,6 +5686,16 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to stop; to abort; to discontinue; to close"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to cut through with a blow; to chop off; to sever"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to play (a game) to the end"
    }
   ]
  },
@@ -5841,6 +5881,26 @@
     "pos": "名詞",
     "zh": "",
     "def": "tempura; deep-fried fish and vegetables in a light batter"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "deep-fried fish cake (in parts of western Japan)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "gilding (esp. in imitation); silver plating"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "fake; sham"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "skyed tee shot; pop-up"
    }
   ]
  },

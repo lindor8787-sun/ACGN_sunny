@@ -2380,7 +2380,17 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "form"
+    "def": "form; shape; format"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "form (of a swing, throw, etc.); posture"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "form (for data entry)"
    }
   ]
  },
@@ -5626,6 +5636,21 @@
     "pos": "",
     "zh": "",
     "def": "normal times; ordinary days"
+   }
+  ]
+ },
+ "何時か": {
+  "ph": "いつか",
+  "senses": [
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "sometime; someday; one day; some time or other"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "before one knows it; without noticing"
    }
   ]
  },
@@ -9841,6 +9866,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "wharf; bridge; jetty; pier"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "scaffolding ramp (at a construction site); temporary access ramp"
    }
   ]
  },
@@ -9851,6 +9881,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "wharf; bridge; jetty; pier"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "scaffolding ramp (at a construction site); temporary access ramp"
    }
   ]
  },
@@ -11020,7 +11055,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "one's house"
+    "def": "one's house; one's place (home, company, etc.)"
    },
    {
     "pos": "名詞",
@@ -11030,7 +11065,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "passage (in text); part"
+    "def": "passage (in a text); part"
    }
   ]
  },
@@ -11906,6 +11941,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to throw into"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to throw (a large number of practice pitches)"
    }
   ]
  },
@@ -11916,6 +11956,26 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to throw into"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to throw (a large number of practice pitches)"
+   }
+  ]
+ },
+ "投込む": {
+  "ph": "なげこむ",
+  "senses": [
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to throw into"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to throw (a large number of practice pitches)"
    }
   ]
  },
@@ -12280,7 +12340,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "mobilization; mobilisation"
+    "def": "mobilization (of troops, resources, etc.); mobilisation; rallying (people); calling together"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "drawing (an audience); attracting (spectators)"
    }
   ]
  },

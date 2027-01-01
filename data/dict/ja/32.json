@@ -1875,7 +1875,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "dashi; Japanese soup stock made from fish and kelp"
+    "def": "dashi; stock usu. made from kelp and dried bonito"
    },
    {
     "pos": "名詞",
@@ -6654,6 +6654,26 @@
    }
   ]
  },
+ "だいさん": {
+  "ph": "だいさん",
+  "senses": [
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "third (ordinal number)"
+   },
+   {
+    "pos": "の形容詞",
+    "zh": "",
+    "def": "third (e.g. party); outside (e.g. viewpoint)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "third verse of a linked-verse sequence (in a renga or renku)"
+   }
+  ]
+ },
  "だいそつ": {
   "ph": "だいそつ",
   "senses": [
@@ -7108,11 +7128,6 @@
     "def": "how ...!; what (a) ...!; how ... would ...!"
    },
    {
-    "pos": "慣用表現",
-    "zh": "",
-    "def": "even if; whether ... or ...; no matter (whether)"
-   },
-   {
     "pos": "感嘆詞",
     "zh": "",
     "def": "I bet; yeah; I'd think so; see?"
@@ -7141,11 +7156,6 @@
     "pos": "慣用表現",
     "zh": "",
     "def": "how ...!; what (a) ...!; how ... would ...!"
-   },
-   {
-    "pos": "慣用表現",
-    "zh": "",
-    "def": "even if; whether ... or ...; no matter (whether)"
    },
    {
     "pos": "感嘆詞",
@@ -7459,13 +7469,23 @@
    }
   ]
  },
+ "だろうに": {
+  "ph": "だろうに",
+  "senses": [
+   {
+    "pos": "慣用表現",
+    "zh": "",
+    "def": "but I suppose; would have ... (if only); must ... (and yet)"
+   }
+  ]
+ },
  "だろうか": {
   "ph": "だろうか",
   "senses": [
    {
     "pos": "慣用表現",
     "zh": "",
-    "def": "don't you think?; indicates question"
+    "def": "don't you think?; I wonder; could it be (that) ...?; I'm not sure (if, whether, etc.)"
    }
   ]
  },
@@ -7611,6 +7631,46 @@
     "pos": "接續詞",
     "zh": "",
     "def": "if that's the case; if so; assuming that's true"
+   }
+  ]
+ },
+ "だろうが": {
+  "ph": "だろうが",
+  "senses": [
+   {
+    "pos": "慣用表現",
+    "zh": "",
+    "def": "even if; whether ... or ...; no matter (whether)"
+   }
+  ]
+ },
+ "だろうと": {
+  "ph": "だろうが",
+  "senses": [
+   {
+    "pos": "慣用表現",
+    "zh": "",
+    "def": "even if; whether ... or ...; no matter (whether)"
+   }
+  ]
+ },
+ "だろが": {
+  "ph": "だろうが",
+  "senses": [
+   {
+    "pos": "慣用表現",
+    "zh": "",
+    "def": "even if; whether ... or ...; no matter (whether)"
+   }
+  ]
+ },
+ "だろと": {
+  "ph": "だろうが",
+  "senses": [
+   {
+    "pos": "慣用表現",
+    "zh": "",
+    "def": "even if; whether ... or ...; no matter (whether)"
    }
   ]
  }

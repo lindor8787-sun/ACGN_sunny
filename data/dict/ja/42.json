@@ -366,6 +366,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "orchestra"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "orchestral music"
    }
   ]
  },
@@ -1600,7 +1605,27 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "operation"
+    "def": "operation; running (of equipment, etc.)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "surgery; surgical operation"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "open market operation (by a central bank)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "military operation"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "mathematical operation"
    }
   ]
  },
@@ -1755,7 +1780,17 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "orientation"
+    "def": "orientation (for new students, employees, etc.)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "client briefing (for an advertising agency)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "orientation (awareness of one's situation)"
    }
   ]
  },
@@ -2340,7 +2375,17 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "reel"
+    "def": "reel (for winding film, tape, etc.); spool"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "reel (of film)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "fishing reel"
    }
   ]
  },
@@ -8361,6 +8406,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "point of view; (different) perspective; new approach"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "tear notch (e.g. on a sealed packet)"
    }
   ]
  },
@@ -9531,6 +9581,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to throw into"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to throw (a large number of practice pitches)"
    }
   ]
  },
@@ -9775,7 +9830,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "interior design; interior; upholstery"
+    "def": "interior fittings; interior design; interior finishing; interior"
    }
   ]
  },
@@ -10061,6 +10116,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "the Antarctic; Antarctica"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "south celestial pole"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "south magnetic pole"
    }
   ]
  },

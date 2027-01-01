@@ -956,6 +956,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "drum; drums; drum kit"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "drum (cylindrical machine part)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "drum (wall supporting a dome)"
    }
   ]
  },
@@ -1435,7 +1445,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "safe hit"
+    "def": "(safe) hit; base hit"
    }
   ]
  },
@@ -2186,6 +2196,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to shine; to glitter; to be bright"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to stand out (for one's talent, skill, etc.); to be brilliant; to attract notice; to excel"
    }
   ]
  },
@@ -4200,12 +4215,17 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to move to"
+    "def": "to pass (e.g. of a year); to move (to a new season, era, etc.)"
    },
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to be different; to be uncommon; to be unusual"
+    "def": "to be different; to be uncommon; to be unusual; to be strange"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to sidestep (one's opponent); to dodge"
    }
   ]
  },
@@ -4220,12 +4240,17 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to move to"
+    "def": "to pass (e.g. of a year); to move (to a new season, era, etc.)"
    },
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to be different; to be uncommon; to be unusual"
+    "def": "to be different; to be uncommon; to be unusual; to be strange"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to sidestep (one's opponent); to dodge"
    }
   ]
  },

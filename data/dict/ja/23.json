@@ -2371,6 +2371,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "draft; rough copy"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "preliminary sketch; rough drawing"
    }
   ]
  },
@@ -6576,6 +6581,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "lucky numbers 7, 5 and 3"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "ceremonial banquet with seven, five and three side dishes on successive trays"
    }
   ]
  },
@@ -6591,6 +6601,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "lucky numbers 7, 5 and 3"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "ceremonial banquet with seven, five and three side dishes on successive trays"
    }
   ]
  },
@@ -8305,7 +8320,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "principal offence; principal offense; principal offender"
+    "def": "principal offender; chief culprit; ringleader"
    }
   ]
  },
@@ -8785,7 +8800,7 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to be struck by (wind, waves, sunlight, etc.)"
+    "def": "to be struck by (wind, waves, sunlight, etc.); to take"
    },
    {
     "pos": "一段動詞",
@@ -8795,12 +8810,12 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to undergo (e.g. surgery); to take (a test); to accept (a challenge)"
+    "def": "to undergo (e.g. surgery); to take (a test, an order, etc.); to accept (a request, challenge, offer, etc.); to take on"
    },
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to be given (e.g. life, talent)"
+    "def": "to be given (e.g. life, talent); to be bestowed with (e.g. a price)"
    }
   ]
  },
@@ -13945,7 +13960,7 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to load completely (e.g. books on a shelf, people or luggage in a car)"
+    "def": "to load completely (e.g. books on a shelf, people or luggage in a car); to get everyone on board; to make everything fit"
    }
   ]
  },
@@ -13965,7 +13980,7 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to load completely (e.g. books on a shelf, people or luggage in a car)"
+    "def": "to load completely (e.g. books on a shelf, people or luggage in a car); to get everyone on board; to make everything fit"
    }
   ]
  },
@@ -15470,7 +15485,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "new building; new construction"
+    "def": "building (e.g. a new house); new construction"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "new building; newly-built house"
    }
   ]
  },
@@ -17581,6 +17601,21 @@
     "pos": "一段動詞",
     "zh": "",
     "def": "to examine; to look up; to investigate; to check up"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to question (a witness, suspect, etc.); to interrogate"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to play (an instrument)"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to tune (a traditional Japanese instrument)"
    }
   ]
  },
@@ -18166,6 +18201,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "the Antarctic; Antarctica"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "south celestial pole"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "south magnetic pole"
    }
   ]
  },
@@ -19096,6 +19141,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "the Arctic"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "north celestial pole"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "north magnetic pole"
    }
   ]
  },
@@ -22020,7 +22075,7 @@
    {
     "pos": "サ變動詞",
     "zh": "",
-    "def": "to make a profit"
+    "def": "to make a profit; to benefit; to gain an advantage"
    }
   ]
  },
@@ -23176,6 +23231,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "critical moment; do-or-die situation; critical juncture"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "pivotal scene revealing the protagonist's true nature (in kabuki, jōruri, etc.)"
    }
   ]
  },
@@ -23886,6 +23946,21 @@
     "pos": "名詞",
     "zh": "",
     "def": "foodstuff; ingredient"
+   }
+  ]
+ },
+ "乗り乗り": {
+  "ph": "ノリノリ",
+  "senses": [
+   {
+    "pos": "な形容詞",
+    "zh": "",
+    "def": "in high spirits; excited; energetic"
+   },
+   {
+    "pos": "な形容詞",
+    "zh": "",
+    "def": "upbeat (music); rhythmic"
    }
   ]
  },

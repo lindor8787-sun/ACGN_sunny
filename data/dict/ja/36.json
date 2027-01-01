@@ -3245,7 +3245,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "old haunts; former homes"
+    "def": "old haunts; former home; former workplace"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "old nest; former nest"
    }
   ]
  },
@@ -3971,6 +3976,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "grand champion's braided belt"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "lifeline; source of support"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "yokozuna (highest rank in sumo); grand champion"
    }
   ]
  },
@@ -4130,7 +4145,12 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to mix; to stir; to blend"
+    "def": "to mix; to stir; to blend; to combine"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to let (someone) join in; to include (someone in a group)"
    }
   ]
  },
@@ -8555,12 +8575,17 @@
   ]
  },
  "イライラ": {
-  "ph": "いらいら",
+  "ph": "イライラ",
   "senses": [
    {
     "pos": "サ變動詞",
     "zh": "",
-    "def": "to get irritated; to get annoyed; to be on the edge; to fret"
+    "def": "to get irritated; to get annoyed; to be on edge; to fret"
+   },
+   {
+    "pos": "サ變動詞",
+    "zh": "",
+    "def": "to prickle (of the skin, throat, etc.); to sting"
    }
   ]
  },
@@ -9225,7 +9250,7 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to associate with; to mingle with; to interest; to join"
+    "def": "to associate with; to mingle with; to join"
    }
   ]
  },
@@ -9240,7 +9265,7 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to associate with; to mingle with; to interest; to join"
+    "def": "to associate with; to mingle with; to join"
    }
   ]
  },

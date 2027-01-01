@@ -140,7 +140,17 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "terminal"
+    "def": "terminal (rail, bus, air, etc.); terminus"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "terminal (of a battery, circuit, etc.)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "computer terminal"
    }
   ]
  },
@@ -3095,7 +3105,7 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to be struck by (wind, waves, sunlight, etc.)"
+    "def": "to be struck by (wind, waves, sunlight, etc.); to take"
    },
    {
     "pos": "一段動詞",
@@ -3105,12 +3115,12 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to undergo (e.g. surgery); to take (a test); to accept (a challenge)"
+    "def": "to undergo (e.g. surgery); to take (a test, an order, etc.); to accept (a request, challenge, offer, etc.); to take on"
    },
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to be given (e.g. life, talent)"
+    "def": "to be given (e.g. life, talent); to be bestowed with (e.g. a price)"
    }
   ]
  },
@@ -3926,6 +3936,16 @@
     "pos": "な形容詞",
     "zh": "",
     "def": "political"
+   },
+   {
+    "pos": "な形容詞",
+    "zh": "",
+    "def": "pragmatic; practical; realistic"
+   },
+   {
+    "pos": "な形容詞",
+    "zh": "",
+    "def": "shrewd (e.g. in negotiations); politic; strategical"
    }
   ]
  },
@@ -4031,6 +4051,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "west"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "west side of the ring"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "west side of the rankings"
    }
   ]
  },
@@ -4401,6 +4431,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "sly dog; sly old fox; sly fox; cunning devil"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "soba or udon topped with pieces of fried batter, etc."
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "feigned sleep"
    }
   ]
  },
@@ -4531,6 +4571,21 @@
     "pos": "一段動詞",
     "zh": "",
     "def": "to examine; to look up; to investigate; to check up"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to question (a witness, suspect, etc.); to interrogate"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to play (an instrument)"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to tune (a traditional Japanese instrument)"
    }
   ]
  },

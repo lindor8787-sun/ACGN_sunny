@@ -1280,7 +1280,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "last spurt; final spurt; home stretch"
+    "def": "last spurt; final push; last stretch; home stretch"
    }
   ]
  },
@@ -1290,7 +1290,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "last spurt; final spurt; home stretch"
+    "def": "last spurt; final push; last stretch; home stretch"
    }
   ]
  },
@@ -4856,6 +4856,26 @@
     "pos": "名詞",
     "zh": "",
     "def": "tempura; deep-fried fish and vegetables in a light batter"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "deep-fried fish cake (in parts of western Japan)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "gilding (esp. in imitation); silver plating"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "fake; sham"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "skyed tee shot; pop-up"
    }
   ]
  },
@@ -4866,6 +4886,26 @@
     "pos": "名詞",
     "zh": "",
     "def": "tempura; deep-fried fish and vegetables in a light batter"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "deep-fried fish cake (in parts of western Japan)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "gilding (esp. in imitation); silver plating"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "fake; sham"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "skyed tee shot; pop-up"
    }
   ]
  },
@@ -4876,6 +4916,26 @@
     "pos": "名詞",
     "zh": "",
     "def": "tempura; deep-fried fish and vegetables in a light batter"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "deep-fried fish cake (in parts of western Japan)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "gilding (esp. in imitation); silver plating"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "fake; sham"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "skyed tee shot; pop-up"
    }
   ]
  },
@@ -4886,6 +4946,26 @@
     "pos": "名詞",
     "zh": "",
     "def": "tempura; deep-fried fish and vegetables in a light batter"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "deep-fried fish cake (in parts of western Japan)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "gilding (esp. in imitation); silver plating"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "fake; sham"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "skyed tee shot; pop-up"
    }
   ]
  },
@@ -4896,6 +4976,26 @@
     "pos": "名詞",
     "zh": "",
     "def": "tempura; deep-fried fish and vegetables in a light batter"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "deep-fried fish cake (in parts of western Japan)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "gilding (esp. in imitation); silver plating"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "fake; sham"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "skyed tee shot; pop-up"
    }
   ]
  },
@@ -5325,7 +5425,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "mobilization; mobilisation"
+    "def": "mobilization (of troops, resources, etc.); mobilisation; rallying (people); calling together"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "drawing (an audience); attracting (spectators)"
    }
   ]
  },
@@ -9969,6 +10074,21 @@
    }
   ]
  },
+ "どころか": {
+  "ph": "どころか",
+  "senses": [
+   {
+    "pos": "助詞",
+    "zh": "",
+    "def": "far from; anything but; not at all ... but rather ...; not ..., on the contrary, ..."
+   },
+   {
+    "pos": "助詞",
+    "zh": "",
+    "def": "let alone; to say nothing of; not to mention; much less"
+   }
+  ]
+ },
  "どれだけ": {
   "ph": "どれだけ",
   "senses": [
@@ -10186,6 +10306,21 @@
     "pos": "名詞",
     "zh": "",
     "def": "sale of goods (as opposed to services)"
+   }
+  ]
+ },
+ "ラスボス": {
+  "ph": "ラスボス",
+  "senses": [
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "final boss"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "final hurdle; toughest challenge; biggest obstacle"
    }
   ]
  },

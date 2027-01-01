@@ -1189,16 +1189,6 @@
    }
   ]
  },
- "ハウトゥー": {
-  "ph": "ハウツー",
-  "senses": [
-   {
-    "pos": "名詞",
-    "zh": "",
-    "def": "how-to (guide)"
-   }
-  ]
- },
  "ハウ・ツー": {
   "ph": "ハウツー",
   "senses": [
@@ -1209,7 +1199,37 @@
    }
   ]
  },
+ "ハウツウ": {
+  "ph": "ハウツー",
+  "senses": [
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "how-to (guide)"
+   }
+  ]
+ },
+ "ハウトゥー": {
+  "ph": "ハウツー",
+  "senses": [
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "how-to (guide)"
+   }
+  ]
+ },
  "ハウ・トゥー": {
+  "ph": "ハウツー",
+  "senses": [
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "how-to (guide)"
+   }
+  ]
+ },
+ "ハウ・ツウ": {
   "ph": "ハウツー",
   "senses": [
    {
@@ -3826,6 +3846,16 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to suffer; to groan; to be worried"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to have difficulty (understanding, answering, etc.); to be at a loss"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to struggle (to accomplish something); to labour"
    }
   ]
  },
@@ -5276,6 +5306,16 @@
     "pos": "い形容詞",
     "zh": "",
     "def": "spacious; vast; wide"
+   },
+   {
+    "pos": "い形容詞",
+    "zh": "",
+    "def": "extensive; wide-ranging (e.g. knowledge)"
+   },
+   {
+    "pos": "い形容詞",
+    "zh": "",
+    "def": "broad-minded; tolerant; generous; magnanimous"
    }
   ]
  },
@@ -9520,7 +9560,22 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to forget; to leave carelessly; to be forgetful of; to forget about"
+    "def": "to forget; to forget about; to fail to remember"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to leave behind (an umbrella, wallet, etc.)"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to ignore; to fail to think of"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to be unconscious (of); to be distracted"
    }
   ]
  },
@@ -9716,6 +9771,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "questions and answers; dialogue"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "exchange of questions and answers between a Zen student and master"
    }
   ]
  },
@@ -11231,6 +11291,16 @@
     "pos": "一段動詞",
     "zh": "",
     "def": "to fear; to be afraid of"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to worry about; to be apprehensive about"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to stand in awe of; to revere"
    }
   ]
  },

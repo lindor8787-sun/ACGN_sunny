@@ -164,8 +164,8 @@
    }
   ]
  },
- "じゃあ": {
-  "ph": "じゃあ",
+ "じゃ": {
+  "ph": "じゃ",
   "senses": [
    {
     "pos": "接續詞",
@@ -179,8 +179,8 @@
    }
   ]
  },
- "じゃ": {
-  "ph": "じゃあ",
+ "じゃあ": {
+  "ph": "じゃ",
   "senses": [
    {
     "pos": "接續詞",
@@ -1776,6 +1776,16 @@
     "pos": "い形容詞",
     "zh": "",
     "def": "spacious; vast; wide"
+   },
+   {
+    "pos": "い形容詞",
+    "zh": "",
+    "def": "extensive; wide-ranging (e.g. knowledge)"
+   },
+   {
+    "pos": "い形容詞",
+    "zh": "",
+    "def": "broad-minded; tolerant; generous; magnanimous"
    }
   ]
  },
@@ -6135,7 +6145,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "pure literature; belles-lettres"
+    "def": "literary writing; serious literature; pure literature; belles-lettres"
    }
   ]
  },
@@ -7135,7 +7145,17 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "top part; surface"
+    "def": "top part; upper part"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "higher level (in an organizational hierarchy); upper echelon"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "surface; face"
    }
   ]
  },
@@ -7851,6 +7871,21 @@
     "pos": "名詞",
     "zh": "",
     "def": "personality; character; individuality; personhood"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "legal personality; capacity to hold rights and duties"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "legal subject; subject of rights and duties"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "personality"
    }
   ]
  },
@@ -10245,7 +10280,22 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to forget; to leave carelessly; to be forgetful of; to forget about"
+    "def": "to forget; to forget about; to fail to remember"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to leave behind (an umbrella, wallet, etc.)"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to ignore; to fail to think of"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to be unconscious (of); to be distracted"
    }
   ]
  },

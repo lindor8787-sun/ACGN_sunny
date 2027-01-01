@@ -26,6 +26,11 @@
     "pos": "副詞",
     "zh": "",
     "def": "itching to do something; impatient; sorely tempted; eager"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "itching and aching (e.g. of a wound)"
    }
   ]
  },
@@ -2886,6 +2891,16 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to suffer; to groan; to be worried"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to have difficulty (understanding, answering, etc.); to be at a loss"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to struggle (to accomplish something); to labour"
    }
   ]
  },
@@ -4680,7 +4695,7 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to be struck by (wind, waves, sunlight, etc.)"
+    "def": "to be struck by (wind, waves, sunlight, etc.); to take"
    },
    {
     "pos": "一段動詞",
@@ -4690,12 +4705,12 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to undergo (e.g. surgery); to take (a test); to accept (a challenge)"
+    "def": "to undergo (e.g. surgery); to take (a test, an order, etc.); to accept (a request, challenge, offer, etc.); to take on"
    },
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to be given (e.g. life, talent)"
+    "def": "to be given (e.g. life, talent); to be bestowed with (e.g. a price)"
    }
   ]
  },
@@ -4895,7 +4910,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "one's house"
+    "def": "one's house; one's place (home, company, etc.)"
    },
    {
     "pos": "名詞",
@@ -4905,7 +4920,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "passage (in text); part"
+    "def": "passage (in a text); part"
    }
   ]
  },
@@ -5356,6 +5371,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "pre-war days; before the war"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "before a match; before a competition"
    }
   ]
  },
@@ -7236,6 +7256,26 @@
     "pos": "名詞",
     "zh": "",
     "def": "tempura; deep-fried fish and vegetables in a light batter"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "deep-fried fish cake (in parts of western Japan)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "gilding (esp. in imitation); silver plating"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "fake; sham"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "skyed tee shot; pop-up"
    }
   ]
  },
@@ -10081,6 +10121,21 @@
     "pos": "感嘆詞",
     "zh": "",
     "def": "hmm!; wow!"
+   }
+  ]
+ },
+ "処か": {
+  "ph": "どころか",
+  "senses": [
+   {
+    "pos": "助詞",
+    "zh": "",
+    "def": "far from; anything but; not at all ... but rather ...; not ..., on the contrary, ..."
+   },
+   {
+    "pos": "助詞",
+    "zh": "",
+    "def": "let alone; to say nothing of; not to mention; much less"
    }
   ]
  },

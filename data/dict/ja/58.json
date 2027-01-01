@@ -3385,7 +3385,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "dashi; Japanese soup stock made from fish and kelp"
+    "def": "dashi; stock usu. made from kelp and dried bonito"
    },
    {
     "pos": "名詞",
@@ -3400,7 +3400,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "dashi; Japanese soup stock made from fish and kelp"
+    "def": "dashi; stock usu. made from kelp and dried bonito"
    },
    {
     "pos": "名詞",
@@ -3546,6 +3546,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "home delivery (of food); outside catering"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "delivered food"
    }
   ]
  },
@@ -4376,6 +4381,21 @@
     "pos": "名詞",
     "zh": "",
     "def": "personality; character; individuality; personhood"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "legal personality; capacity to hold rights and duties"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "legal subject; subject of rights and duties"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "personality"
    }
   ]
  },
@@ -5890,7 +5910,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "dispatch; despatch; transmission; submission"
+    "def": "transmitting (a signal, message); sending (a telegram); dispatching"
    },
    {
     "pos": "名詞",
@@ -6975,22 +6995,32 @@
   ]
  },
  "刺々": {
-  "ph": "いらいら",
+  "ph": "イライラ",
   "senses": [
    {
     "pos": "サ變動詞",
     "zh": "",
-    "def": "to get irritated; to get annoyed; to be on the edge; to fret"
+    "def": "to get irritated; to get annoyed; to be on edge; to fret"
+   },
+   {
+    "pos": "サ變動詞",
+    "zh": "",
+    "def": "to prickle (of the skin, throat, etc.); to sting"
    }
   ]
  },
  "刺刺": {
-  "ph": "いらいら",
+  "ph": "イライラ",
   "senses": [
    {
     "pos": "サ變動詞",
     "zh": "",
-    "def": "to get irritated; to get annoyed; to be on the edge; to fret"
+    "def": "to get irritated; to get annoyed; to be on edge; to fret"
+   },
+   {
+    "pos": "サ變動詞",
+    "zh": "",
+    "def": "to prickle (of the skin, throat, etc.); to sting"
    }
   ]
  },

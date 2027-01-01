@@ -31,6 +31,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "trash can; garbage can; rubbish bin; dustbin"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "recycle bin; trash"
    }
   ]
  },
@@ -41,6 +46,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "trash can; garbage can; rubbish bin; dustbin"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "recycle bin; trash"
    }
   ]
  },
@@ -1316,6 +1326,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "acting; performance"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "routine (in gymnastics, figure skating, etc.); performing a routine"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "putting on an act; pretense"
    }
   ]
  },
@@ -1545,7 +1565,17 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to be distant"
+    "def": "to be distant (in space or time); to be apart (from)"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to differ widely; to be far apart (in views, ability, etc.)"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to become estranged; to drift apart (e.g. in a relationship)"
    }
   ]
  },
@@ -3785,7 +3815,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "pure literature; belles-lettres"
+    "def": "literary writing; serious literature; pure literature; belles-lettres"
    }
   ]
  },
@@ -4220,7 +4250,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "master; expert"
+    "def": "master (of a craft, discipline, etc.); expert; adept"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "person of great insight; wise person"
    }
   ]
  },

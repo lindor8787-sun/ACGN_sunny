@@ -1016,6 +1016,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "the past; before; previously; former times"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "falling short of ...; beneath the level of ..."
    }
   ]
  },
@@ -2361,6 +2366,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "one's whole life; one's lifetime"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "hour of death; final moments"
+   },
+   {
+    "pos": "の形容詞",
+    "zh": "",
+    "def": "once-in-a-lifetime"
    }
   ]
  },
@@ -3166,6 +3181,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "generation; lifetime; age"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "reign (of a monarch); tenure (e.g. of the head of a family)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "first generation (of a family, business, etc.)"
    }
   ]
  },
@@ -3916,6 +3941,21 @@
     "pos": "名詞",
     "zh": "",
     "def": "one (thin, flat object); one sheet"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "plot of cultivated land"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "one rank; one level (of skill, etc.)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "part; role (in a joint undertaking)"
    }
   ]
  },
@@ -5054,6 +5094,21 @@
    }
   ]
  },
+ "いつか": {
+  "ph": "いつか",
+  "senses": [
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "sometime; someday; one day; some time or other"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "before one knows it; without noticing"
+   }
+  ]
+ },
  "いつの間にか": {
   "ph": "いつのまにか",
   "senses": [
@@ -5235,7 +5290,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "rent"
+    "def": "rent (house, apartment, etc.)"
    }
   ]
  },
@@ -6041,6 +6096,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to send (someone) back; to send (someone) home"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to drive in (a runner); to make (a runner) reach home plate"
    }
   ]
  },
@@ -6831,21 +6891,6 @@
     "pos": "名詞",
     "zh": "",
     "def": "eight o'clock (old time system)"
-   }
-  ]
- },
- "いつか": {
-  "ph": "いつか",
-  "senses": [
-   {
-    "pos": "名詞",
-    "zh": "",
-    "def": "5th day of the month"
-   },
-   {
-    "pos": "名詞",
-    "zh": "",
-    "def": "five days"
    }
   ]
  },
@@ -13010,12 +13055,17 @@
   ]
  },
  "いらいら": {
-  "ph": "いらいら",
+  "ph": "イライラ",
   "senses": [
    {
     "pos": "サ變動詞",
     "zh": "",
-    "def": "to get irritated; to get annoyed; to be on the edge; to fret"
+    "def": "to get irritated; to get annoyed; to be on edge; to fret"
+   },
+   {
+    "pos": "サ變動詞",
+    "zh": "",
+    "def": "to prickle (of the skin, throat, etc.); to sting"
    }
   ]
  },
@@ -13056,6 +13106,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "false tooth; denture"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "attaching new supports to a geta; replacing the teeth of a geta"
    }
   ]
  },
@@ -13870,7 +13925,7 @@
    {
     "pos": "副詞",
     "zh": "",
-    "def": "nicely; properly; well; skillfully"
+    "def": "nicely; properly; well; sufficiently"
    },
    {
     "pos": "副詞",
@@ -13885,7 +13940,17 @@
    {
     "pos": "副詞",
     "zh": "",
-    "def": "(you have) quite the nerve to; I don't know how you can ..."
+    "def": "(you have) quite the nerve to; I don't know how you can ...; how dare you ..."
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "fully; thoroughly; carefully"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "very much; greatly"
    }
   ]
  },
@@ -15501,6 +15566,11 @@
     "pos": "い形容詞",
     "zh": "",
     "def": "no thank you; I don't need it; there's no need"
+   },
+   {
+    "pos": "接尾語",
+    "zh": "",
+    "def": "easy to ..."
    }
   ]
  },

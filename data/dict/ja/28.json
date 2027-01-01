@@ -1565,7 +1565,17 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "reception (e.g. of visitors); dealing with"
+    "def": "reception (e.g. of visitors); attending to (a guest)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "dealing with (a situation, event, etc.)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "reception office"
    }
   ]
  },
@@ -3190,7 +3200,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "scream; shriek; shout; exclamation"
+    "def": "scream; shriek"
    }
   ]
  },
@@ -4266,6 +4276,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "Zen dialogue; Zen questions and answers"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "baffling exchange; puzzling question; conversation at cross purposes"
    }
   ]
  },
@@ -4421,6 +4436,31 @@
     "pos": "名詞",
     "zh": "",
     "def": "brute; bastard"
+   }
+  ]
+ },
+ "検べる": {
+  "ph": "しらべる",
+  "senses": [
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to examine; to look up; to investigate; to check up"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to question (a witness, suspect, etc.); to interrogate"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to play (an instrument)"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to tune (a traditional Japanese instrument)"
    }
   ]
  },

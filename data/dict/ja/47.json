@@ -1110,7 +1110,32 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "class"
+    "def": "class (group of students)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "class; category; type"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "rank; grade; level"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "class (in object-oriented programming)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "class (in set theory)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "class (taxonomic rank)"
    }
   ]
  },
@@ -2161,6 +2186,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "clone"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "replica; functional copy"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "clone (compatible computer)"
    }
   ]
  },
@@ -2171,6 +2206,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "clone"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "replica; functional copy"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "clone (compatible computer)"
    }
   ]
  },
@@ -4280,12 +4325,17 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to wither (of a plant); to be blasted; to die"
+    "def": "to wither (of a plant); to dry up; to die"
    },
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to mature (of one's personality, abilities, etc.)"
+    "def": "to mature (of one's personality, abilities, etc.); to become seasoned; to become refined"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to mature (of software, technology, etc.); to become stable and reliable (e.g. through bug fixes)"
    }
   ]
  },
@@ -5611,6 +5661,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to turn one's face; to turn around; to look over one's shoulder"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to pay attention (to); to take an interest (in); to heed"
    }
   ]
  },
@@ -5621,6 +5676,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to turn one's face; to turn around; to look over one's shoulder"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to pay attention (to); to take an interest (in); to heed"
    }
   ]
  },
@@ -5790,7 +5850,7 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to cast (actor); to allocate (work)"
+    "def": "to cast (e.g. an actor); to allocate (work); to assign (e.g. a task)"
    },
    {
     "pos": "五段動詞",
@@ -5805,7 +5865,7 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to add kana indicating a reading of a word"
+    "def": "to add kana indicating a reading of a word; to add furigana to"
    }
   ]
  },
@@ -6965,7 +7025,17 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to be in high spirits; to be full of vigor (vigour); to be enthusiastic; to be eager"
+    "def": "to be in high spirits; to be full of vigour; to be enthusiastic; to be eager"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to be stretched taut"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to feel tense; to be on edge"
    }
   ]
  },
@@ -7681,6 +7751,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "wavelength"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "wavelength (in thinking or feeling)"
    }
   ]
  },
@@ -9405,7 +9480,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "dispatch; despatch; transmission; submission"
+    "def": "transmitting (a signal, message); sending (a telegram); dispatching"
    },
    {
     "pos": "名詞",
@@ -10281,6 +10356,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "reaction; recoil; kick; backlash"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "political reaction; reactionary; opponent of reform"
    }
   ]
  },
@@ -10801,6 +10881,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "side effect; adverse reaction"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "unintended adverse consequence (of a policy, measure, etc.)"
    }
   ]
  },
@@ -14075,7 +14160,7 @@
    {
     "pos": "副詞",
     "zh": "",
-    "def": "nicely; properly; well; skillfully"
+    "def": "nicely; properly; well; sufficiently"
    },
    {
     "pos": "副詞",
@@ -14090,7 +14175,17 @@
    {
     "pos": "副詞",
     "zh": "",
-    "def": "(you have) quite the nerve to; I don't know how you can ..."
+    "def": "(you have) quite the nerve to; I don't know how you can ...; how dare you ..."
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "fully; thoroughly; carefully"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "very much; greatly"
    }
   ]
  },

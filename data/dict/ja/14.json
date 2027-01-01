@@ -5549,6 +5549,31 @@
    }
   ]
  },
+ "慎しむ": {
+  "ph": "つつしむ",
+  "senses": [
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to be careful; to be discreet"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to do in moderation; to refrain (from overdoing); to abstain"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to be reverent"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to be purified; to be chaste"
+   }
+  ]
+ },
  "謎々": {
   "ph": "なぞなぞ",
   "senses": [
@@ -6204,6 +6229,21 @@
    }
   ]
  },
+ "ノリノリ": {
+  "ph": "ノリノリ",
+  "senses": [
+   {
+    "pos": "な形容詞",
+    "zh": "",
+    "def": "in high spirits; excited; energetic"
+   },
+   {
+    "pos": "な形容詞",
+    "zh": "",
+    "def": "upbeat (music); rhythmic"
+   }
+  ]
+ },
  "美白": {
   "ph": "びはく",
   "senses": [
@@ -6316,6 +6356,36 @@
     "pos": "慣用表現",
     "zh": "",
     "def": "almost every day; almost daily"
+   }
+  ]
+ },
+ "明けましておめでとう": {
+  "ph": "あけましておめでとう",
+  "senses": [
+   {
+    "pos": "慣用表現",
+    "zh": "",
+    "def": "Happy New Year"
+   }
+  ]
+ },
+ "明けまして御目出度う": {
+  "ph": "あけましておめでとう",
+  "senses": [
+   {
+    "pos": "慣用表現",
+    "zh": "",
+    "def": "Happy New Year"
+   }
+  ]
+ },
+ "明けまして御芽出度う": {
+  "ph": "あけましておめでとう",
+  "senses": [
+   {
+    "pos": "慣用表現",
+    "zh": "",
+    "def": "Happy New Year"
    }
   ]
  }

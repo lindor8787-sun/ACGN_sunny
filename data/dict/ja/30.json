@@ -215,7 +215,27 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "margin"
+    "def": "profit margin"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "commission; fee"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "margin (collateral for trading)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "margin (of a page)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "margin for error; leeway"
    }
   ]
  },
@@ -909,6 +929,46 @@
    }
   ]
  },
+ "マジ": {
+  "ph": "マジ",
+  "senses": [
+   {
+    "pos": "な形容詞",
+    "zh": "",
+    "def": "serious; not joking; straight"
+   },
+   {
+    "pos": "感嘆詞",
+    "zh": "",
+    "def": "really?; seriously?; for real?"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "really; seriously; genuinely"
+   }
+  ]
+ },
+ "マヂ": {
+  "ph": "マジ",
+  "senses": [
+   {
+    "pos": "な形容詞",
+    "zh": "",
+    "def": "serious; not joking; straight"
+   },
+   {
+    "pos": "感嘆詞",
+    "zh": "",
+    "def": "really?; seriously?; for real?"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "really; seriously; genuinely"
+   }
+  ]
+ },
  "マジシャン": {
   "ph": "マジシャン",
   "senses": [
@@ -1395,7 +1455,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "madonna"
+    "def": "the Virgin Mary; Madonna (in art)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "belle; much-admired woman"
    }
   ]
  },
@@ -1506,6 +1571,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "manifesto"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "election manifesto; election platform"
    }
   ]
  },
@@ -1516,6 +1586,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "manifesto"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "election manifesto; election platform"
    }
   ]
  },
@@ -5074,6 +5149,16 @@
    }
   ]
  },
+ "マブタ": {
+  "ph": "まぶた",
+  "senses": [
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "eyelid"
+   }
+  ]
+ },
  "甞める": {
   "ph": "なめる",
   "senses": [
@@ -5920,22 +6005,7 @@
    {
     "pos": "副詞",
     "zh": "",
-    "def": "laid-back (lifestyle); relaxed; comfortable"
-   }
-  ]
- },
- "マターリ": {
-  "ph": "まったり",
-  "senses": [
-   {
-    "pos": "副詞",
-    "zh": "",
-    "def": "rich (taste); full-bodied (flavour, flavor); mellow"
-   },
-   {
-    "pos": "副詞",
-    "zh": "",
-    "def": "laid-back (lifestyle); relaxed; comfortable"
+    "def": "laid-back; relaxed; comfortably; leisurely"
    }
   ]
  },

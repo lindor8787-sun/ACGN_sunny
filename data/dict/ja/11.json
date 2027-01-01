@@ -736,6 +736,11 @@
     "pos": "な形容詞",
     "zh": "",
     "def": "nihilistic"
+   },
+   {
+    "pos": "な形容詞",
+    "zh": "",
+    "def": "cold; detached; hard-hearted"
    }
   ]
  },
@@ -1451,6 +1456,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "management; administration; operation"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "management team; organizers"
    }
   ]
  },
@@ -2481,6 +2491,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "descending a mountain; descent"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "leaving a temple after completing one's training"
    }
   ]
  },
@@ -2596,6 +2611,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "draft; rough copy"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "preliminary sketch; rough drawing"
    }
   ]
  },
@@ -8661,6 +8681,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "director; superintendent; supervisor; coach"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "bishop (in prewar Japanese Anglican and Methodist churches)"
    }
   ]
  },
@@ -9531,6 +9556,11 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to send (someone) back; to send (someone) home"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to drive in (a runner); to make (a runner) reach home plate"
    }
   ]
  },
@@ -12375,12 +12405,17 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to wither (of a plant); to be blasted; to die"
+    "def": "to wither (of a plant); to dry up; to die"
    },
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to mature (of one's personality, abilities, etc.)"
+    "def": "to mature (of one's personality, abilities, etc.); to become seasoned; to become refined"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to mature (of software, technology, etc.); to become stable and reliable (e.g. through bug fixes)"
    }
   ]
  },
@@ -15020,7 +15055,7 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to be struck by (wind, waves, sunlight, etc.)"
+    "def": "to be struck by (wind, waves, sunlight, etc.); to take"
    },
    {
     "pos": "一段動詞",
@@ -15030,12 +15065,12 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to undergo (e.g. surgery); to take (a test); to accept (a challenge)"
+    "def": "to undergo (e.g. surgery); to take (a test, an order, etc.); to accept (a request, challenge, offer, etc.); to take on"
    },
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to be given (e.g. life, talent)"
+    "def": "to be given (e.g. life, talent); to be bestowed with (e.g. a price)"
    }
   ]
  },
@@ -17205,12 +17240,17 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to move to"
+    "def": "to pass (e.g. of a year); to move (to a new season, era, etc.)"
    },
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to be different; to be uncommon; to be unusual"
+    "def": "to be different; to be uncommon; to be unusual; to be strange"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to sidestep (one's opponent); to dodge"
    }
   ]
  },
@@ -20185,12 +20225,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "writing down from other written material; writing kanji text from hiragana"
+    "def": "transcription (of written or spoken material); dictation"
    },
    {
     "pos": "名詞",
     "zh": "",
-    "def": "transcription (of spoken material); dictation"
+    "def": "writing (kana words) in kanji; kanji writing test"
    }
   ]
  },
@@ -20221,6 +20261,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "shout (of encouragement, etc.); yell (used to time or encourage activity, e.g. \"Heave ho!\")"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "call to action; rallying cry"
    }
   ]
  },
@@ -20231,6 +20276,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "shout (of encouragement, etc.); yell (used to time or encourage activity, e.g. \"Heave ho!\")"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "call to action; rallying cry"
    }
   ]
  },
@@ -20800,7 +20850,7 @@
    {
     "pos": "副詞",
     "zh": "",
-    "def": "alternately; by turns"
+    "def": "alternately; by turns; one after another"
    }
   ]
  },
@@ -22230,7 +22280,7 @@
    {
     "pos": "副詞",
     "zh": "",
-    "def": "nicely; properly; well; skillfully"
+    "def": "nicely; properly; well; sufficiently"
    },
    {
     "pos": "副詞",
@@ -22245,7 +22295,17 @@
    {
     "pos": "副詞",
     "zh": "",
-    "def": "(you have) quite the nerve to; I don't know how you can ..."
+    "def": "(you have) quite the nerve to; I don't know how you can ...; how dare you ..."
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "fully; thoroughly; carefully"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "very much; greatly"
    }
   ]
  },
@@ -23856,6 +23916,21 @@
     "pos": "慣用表現",
     "zh": "",
     "def": "judging from appearances; to all appearances; from the looks of it; on the face of it"
+   }
+  ]
+ },
+ "かていてき": {
+  "ph": "かていてき",
+  "senses": [
+   {
+    "pos": "な形容詞",
+    "zh": "",
+    "def": "family-oriented; familial; family (person, restaurant, etc.)"
+   },
+   {
+    "pos": "な形容詞",
+    "zh": "",
+    "def": "homelike; homey; warm and welcoming"
    }
   ]
  },

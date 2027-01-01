@@ -71,6 +71,11 @@
     "pos": "副詞",
     "zh": "",
     "def": "lightly (seasoned food, applied make-up, etc.); plainly; simply"
+   },
+   {
+    "pos": "副詞",
+    "zh": "",
+    "def": "unfussy; not inclined to dwell on things"
    }
   ]
  },
@@ -1445,7 +1450,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "safe hit"
+    "def": "(safe) hit; base hit"
    }
   ]
  },
@@ -9706,6 +9711,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "web"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "grill mesh; gridiron"
    }
   ]
  },
@@ -10171,6 +10181,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "questions and answers; dialogue"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "exchange of questions and answers between a Zen student and master"
    }
   ]
  },
@@ -10220,7 +10235,17 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "door"
+    "def": "door; entrance; gate"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "access (to a profession, institution, market, etc.)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "school (e.g. of thought); household"
    }
   ]
  },
@@ -11576,6 +11601,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "record of page visitors (e.g. in social networking sites)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "trail; route taken"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "achievements; mark left (by a person's work)"
    }
   ]
  },
@@ -14729,6 +14764,16 @@
    }
   ]
  },
+ "もてもて": {
+  "ph": "モテモテ",
+  "senses": [
+   {
+    "pos": "な形容詞",
+    "zh": "",
+    "def": "extremely popular; much sought after (esp. romantically)"
+   }
+  ]
+ },
  "あれだけ": {
   "ph": "あれだけ",
   "senses": [
@@ -15239,6 +15284,21 @@
    }
   ]
  },
+ "もちもち": {
+  "ph": "もちもち",
+  "senses": [
+   {
+    "pos": "の形容詞",
+    "zh": "",
+    "def": "springy (texture); doughy; elastic"
+   },
+   {
+    "pos": "の形容詞",
+    "zh": "",
+    "def": "plump; fleshy"
+   }
+  ]
+ },
  "あいす": {
   "ph": "あいす",
   "senses": [
@@ -15399,16 +15459,6 @@
    }
   ]
  },
- "あっこう": {
-  "ph": "あっこう",
-  "senses": [
-   {
-    "pos": "名詞",
-    "zh": "",
-    "def": "(verbal) abuse; name-calling; abusive language; insulting remarks"
-   }
-  ]
- },
  "参考までに": {
   "ph": "さんこうまでに",
   "senses": [
@@ -15416,6 +15466,16 @@
     "pos": "慣用表現",
     "zh": "",
     "def": "for reference; for your information"
+   }
+  ]
+ },
+ "あけましておめでとう": {
+  "ph": "あけましておめでとう",
+  "senses": [
+   {
+    "pos": "慣用表現",
+    "zh": "",
+    "def": "Happy New Year"
    }
   ]
  }

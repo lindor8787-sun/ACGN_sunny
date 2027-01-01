@@ -1024,23 +1024,73 @@
    }
   ]
  },
- "チャネル": {
-  "ph": "チャネル",
+ "チャンネル": {
+  "ph": "チャンネル",
   "senses": [
    {
     "pos": "名詞",
     "zh": "",
-    "def": "channel"
+    "def": "broadcast channel (on television, radio, etc.)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "channel selector (on a television)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "channel (of communication, distribution, etc.); route"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "channel (for sound, data, etc.)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "channel (on a video-sharing platform)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "waterway; strait"
    }
   ]
  },
- "チャンネル": {
-  "ph": "チャネル",
+ "チャネル": {
+  "ph": "チャンネル",
   "senses": [
    {
     "pos": "名詞",
     "zh": "",
-    "def": "channel"
+    "def": "broadcast channel (on television, radio, etc.)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "channel selector (on a television)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "channel (of communication, distribution, etc.); route"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "channel (for sound, data, etc.)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "channel (on a video-sharing platform)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "waterway; strait"
    }
   ]
  },
@@ -1536,6 +1586,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "marriage proposal; marriage talks"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "adoption proposal; adoption talks"
    }
   ]
  },
@@ -4370,6 +4425,16 @@
   ]
  },
  "突き抜ける": {
+  "ph": "つきぬける",
+  "senses": [
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to pierce through; to break through"
+   }
+  ]
+ },
+ "突きぬける": {
   "ph": "つきぬける",
   "senses": [
    {
@@ -9041,6 +9106,16 @@
     "pos": "一段動詞",
     "zh": "",
     "def": "to prevent (e.g. movement); to forbid; to block (e.g. speech); to seal off (e.g. a building)"
+   }
+  ]
+ },
+ "持て持て": {
+  "ph": "モテモテ",
+  "senses": [
+   {
+    "pos": "な形容詞",
+    "zh": "",
+    "def": "extremely popular; much sought after (esp. romantically)"
    }
   ]
  },

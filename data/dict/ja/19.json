@@ -1201,6 +1201,11 @@
     "pos": "な形容詞",
     "zh": "",
     "def": "visual"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "looks (of a person); physical appearance"
    }
   ]
  },
@@ -9596,6 +9601,16 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to stop; to abort; to discontinue; to close"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to cut through with a blow; to chop off; to sever"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to play (a game) to the end"
    }
   ]
  },
@@ -9606,6 +9621,36 @@
     "pos": "五段動詞",
     "zh": "",
     "def": "to stop; to abort; to discontinue; to close"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to cut through with a blow; to chop off; to sever"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to play (a game) to the end"
+   }
+  ]
+ },
+ "打ちきる": {
+  "ph": "うちきる",
+  "senses": [
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to stop; to abort; to discontinue; to close"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to cut through with a blow; to chop off; to sever"
+   },
+   {
+    "pos": "五段動詞",
+    "zh": "",
+    "def": "to play (a game) to the end"
    }
   ]
  },

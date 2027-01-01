@@ -711,6 +711,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "sales"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "touring regional venues; making personal appearances (entertainer)"
    }
   ]
  },
@@ -1210,7 +1215,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "rent"
+    "def": "rent (house, apartment, etc.)"
    }
   ]
  },
@@ -2470,7 +2475,7 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "scream; shriek; shout; exclamation"
+    "def": "scream; shriek"
    }
   ]
  },
@@ -4231,6 +4236,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "literature"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "literary studies"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "humanities; letters"
    }
   ]
  },
@@ -4296,6 +4311,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "paperback book"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "stationery box; box for papers and writing implements"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "book series in a uniform format (esp. inexpensive paperbacks)"
    }
   ]
  },
@@ -5731,6 +5756,21 @@
     "pos": "副詞",
     "zh": "",
     "def": "occasionally; once in a while; now and then"
+   }
+  ]
+ },
+ "家庭的": {
+  "ph": "かていてき",
+  "senses": [
+   {
+    "pos": "な形容詞",
+    "zh": "",
+    "def": "family-oriented; familial; family (person, restaurant, etc.)"
+   },
+   {
+    "pos": "な形容詞",
+    "zh": "",
+    "def": "homelike; homey; warm and welcoming"
    }
   ]
  },

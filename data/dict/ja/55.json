@@ -26,6 +26,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "trash can; garbage can; rubbish bin; dustbin"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "recycle bin; trash"
    }
   ]
  },
@@ -311,6 +316,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "seat"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "defensive position (in baseball, volleyball, etc.); fielding position"
    }
   ]
  },
@@ -1141,6 +1151,11 @@
     "pos": "名詞",
     "zh": "",
     "def": "gearshift; changing gears"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "defensive shift; shift"
    }
   ]
  },
@@ -4760,7 +4775,12 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to mix; to stir; to blend"
+    "def": "to mix; to stir; to blend; to combine"
+   },
+   {
+    "pos": "一段動詞",
+    "zh": "",
+    "def": "to let (someone) join in; to include (someone in a group)"
    }
   ]
  },
@@ -7985,17 +8005,17 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to be furnished with; to be provided with; to be equipped with"
+    "def": "to be equipped with; to be furnished with; to have the necessary facilities"
    },
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to be possessed of; to be endowed with; to be gifted with"
+    "def": "to be endowed with; to possess (a quality, ability, etc.); to be gifted with"
    },
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to be among; to be one of"
+    "def": "to attain (a rank or position); to be numbered among; to be raised to"
    }
   ]
  },
@@ -8215,7 +8235,7 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to associate with; to mingle with; to interest; to join"
+    "def": "to associate with; to mingle with; to join"
    }
   ]
  },
@@ -8230,7 +8250,7 @@
    {
     "pos": "五段動詞",
     "zh": "",
-    "def": "to associate with; to mingle with; to interest; to join"
+    "def": "to associate with; to mingle with; to join"
    }
   ]
  },
@@ -8391,6 +8411,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "sea route"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "coastal highway"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "Tōkaidō (Edo-period Edo-Kyoto highway)"
    }
   ]
  },

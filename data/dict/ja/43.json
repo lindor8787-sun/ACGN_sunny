@@ -3091,6 +3091,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "fire; flame; blaze"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "heat (for cooking)"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "burning passion; intense emotion"
    }
   ]
  },
@@ -4875,7 +4885,7 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to be struck by (wind, waves, sunlight, etc.)"
+    "def": "to be struck by (wind, waves, sunlight, etc.); to take"
    },
    {
     "pos": "一段動詞",
@@ -4885,12 +4895,12 @@
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to undergo (e.g. surgery); to take (a test); to accept (a challenge)"
+    "def": "to undergo (e.g. surgery); to take (a test, an order, etc.); to accept (a request, challenge, offer, etc.); to take on"
    },
    {
     "pos": "一段動詞",
     "zh": "",
-    "def": "to be given (e.g. life, talent)"
+    "def": "to be given (e.g. life, talent); to be bestowed with (e.g. a price)"
    }
   ]
  },
@@ -5736,6 +5746,16 @@
     "pos": "名詞",
     "zh": "",
     "def": "west"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "west side of the ring"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "west side of the rankings"
    }
   ]
  },
@@ -6620,7 +6640,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "actor in a love scene"
+    "def": "handsome romantic lead (in kabuki, film, etc.); actor who plays such a role"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "second position (in a division or rank); wrestler holding that position"
    }
   ]
  },
@@ -8430,7 +8455,12 @@
    {
     "pos": "名詞",
     "zh": "",
-    "def": "matcha; powdered green tea"
+    "def": "matcha (powder); powdered green tea"
+   },
+   {
+    "pos": "名詞",
+    "zh": "",
+    "def": "matcha (drink); tea made with matcha powder"
    }
   ]
  },
